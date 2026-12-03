@@ -1,0 +1,42 @@
+name: Isyarat
+options:
+  bundleIdPrefix: id.academy
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Isyarat:
+    type: application
+    platform: iOS
+    sources: [Isyarat]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: id.academy.isyarat
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Isyarat
+        INFOPLIST_KEY_NSCameraUsageDescription: "Isyarat memakai kamera depan untuk membaca gerakan tangan Anda. Video diproses di iPhone ini dan tidak disimpan atau dikirim ke mana pun."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        TARGETED_DEVICE_FAMILY: "1"
+  IsyaratTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [IsyaratTests]
+    dependencies:
+      - target: Isyarat
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Isyarat:
+    build:
+      targets:
+        Isyarat: all
+    test:
+      targets: [IsyaratTests]

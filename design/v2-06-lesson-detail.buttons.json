@@ -1,0 +1,32 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆉",
+    "path" : "Button - Liquid Glass - Symbol – Back",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 16,
+    "y" : 62
+  },
+  {
+    "component" : "Text",
+    "height" : 44,
+    "label" : "Lihat contoh",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "clear",
+    "width" : 150,
+    "x" : 126,
+    "y" : 676
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Ajarkan 2 isyarat",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 362,
+    "x" : 20,
+    "y" : 782
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 0,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 34,
+    "label" : "Contoh",
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text",
+    "tint" : "#E6E6EA",
+    "width" : 96,
+    "x" : 150,
+    "y" : 27
+  }
+]

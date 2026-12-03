@@ -1,0 +1,1464 @@
+{
+  "children" : [
+    {
+      "bottomLeftRadius" : 2.5,
+      "bottomRightRadius" : 2.5,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 5,
+      "name" : "Home indicator",
+      "topLeftRadius" : 2.5,
+      "topRightRadius" : 2.5,
+      "type" : "RECTANGLE",
+      "width" : 134,
+      "x" : 134,
+      "y" : 861
+    },
+    {
+      "bottomLeftRadius" : 30,
+      "bottomRightRadius" : 30,
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "children" : [
+                    {
+                      "height" : 64,
+                      "name" : "Ring",
+                      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"64.0\" height=\"64.0\" viewBox=\"0 0 64.0 64.0\" fill=\"none\"><circle cx=\"32\" cy=\"32\" r=\"30.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"3\"\/><circle cx=\"32\" cy=\"32\" r=\"25\" fill=\"#FF453A\"\/><\/svg>",
+                      "type" : "SVG",
+                      "width" : 64,
+                      "x" : 0,
+                      "y" : 0
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+
+                  ],
+                  "height" : 64,
+                  "name" : "Record button",
+                  "type" : "FRAME",
+                  "width" : 64,
+                  "x" : 270,
+                  "y" : 0
+                },
+                {
+                  "characters" : "Siap merekam \"Senang\"",
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.45000000000000001,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "fontFamily" : "SF Pro Text",
+                  "fontName" : {
+                    "family" : "SF Pro Text",
+                    "style" : "Regular"
+                  },
+                  "fontSize" : 13,
+                  "fontWeight" : "400",
+                  "height" : 18,
+                  "letterSpacing" : {
+                    "unit" : "PIXELS",
+                    "value" : -0.080000000000000002
+                  },
+                  "lineHeight" : {
+                    "unit" : "PIXELS",
+                    "value" : 18
+                  },
+                  "name" : "Siap merekam \"Senang\"",
+                  "textAlignHorizontal" : "RIGHT",
+                  "textAlignVertical" : "TOP",
+                  "textAutoResize" : "WIDTH_AND_HEIGHT",
+                  "textDecoration" : "NONE",
+                  "type" : "TEXT",
+                  "width" : 148,
+                  "x" : 114,
+                  "y" : 23
+                },
+                {
+                  "characters" : "Hapus",
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 0.22700000000000001,
+                        "g" : 0.27100000000000002,
+                        "r" : 1
+                      },
+                      "opacity" : 1,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "fontFamily" : "SF Pro Text",
+                  "fontName" : {
+                    "family" : "SF Pro Text",
+                    "style" : "Regular"
+                  },
+                  "fontSize" : 15,
+                  "fontWeight" : "400",
+                  "height" : 20,
+                  "letterSpacing" : {
+                    "unit" : "PIXELS",
+                    "value" : -0.23000000000000001
+                  },
+                  "lineHeight" : {
+                    "unit" : "PIXELS",
+                    "value" : 20
+                  },
+                  "name" : "Hapus",
+                  "textAlignHorizontal" : "LEFT",
+                  "textAlignVertical" : "TOP",
+                  "textAutoResize" : "WIDTH_AND_HEIGHT",
+                  "textDecoration" : "NONE",
+                  "type" : "TEXT",
+                  "width" : 46,
+                  "x" : 24,
+                  "y" : 22
+                },
+                {
+                  "height" : 20,
+                  "name" : "trash",
+                  "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"18.0\" height=\"20.0\" viewBox=\"0 0 18.0 20.0\" fill=\"none\"><path d=\"M2 4.5 H16 M6.5 4.5 V2.6 C6.5 2 7 1.5 7.6 1.5 H10.4 C11 1.5 11.5 2 11.5 2.6 V4.5 M3.8 4.5 L4.8 17 C4.9 17.9 5.6 18.5 6.4 18.5 H11.6 C12.4 18.5 13.1 17.9 13.2 17 L14.2 4.5 M7.3 8 V15 M10.7 8 V15\" stroke=\"#FF453A\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><\/svg>",
+                  "type" : "SVG",
+                  "width" : 18,
+                  "x" : 0,
+                  "y" : 22
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+
+              ],
+              "height" : 64,
+              "name" : "Controls",
+              "type" : "FRAME",
+              "width" : 334,
+              "x" : 0,
+              "y" : 166
+            },
+            {
+              "children" : [
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "5",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 0,
+                                "g" : 0,
+                                "r" : 0
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "5",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 20,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 0.62,
+                            "g" : 0.84999999999999998,
+                            "r" : 0.20000000000000001
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 20,
+                      "x" : 62,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Netral",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Netral",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 45,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.059999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Netral",
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 94,
+                  "x" : 541,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "0",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 1,
+                                "g" : 1,
+                                "r" : 1
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "0",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 21,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 0.14999999999999999,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 21,
+                      "x" : 59,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Kamu",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Kamu",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 42,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.059999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Kamu",
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 92,
+                  "x" : 441,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "0",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 1,
+                                "g" : 1,
+                                "r" : 1
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "0",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 21,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 0.14999999999999999,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 21,
+                      "x" : 80,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Bertemu",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Bertemu",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 63,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.059999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Bertemu",
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 113,
+                  "x" : 320,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "2",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 1,
+                                "g" : 1,
+                                "r" : 1
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "2",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 20,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 0.14999999999999999,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 20,
+                      "x" : 72,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Senang",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Senang",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 55,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.20000000000000001,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Senang",
+                  "strokeAlign" : "INSIDE",
+                  "strokes" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.59999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "strokeWeight" : 1,
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 104,
+                  "x" : 208,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "6",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 0,
+                                "g" : 0,
+                                "r" : 0
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "6",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 21,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 0.62,
+                            "g" : 0.84999999999999998,
+                            "r" : 0.20000000000000001
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 21,
+                      "x" : 53,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Saya",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Saya",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 36,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.059999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Saya",
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 86,
+                  "x" : 114,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 18,
+                  "bottomRightRadius" : 18,
+                  "children" : [
+                    {
+                      "bottomLeftRadius" : 10,
+                      "bottomRightRadius" : 10,
+                      "children" : [
+                        {
+                          "characters" : "8",
+                          "fills" : [
+                            {
+                              "color" : {
+                                "b" : 0,
+                                "g" : 0,
+                                "r" : 0
+                              },
+                              "opacity" : 1,
+                              "type" : "SOLID"
+                            }
+                          ],
+                          "fontFamily" : "SF Pro Text",
+                          "fontName" : {
+                            "family" : "SF Pro Text",
+                            "style" : "Bold"
+                          },
+                          "fontSize" : 12,
+                          "fontWeight" : "700",
+                          "height" : 16,
+                          "letterSpacing" : {
+                            "unit" : "PIXELS",
+                            "value" : 0
+                          },
+                          "lineHeight" : {
+                            "unit" : "PIXELS",
+                            "value" : 16
+                          },
+                          "name" : "8",
+                          "textAlignHorizontal" : "CENTER",
+                          "textAlignVertical" : "TOP",
+                          "textAutoResize" : "HEIGHT",
+                          "textDecoration" : "NONE",
+                          "type" : "TEXT",
+                          "width" : 21,
+                          "x" : 0,
+                          "y" : 2
+                        }
+                      ],
+                      "clipsContent" : false,
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 0.62,
+                            "g" : 0.84999999999999998,
+                            "r" : 0.20000000000000001
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "height" : 20,
+                      "name" : "Count",
+                      "topLeftRadius" : 10,
+                      "topRightRadius" : 10,
+                      "type" : "FRAME",
+                      "width" : 21,
+                      "x" : 51,
+                      "y" : 8
+                    },
+                    {
+                      "characters" : "Halo",
+                      "fills" : [
+                        {
+                          "color" : {
+                            "b" : 1,
+                            "g" : 1,
+                            "r" : 1
+                          },
+                          "opacity" : 1,
+                          "type" : "SOLID"
+                        }
+                      ],
+                      "fontFamily" : "SF Pro Text",
+                      "fontName" : {
+                        "family" : "SF Pro Text",
+                        "style" : "Semibold"
+                      },
+                      "fontSize" : 15,
+                      "fontWeight" : "590",
+                      "height" : 20,
+                      "letterSpacing" : {
+                        "unit" : "PIXELS",
+                        "value" : -0.23000000000000001
+                      },
+                      "lineHeight" : {
+                        "unit" : "PIXELS",
+                        "value" : 20
+                      },
+                      "name" : "Halo",
+                      "textAlignHorizontal" : "LEFT",
+                      "textAlignVertical" : "TOP",
+                      "textAutoResize" : "WIDTH_AND_HEIGHT",
+                      "textDecoration" : "NONE",
+                      "type" : "TEXT",
+                      "width" : 34,
+                      "x" : 12,
+                      "y" : 8
+                    }
+                  ],
+                  "clipsContent" : false,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.059999999999999998,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 36,
+                  "name" : "Chip – Halo",
+                  "topLeftRadius" : 18,
+                  "topRightRadius" : 18,
+                  "type" : "FRAME",
+                  "width" : 84,
+                  "x" : 22,
+                  "y" : 0
+                }
+              ],
+              "clipsContent" : true,
+              "fills" : [
+
+              ],
+              "height" : 36,
+              "name" : "Sign chips",
+              "type" : "FRAME",
+              "width" : 378,
+              "x" : -22,
+              "y" : 114
+            },
+            {
+              "characters" : "Pilih kata, tekan rekam, lalu peragakan isyaratnya setelah hitungan mundur (1,5 detik). Rekam 5× per kata, sedikit bervariasi. Rekam juga \"Netral\": tangan diam atau bergerak biasa.",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 0.45000000000000001,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Text",
+              "fontName" : {
+                "family" : "SF Pro Text",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 72,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Pilih kata, tekan rekam, lalu peragakan ",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 334,
+              "x" : 0,
+              "y" : 26
+            },
+            {
+              "characters" : "Rekam contoh isyarat",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Text",
+              "fontName" : {
+                "family" : "SF Pro Text",
+                "style" : "Semibold"
+              },
+              "fontSize" : 17,
+              "fontWeight" : "590",
+              "height" : 22,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.42999999999999999
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 22
+              },
+              "name" : "Rekam contoh isyarat",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 173,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 230,
+          "name" : "Content",
+          "type" : "FRAME",
+          "width" : 334,
+          "x" : 22,
+          "y" : 22
+        }
+      ],
+      "clipsContent" : true,
+      "effects" : [
+        {
+          "radius" : 30,
+          "type" : "BACKGROUND_BLUR",
+          "visible" : true
+        }
+      ],
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.13,
+            "g" : 0.12,
+            "r" : 0.12
+          },
+          "opacity" : 0.59999999999999998,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 274,
+      "name" : "Record panel",
+      "strokeAlign" : "INSIDE",
+      "strokes" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 0.080000000000000002,
+          "type" : "SOLID"
+        }
+      ],
+      "strokeWeight" : 1,
+      "topLeftRadius" : 30,
+      "topRightRadius" : 30,
+      "type" : "FRAME",
+      "width" : 378,
+      "x" : 12,
+      "y" : 558
+    },
+    {
+      "children" : [
+        {
+          "bottomLeftRadius" : 16,
+          "bottomRightRadius" : 16,
+          "children" : [
+            {
+              "characters" : "Rekam",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Text",
+              "fontName" : {
+                "family" : "SF Pro Text",
+                "style" : "Semibold"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "590",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Rekam",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 85,
+              "x" : 85,
+              "y" : 7
+            },
+            {
+              "characters" : "Latihan",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Text",
+              "fontName" : {
+                "family" : "SF Pro Text",
+                "style" : "Medium"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "510",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Latihan",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 85,
+              "x" : 0,
+              "y" : 7
+            },
+            {
+              "bottomLeftRadius" : 14,
+              "bottomRightRadius" : 14,
+              "effects" : [
+                {
+                  "blendMode" : "NORMAL",
+                  "color" : {
+                    "a" : 0.12,
+                    "b" : 0,
+                    "g" : 0,
+                    "r" : 0
+                  },
+                  "offset" : {
+                    "x" : 0,
+                    "y" : 3
+                  },
+                  "radius" : 8,
+                  "spread" : 0,
+                  "type" : "DROP_SHADOW",
+                  "visible" : true
+                }
+              ],
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.40000000000000002,
+                    "g" : 0.39000000000000001,
+                    "r" : 0.39000000000000001
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "height" : 28,
+              "name" : "Selected segment",
+              "topLeftRadius" : 14,
+              "topRightRadius" : 14,
+              "type" : "RECTANGLE",
+              "width" : 81,
+              "x" : 87,
+              "y" : 2
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.5,
+                "g" : 0.46000000000000002,
+                "r" : 0.46000000000000002
+              },
+              "opacity" : 0.23999999999999999,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 32,
+          "name" : "Mode picker",
+          "topLeftRadius" : 16,
+          "topRightRadius" : 16,
+          "type" : "FRAME",
+          "width" : 170,
+          "x" : 192,
+          "y" : 5.5
+        },
+        {
+          "characters" : "Belajar BISINDO",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 1,
+                "g" : 1,
+                "r" : 1
+              },
+              "opacity" : 0.45000000000000001,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Regular"
+          },
+          "fontSize" : 12,
+          "fontWeight" : "400",
+          "height" : 16,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : 0
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 16
+          },
+          "name" : "Belajar BISINDO",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 92,
+          "x" : 0,
+          "y" : 27
+        },
+        {
+          "characters" : "Isyarat",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 1,
+                "g" : 1,
+                "r" : 1
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Display",
+          "fontName" : {
+            "family" : "SF Pro Display",
+            "style" : "Bold"
+          },
+          "fontSize" : 20,
+          "fontWeight" : "700",
+          "height" : 25,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.45000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 25
+          },
+          "name" : "Isyarat",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 60,
+          "x" : 0,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 43,
+      "name" : "Top bar",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 70
+    },
+    {
+      "children" : [
+        {
+          "height" : 15,
+          "name" : "Levels",
+          "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"116.0\" height=\"15.0\" viewBox=\"0 0 116.0 15.0\" fill=\"none\"><rect x=\"0\" y=\"8.67\" width=\"3.33\" height=\"6.33\" rx=\"1\" fill=\"#FFFFFF\"\/>\n<rect x=\"5.67\" y=\"6.33\" width=\"3.33\" height=\"8.67\" rx=\"1\" fill=\"#FFFFFF\"\/>\n<rect x=\"11.33\" y=\"4\" width=\"3.33\" height=\"11\" rx=\"1\" fill=\"#FFFFFF\"\/>\n<rect x=\"17\" y=\"1.33\" width=\"3.33\" height=\"13.67\" rx=\"1\" fill=\"#FFFFFF\"\/>\n<g transform=\"translate(28.33 0.33)\">\n  <path d=\"M4 7.94 A8 8 0 0 1 15.33 7.94\" stroke=\"#FFFFFF\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M0.99 4.9 A12.3 12.3 0 0 1 18.34 4.9\" stroke=\"#FFFFFF\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M9.67 13.6 L7.2 11.13 A3.5 3.5 0 0 1 12.14 11.13 Z\" fill=\"#FFFFFF\"\/>\n<\/g>\n<rect x=\"55.67\" y=\"0.67\" width=\"26.33\" height=\"13.67\" rx=\"4\" fill=\"#FFFFFF\"\/>\n<path d=\"M83 5 C84.1 5.3 85 6.2 85 7.5 C85 8.8 84.1 9.7 83 10 Z\" fill=\"#FFFFFF\" fill-opacity=\"0.4\"\/><\/svg>",
+          "type" : "SVG",
+          "width" : 116,
+          "x" : 278.75,
+          "y" : 25
+        },
+        {
+          "bottomLeftRadius" : 18.5,
+          "bottomRightRadius" : 18.5,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 37,
+          "name" : "Dynamic Island",
+          "topLeftRadius" : 18.5,
+          "topRightRadius" : 18.5,
+          "type" : "RECTANGLE",
+          "width" : 125,
+          "x" : 138.5,
+          "y" : 11
+        },
+        {
+          "characters" : "9:41",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 1,
+                "g" : 1,
+                "r" : 1
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.42999999999999999
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Time",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 36,
+          "x" : 62.75,
+          "y" : 21.5
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 62,
+      "name" : "Status bar",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    },
+    {
+      "height" : 874,
+      "name" : "Readability scrim",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"874.0\" viewBox=\"0 0 402.0 874.0\" fill=\"none\"><defs><linearGradient id=\"s\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n  <stop offset=\"0\" stop-color=\"#000000\" stop-opacity=\"0.55\"\/><stop offset=\"0.333\" stop-color=\"#000000\" stop-opacity=\"0\"\/>\n  <stop offset=\"0.667\" stop-color=\"#000000\" stop-opacity=\"0\"\/><stop offset=\"1\" stop-color=\"#000000\" stop-opacity=\"0.6\"\/>\n<\/linearGradient><\/defs>\n<rect width=\"402.0\" height=\"874.0\" fill=\"url(#s)\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    },
+    {
+      "height" : 874,
+      "name" : "Hand skeleton",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"874.0\" viewBox=\"0 0 402.0 874.0\" fill=\"none\"><path d=\"M130.0 420.0 L98.0 390.0 L76.0 360.0 L64.0 334.0 L56.0 308.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M130.0 420.0 L108.0 328.0 L102.0 280.0 L99.0 250.0 L97.0 222.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M130.0 420.0 L131.0 322.0 L131.0 270.0 L132.0 238.0 L133.0 208.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M130.0 420.0 L153.0 327.0 L160.0 280.0 L164.0 252.0 L167.0 226.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M130.0 420.0 L172.0 340.0 L184.0 302.0 L191.0 280.0 L197.0 259.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M108.0 328.0 L131.0 322.0 L153.0 327.0 L172.0 340.0\" stroke=\"#FFFFFF\" stroke-opacity=\"0.75\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><circle cx=\"108.0\" cy=\"328.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"102.0\" cy=\"280.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"99.0\" cy=\"250.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"97.0\" cy=\"222.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"172.0\" cy=\"340.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"184.0\" cy=\"302.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"191.0\" cy=\"280.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"197.0\" cy=\"259.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"131.0\" cy=\"322.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"131.0\" cy=\"270.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"132.0\" cy=\"238.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"133.0\" cy=\"208.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"153.0\" cy=\"327.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"160.0\" cy=\"280.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"164.0\" cy=\"252.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"167.0\" cy=\"226.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"98.0\" cy=\"390.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"76.0\" cy=\"360.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"64.0\" cy=\"334.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"56.0\" cy=\"308.0\" r=\"4\" fill=\"#33D99E\"\/><circle cx=\"130.0\" cy=\"420.0\" r=\"4\" fill=\"#33D99E\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    },
+    {
+      "height" : 874,
+      "name" : "Camera feed",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"874.0\" viewBox=\"0 0 402.0 874.0\" fill=\"none\"><defs>\n  <linearGradient id=\"room\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3A332D\"\/><stop offset=\"1\" stop-color=\"#121010\"\/><\/linearGradient>\n  <radialGradient id=\"key\" cx=\"0.25\" cy=\"0.22\" r=\"0.6\"><stop offset=\"0\" stop-color=\"#8C6B4E\" stop-opacity=\"0.55\"\/><stop offset=\"1\" stop-color=\"#8C6B4E\" stop-opacity=\"0\"\/><\/radialGradient>\n  <radialGradient id=\"body\" cx=\"0.5\" cy=\"0.3\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#4A3C33\"\/><stop offset=\"1\" stop-color=\"#1B1715\"\/><\/radialGradient>\n<\/defs>\n<rect width=\"402.0\" height=\"874.0\" fill=\"url(#room)\"\/>\n<rect width=\"402.0\" height=\"874.0\" fill=\"url(#key)\"\/>\n<ellipse cx=\"236\" cy=\"330\" rx=\"74\" ry=\"92\" fill=\"url(#body)\"\/>\n<path d=\"M60 874 C60 640 130 520 236 512 C342 520 412 640 412 874 Z\" fill=\"url(#body)\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    }
+  ],
+  "clipsContent" : true,
+  "fills" : [
+    {
+      "color" : {
+        "b" : 0,
+        "g" : 0,
+        "r" : 0
+      },
+      "opacity" : 1,
+      "type" : "SOLID"
+    }
+  ],
+  "height" : 874,
+  "name" : "Isyarat – Rekam",
+  "type" : "FRAME",
+  "width" : 402,
+  "x" : 0,
+  "y" : 0
+}

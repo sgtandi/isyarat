@@ -1,0 +1,87 @@
+[
+  {
+    "path" : "Sen",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Sel",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Rab"
+  },
+  {
+    "path" : "Kam",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Jum",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Sab",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Min",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Bubble wrap – Desember 2026\/Day 2\/2",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "path" : "Bubble wrap – Desember 2026\/Day 3\/3",
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold",
+    "path" : "Bubble wrap – Desember 2026\/Day 4\/4"
+  },
+  {
+    "family" : "SF Pro Display",
+    "path" : "Streak card\/3",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro",
+    "style" : "Medium",
+    "path" : "Streak card\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "path" : "Pelajaran selesai\/1 dari 12",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Isyarat dipelajari\/5 dari 50",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Latihan minggu ini\/24 menit",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro",
+    "style" : "Semibold",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Status bar\/Time",
+    "style" : "Semibold"
+  }
+]

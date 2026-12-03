@@ -1,0 +1,42 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 0,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 34,
+    "label" : "Contoh",
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text",
+    "tint" : "#E6E6EA",
+    "width" : 96,
+    "x" : 123,
+    "y" : 27
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Pelajaran berikutnya",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 362,
+    "x" : 20,
+    "y" : 569
+  },
+  {
+    "component" : "Text",
+    "height" : 48,
+    "label" : "Ulangi",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "clear",
+    "width" : 160,
+    "x" : 121,
+    "y" : 633
+  }
+]

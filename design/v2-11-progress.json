@@ -1,0 +1,3622 @@
+{
+  "children" : [
+    {
+      "bottomLeftRadius" : 2.5,
+      "bottomRightRadius" : 2.5,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 5,
+      "name" : "Home indicator",
+      "topLeftRadius" : 2.5,
+      "topRightRadius" : 2.5,
+      "type" : "RECTANGLE",
+      "width" : 134,
+      "x" : 134,
+      "y" : 861
+    },
+    {
+      "children" : [
+        {
+          "height" : 15,
+          "name" : "Levels",
+          "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"116.0\" height=\"15.0\" viewBox=\"0 0 116.0 15.0\" fill=\"none\"><rect x=\"0\" y=\"8.67\" width=\"3.33\" height=\"6.33\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"5.67\" y=\"6.33\" width=\"3.33\" height=\"8.67\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"11.33\" y=\"4\" width=\"3.33\" height=\"11\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"17\" y=\"1.33\" width=\"3.33\" height=\"13.67\" rx=\"1\" fill=\"#111111\"\/>\n<g transform=\"translate(28.33 0.33)\">\n  <path d=\"M4 7.94 A8 8 0 0 1 15.33 7.94\" stroke=\"#111111\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M0.99 4.9 A12.3 12.3 0 0 1 18.34 4.9\" stroke=\"#111111\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M9.67 13.6 L7.2 11.13 A3.5 3.5 0 0 1 12.14 11.13 Z\" fill=\"#111111\"\/>\n<\/g>\n<rect x=\"55.67\" y=\"0.67\" width=\"26.33\" height=\"13.67\" rx=\"4\" fill=\"#111111\"\/>\n<path d=\"M83 5 C84.1 5.3 85 6.2 85 7.5 C85 8.8 84.1 9.7 83 10 Z\" fill=\"#111111\" fill-opacity=\"0.4\"\/><\/svg>",
+          "type" : "SVG",
+          "width" : 116,
+          "x" : 278.75,
+          "y" : 25
+        },
+        {
+          "bottomLeftRadius" : 18.5,
+          "bottomRightRadius" : 18.5,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 37,
+          "name" : "Dynamic Island",
+          "topLeftRadius" : 18.5,
+          "topRightRadius" : 18.5,
+          "type" : "RECTANGLE",
+          "width" : 125,
+          "x" : 138.5,
+          "y" : 11
+        },
+        {
+          "characters" : "9:41",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.42999999999999999
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Time",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 36,
+          "x" : 62.75,
+          "y" : 21.5
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 62,
+      "name" : "Status bar",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    },
+    {
+      "children" : [
+        {
+          "bottomLeftRadius" : 28,
+          "bottomRightRadius" : 28,
+          "children" : [
+            {
+              "characters" : "􀣋",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro",
+              "fontName" : {
+                "family" : "SF Pro",
+                "style" : "Semibold"
+              },
+              "fontSize" : 19,
+              "fontWeight" : "590",
+              "height" : 22,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 22
+              },
+              "name" : "Symbol",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 56,
+              "x" : 0,
+              "y" : 17
+            },
+            {
+              "children" : [
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.90000000000000002,
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 1
+                      },
+                      "radius" : 1.5,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.050000000000000003,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : -1.5
+                      },
+                      "radius" : 3,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 56,
+                  "name" : "Glass Effect",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 56,
+                  "x" : 0,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.93999999999999995,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 57,
+                  "name" : "White Backing",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 57,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.02,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 8
+                      },
+                      "radius" : 15,
+                      "spread" : 0,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : -1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : 1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 56,
+                  "name" : "Fill + Shadow",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 56,
+                  "x" : 0,
+                  "y" : 0
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+
+              ],
+              "height" : 56,
+              "name" : "BG",
+              "type" : "FRAME",
+              "width" : 56,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 56,
+          "name" : "Button - Liquid Glass - Symbol – Settings",
+          "topLeftRadius" : 28,
+          "topRightRadius" : 28,
+          "type" : "FRAME",
+          "width" : 56,
+          "x" : 326,
+          "y" : 0
+        },
+        {
+          "bottomLeftRadius" : 28,
+          "bottomRightRadius" : 28,
+          "children" : [
+            {
+              "bottomLeftRadius" : 2,
+              "bottomRightRadius" : 2,
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "height" : 4,
+              "name" : "Current",
+              "topLeftRadius" : 2,
+              "topRightRadius" : 2,
+              "type" : "RECTANGLE",
+              "width" : 4,
+              "x" : 97,
+              "y" : 44
+            },
+            {
+              "height" : 24,
+              "name" : "bubbles",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24.0\" height=\"24.0\" viewBox=\"0 0 24.0 24.0\" fill=\"none\"><circle cx=\"5.0\" cy=\"5.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"12.0\" cy=\"5.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"19.0\" cy=\"5.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"5.0\" cy=\"12.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"12.0\" cy=\"12.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"19.0\" cy=\"12.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"5.0\" cy=\"19.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"12.0\" cy=\"19.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><circle cx=\"19.0\" cy=\"19.0\" r=\"2.4\" fill=\"#FFFFFF\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 24,
+              "x" : 87,
+              "y" : 13
+            },
+            {
+              "height" : 24,
+              "name" : "hand.raised.fill",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"20.0\" height=\"24.0\" viewBox=\"0 0 20.0 24.0\" fill=\"none\"><rect x=\"3.6\" y=\"3.2\" width=\"3.2\" height=\"12\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"7.4\" y=\"0.6\" width=\"3.2\" height=\"14\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"11.2\" y=\"1.6\" width=\"3.2\" height=\"13\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"15\" y=\"4.6\" width=\"3.2\" height=\"11\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<path d=\"M3.6 12 H18.2 V16.5 C18.2 20.6 15.2 23.6 11.2 23.6 H9.6 C7.4 23.6 5.6 22.6 4.4 20.8 L0.7 15.2 C0.1 14.3 0.4 13.1 1.3 12.6 C2.1 12.1 3.1 12.3 3.6 13 Z\" fill=\"#7C7C7C\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 20,
+              "x" : 23,
+              "y" : 13
+            }
+          ],
+          "clipsContent" : false,
+          "effects" : [
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.17999999999999999,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 8
+              },
+              "radius" : 20,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            },
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.108,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 1
+              },
+              "radius" : 2,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            }
+          ],
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 56,
+          "name" : "Tabs – Kemajuan",
+          "topLeftRadius" : 28,
+          "topRightRadius" : 28,
+          "type" : "FRAME",
+          "width" : 132,
+          "x" : 20,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 56,
+      "name" : "Bottom bar",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 778
+    },
+    {
+      "children" : [
+        {
+          "characters" : "24 menit",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "590",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "24 menit",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 65,
+          "x" : 297,
+          "y" : 12
+        },
+        {
+          "characters" : "Latihan minggu ini",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Regular"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "400",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "Latihan minggu ini",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 126,
+          "x" : 0,
+          "y" : 12
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 44,
+      "name" : "Latihan minggu ini",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 649.14285714285711
+    },
+    {
+      "children" : [
+        {
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.12,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 0.5,
+          "name" : "Rule",
+          "type" : "RECTANGLE",
+          "width" : 362,
+          "x" : 0,
+          "y" : 43.5
+        },
+        {
+          "characters" : "5 dari 50",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "590",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "5 dari 50",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 65,
+          "x" : 297,
+          "y" : 12
+        },
+        {
+          "characters" : "Isyarat dipelajari",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Regular"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "400",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "Isyarat dipelajari",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 113,
+          "x" : 0,
+          "y" : 12
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 44,
+      "name" : "Isyarat dipelajari",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 605.14285714285711
+    },
+    {
+      "children" : [
+        {
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.12,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 0.5,
+          "name" : "Rule",
+          "type" : "RECTANGLE",
+          "width" : 362,
+          "x" : 0,
+          "y" : 43.5
+        },
+        {
+          "characters" : "1 dari 12",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "590",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "1 dari 12",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 60,
+          "x" : 302,
+          "y" : 12
+        },
+        {
+          "characters" : "Pelajaran selesai",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Regular"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "400",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.23000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "Pelajaran selesai",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 115,
+          "x" : 0,
+          "y" : 12
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 44,
+      "name" : "Pelajaran selesai",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 561.14285714285711
+    },
+    {
+      "bottomLeftRadius" : 24,
+      "bottomRightRadius" : 24,
+      "children" : [
+        {
+          "bottomLeftRadius" : 22,
+          "bottomRightRadius" : 22,
+          "children" : [
+            {
+              "characters" : "Latihan",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro",
+              "fontName" : {
+                "family" : "SF Pro",
+                "style" : "Medium"
+              },
+              "fontSize" : 17,
+              "fontWeight" : "510",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Label",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 118,
+              "x" : 0,
+              "y" : 13
+            },
+            {
+              "children" : [
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.90000000000000002,
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 1
+                      },
+                      "radius" : 1.5,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.050000000000000003,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : -1.5
+                      },
+                      "radius" : 3,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 44,
+                  "name" : "Glass Effect",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 118,
+                  "x" : 0,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 0.91764705882352937,
+                        "g" : 0.90196078431372551,
+                        "r" : 0.90196078431372551
+                      },
+                      "opacity" : 1,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 45,
+                  "name" : "Tint",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 119,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.93999999999999995,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 45,
+                  "name" : "White Backing",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 119,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.02,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 8
+                      },
+                      "radius" : 15,
+                      "spread" : 0,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : -1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : 1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 44,
+                  "name" : "Fill + Shadow",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 118,
+                  "x" : 0,
+                  "y" : 0
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+
+              ],
+              "height" : 44,
+              "name" : "BG",
+              "type" : "FRAME",
+              "width" : 118,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 44,
+          "name" : "Button - Liquid Glass - Text",
+          "topLeftRadius" : 22,
+          "topRightRadius" : 22,
+          "type" : "FRAME",
+          "width" : 118,
+          "x" : 228,
+          "y" : 18
+        },
+        {
+          "characters" : "hari berturut-turut",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Regular"
+          },
+          "fontSize" : 13,
+          "fontWeight" : "400",
+          "height" : 18,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.080000000000000002
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 18
+          },
+          "name" : "hari berturut-turut",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 112,
+          "x" : 78,
+          "y" : 44
+        },
+        {
+          "characters" : "3",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Display",
+          "fontName" : {
+            "family" : "SF Pro Display",
+            "style" : "Semibold"
+          },
+          "fontSize" : 22,
+          "fontWeight" : "590",
+          "height" : 28,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.26000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 28
+          },
+          "name" : "3",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 15,
+          "x" : 78,
+          "y" : 14
+        },
+        {
+          "bottomLeftRadius" : 24,
+          "bottomRightRadius" : 24,
+          "children" : [
+            {
+              "height" : 24,
+              "name" : "bubbles",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24.0\" height=\"24.0\" viewBox=\"0 0 24.0 24.0\" fill=\"none\"><circle cx=\"5.0\" cy=\"5.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"12.0\" cy=\"5.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"19.0\" cy=\"5.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"5.0\" cy=\"12.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"12.0\" cy=\"12.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"19.0\" cy=\"12.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"5.0\" cy=\"19.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"12.0\" cy=\"19.0\" r=\"2.4\" fill=\"#127A55\"\/><circle cx=\"19.0\" cy=\"19.0\" r=\"2.4\" fill=\"#127A55\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 24,
+              "x" : 12,
+              "y" : 12
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.62,
+                "g" : 0.84999999999999998,
+                "r" : 0.20000000000000001
+              },
+              "opacity" : 0.20000000000000001,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 48,
+          "name" : "Icon tile",
+          "topLeftRadius" : 24,
+          "topRightRadius" : 24,
+          "type" : "FRAME",
+          "width" : 48,
+          "x" : 16,
+          "y" : 16
+        }
+      ],
+      "clipsContent" : false,
+      "effects" : [
+        {
+          "blendMode" : "NORMAL",
+          "color" : {
+            "a" : 0.10000000000000001,
+            "b" : 0,
+            "g" : 0,
+            "r" : 0
+          },
+          "offset" : {
+            "x" : 0,
+            "y" : 10
+          },
+          "radius" : 28,
+          "spread" : 0,
+          "type" : "DROP_SHADOW",
+          "visible" : true
+        },
+        {
+          "blendMode" : "NORMAL",
+          "color" : {
+            "a" : 0.059999999999999998,
+            "b" : 0,
+            "g" : 0,
+            "r" : 0
+          },
+          "offset" : {
+            "x" : 0,
+            "y" : 1
+          },
+          "radius" : 2,
+          "spread" : 0,
+          "type" : "DROP_SHADOW",
+          "visible" : true
+        }
+      ],
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 80,
+      "name" : "Streak card",
+      "topLeftRadius" : 24,
+      "topRightRadius" : 24,
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 459.14285714285717
+    },
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay –\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay –)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day –",
+          "opacity" : 0.45000000000000001,
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 348.28571428571428,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay –\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay –)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day –",
+          "opacity" : 0.45000000000000001,
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 290.85714285714289,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay –\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay –)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day –",
+          "opacity" : 0.45000000000000001,
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 233.42857142857144,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "characters" : "31",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "31",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 31\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 31)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 31",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 176,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "characters" : "30",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "30",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 30\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 30)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 30",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 118.57142857142858,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "characters" : "29",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "29",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 29\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 29)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 29",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 61.142857142857146,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "characters" : "28",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "28",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 28\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 28)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 28",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 3.7142857142857153,
+          "y" : 237.71428571428572
+        },
+        {
+          "children" : [
+            {
+              "characters" : "27",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "27",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 27\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 27)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 27",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 348.28571428571428,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "26",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "26",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 26\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 26)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 26",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 290.85714285714289,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "25",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "25",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 25\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 25)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 25",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 233.42857142857144,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "24",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "24",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 24\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 24)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 24",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 176,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "23",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "23",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 23\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 23)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 23",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 118.57142857142858,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "22",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "22",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 22\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 22)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 22",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 61.142857142857146,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "21",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "21",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 21\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 21)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 21",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 3.7142857142857153,
+          "y" : 180.28571428571428
+        },
+        {
+          "children" : [
+            {
+              "characters" : "20",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "20",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 20\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 20)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 20",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 348.28571428571428,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "19",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "19",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 19\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 19)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 19",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 290.85714285714289,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "18",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "18",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 18\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 18)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 18",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 233.42857142857144,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "17",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "17",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 17\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 17)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 17",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 176,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "16",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "16",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 16\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 16)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 16",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 118.57142857142858,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "15",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "15",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 15\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 15)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 15",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 61.142857142857146,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "14",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "14",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 14\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 14)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 14",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 3.7142857142857153,
+          "y" : 122.85714285714286
+        },
+        {
+          "children" : [
+            {
+              "characters" : "13",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "13",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 13\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 13)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 13",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 348.28571428571428,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "12",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "12",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 12\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 12)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 12",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 290.85714285714289,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "11",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "11",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 11\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 11)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 11",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 233.42857142857144,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "10",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "10",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 10\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 10)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 10",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 176,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "9",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "9",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 9\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 9)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 9",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 118.57142857142858,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "8",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "8",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 8\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 8)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 8",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 61.142857142857146,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "7",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "7",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 7\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 7)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 7",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 3.7142857142857153,
+          "y" : 65.428571428571431
+        },
+        {
+          "children" : [
+            {
+              "characters" : "6",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "6",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 6\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 6)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 6",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 348.28571428571428,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "characters" : "5",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "5",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 5\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 5)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 5",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 290.85714285714289,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "characters" : "4",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.84999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Semibold"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "590",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "4",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><path d=\"M47.75 25.0 L45.861549107910605 35.046392559376585 L37.02063845092968 40.07340385084906 L29.99675878404568 46.892230642723334 L20.902475648854615 42.952427170562814 L10.309842143431048 43.420875306141625 L5.542691613362102 34.37014586931568 L2.354252976880293 25.000000000000004 L4.869258055765286 15.305545621892442 L13.286333017417356 10.311526195252206 L19.992390603164854 3.060229716467852 L29.238847569797763 6.428395352271689 L40.133785978181066 6.022832624684966 L44.42454665950855 15.64563134693811 Z\" fill=\"#E6E6E8\" stroke=\"#C8C8CD\" stroke-width=\"0.8\" stroke-linejoin=\"round\"\/>\n<path d=\"M11.25 17.5 L23.75 26.25 L37.5 15.0 M22.5 26.25 L20.0 40.0 M30.0 31.25 L40.0 35.0\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" stroke-linecap=\"round\"\/>\n<path d=\"M12.5 18.75 L24.5 27.500000000000004 L38.0 16.5\" stroke=\"#B9B9BF\" stroke-width=\"0.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 4",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 233.42857142857144,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "characters" : "3",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.84999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Semibold"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "590",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "3",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><path d=\"M47.75 25.0 L45.861549107910605 35.046392559376585 L37.02063845092968 40.07340385084906 L29.99675878404568 46.892230642723334 L20.902475648854615 42.952427170562814 L10.309842143431048 43.420875306141625 L5.542691613362102 34.37014586931568 L2.354252976880293 25.000000000000004 L4.869258055765286 15.305545621892442 L13.286333017417356 10.311526195252206 L19.992390603164854 3.060229716467852 L29.238847569797763 6.428395352271689 L40.133785978181066 6.022832624684966 L44.42454665950855 15.64563134693811 Z\" fill=\"#E6E6E8\" stroke=\"#C8C8CD\" stroke-width=\"0.8\" stroke-linejoin=\"round\"\/>\n<path d=\"M11.25 17.5 L23.75 26.25 L37.5 15.0 M22.5 26.25 L20.0 40.0 M30.0 31.25 L40.0 35.0\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" stroke-linecap=\"round\"\/>\n<path d=\"M12.5 18.75 L24.5 27.500000000000004 L38.0 16.5\" stroke=\"#B9B9BF\" stroke-width=\"0.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 3",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 176,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "characters" : "2",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.84999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Semibold"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "590",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "2",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><path d=\"M47.75 25.0 L45.861549107910605 35.046392559376585 L37.02063845092968 40.07340385084906 L29.99675878404568 46.892230642723334 L20.902475648854615 42.952427170562814 L10.309842143431048 43.420875306141625 L5.542691613362102 34.37014586931568 L2.354252976880293 25.000000000000004 L4.869258055765286 15.305545621892442 L13.286333017417356 10.311526195252206 L19.992390603164854 3.060229716467852 L29.238847569797763 6.428395352271689 L40.133785978181066 6.022832624684966 L44.42454665950855 15.64563134693811 Z\" fill=\"#E6E6E8\" stroke=\"#C8C8CD\" stroke-width=\"0.8\" stroke-linejoin=\"round\"\/>\n<path d=\"M11.25 17.5 L23.75 26.25 L37.5 15.0 M22.5 26.25 L20.0 40.0 M30.0 31.25 L40.0 35.0\" stroke=\"#FFFFFF\" stroke-width=\"1.2\" stroke-linecap=\"round\"\/>\n<path d=\"M12.5 18.75 L24.5 27.500000000000004 L38.0 16.5\" stroke=\"#B9B9BF\" stroke-width=\"0.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 2",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 118.57142857142858,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "characters" : "1",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.34999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro Rounded",
+              "fontName" : {
+                "family" : "SF Pro Rounded",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.080000000000000002
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "1",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 50,
+              "x" : 0,
+              "y" : 16
+            },
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay 1\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay 1)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day 1",
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 61.142857142857146,
+          "y" : 8
+        },
+        {
+          "children" : [
+            {
+              "height" : 50,
+              "name" : "Bubble",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"50.0\" height=\"50.0\" viewBox=\"0 0 50.0 50.0\" fill=\"none\"><defs>\n  <radialGradient id=\"bDay –\" cx=\"0.42\" cy=\"0.36\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#FFFFFF\"\/><stop offset=\"0.7\" stop-color=\"#ECECEE\"\/><stop offset=\"1\" stop-color=\"#D3D3D8\"\/><\/radialGradient>\n<\/defs>\n<circle cx=\"25.0\" cy=\"26.5\" r=\"24.0\" fill=\"#000000\" fill-opacity=\"0.06\"\/>\n<circle cx=\"25.0\" cy=\"25.0\" r=\"24.0\" fill=\"url(#bDay –)\" stroke=\"#FFFFFF\" stroke-width=\"1.4\"\/>\n<ellipse cx=\"17.0\" cy=\"14.000000000000002\" rx=\"7.5\" ry=\"4.0\" transform=\"rotate(-35 17.0 14.000000000000002)\" fill=\"#FFFFFF\" fill-opacity=\"0.95\"\/>\n<path d=\"M38.75 28.749999999999996 A15.5 15.5 0 0 1 26.25 40.5\" stroke=\"#FFFFFF\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 50,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 50,
+          "name" : "Day –",
+          "opacity" : 0.45000000000000001,
+          "type" : "FRAME",
+          "width" : 50,
+          "x" : 3.7142857142857153,
+          "y" : 8
+        },
+        {
+          "height" : 325.14285714285717,
+          "name" : "Sheet sheen",
+          "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"325.14285714285717\" viewBox=\"0 0 402.0 325.14285714285717\" fill=\"none\"><defs><linearGradient id=\"sh\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFFFFF\" stop-opacity=\"0.5\"\/><stop offset=\"0.5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"\/><stop offset=\"1\" stop-color=\"#FFFFFF\" stop-opacity=\"0.35\"\/><\/linearGradient><\/defs><rect width=\"402.0\" height=\"325.14285714285717\" fill=\"url(#sh)\"\/><\/svg>",
+          "type" : "SVG",
+          "width" : 402,
+          "x" : 0,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.93000000000000005,
+            "g" : 0.92500000000000004,
+            "r" : 0.92500000000000004
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 325.14285714285717,
+      "name" : "Bubble wrap – Desember 2026",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 178
+    },
+    {
+      "characters" : "Min",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Min",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 344.57142857142856,
+      "y" : 158
+    },
+    {
+      "characters" : "Sab",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Sab",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 287.14285714285717,
+      "y" : 158
+    },
+    {
+      "characters" : "Jum",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Jum",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 229.71428571428572,
+      "y" : 158
+    },
+    {
+      "characters" : "Kam",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Kam",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 172.28571428571428,
+      "y" : 158
+    },
+    {
+      "characters" : "Rab",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Rab",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 114.85714285714286,
+      "y" : 158
+    },
+    {
+      "characters" : "Sel",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Sel",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 57.428571428571431,
+      "y" : 158
+    },
+    {
+      "characters" : "Sen",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.5,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Semibold"
+      },
+      "fontSize" : 11,
+      "fontWeight" : "590",
+      "height" : 13,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : 0.059999999999999998
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 13
+      },
+      "name" : "Sen",
+      "textAlignHorizontal" : "CENTER",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 57.428571428571431,
+      "x" : 0,
+      "y" : 158
+    },
+    {
+      "characters" : "Satu gelembung pecah untuk tiap hari Anda berlatih.",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.55000000000000004,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Text",
+      "fontName" : {
+        "family" : "SF Pro Text",
+        "style" : "Regular"
+      },
+      "fontSize" : 15,
+      "fontWeight" : "400",
+      "height" : 20,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : -0.23000000000000001
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 20
+      },
+      "name" : "Satu gelembung pecah untuk tiap hari And",
+      "textAlignHorizontal" : "LEFT",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "WIDTH_AND_HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 361,
+      "x" : 20,
+      "y" : 116
+    },
+    {
+      "characters" : "Kemajuan",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "SF Pro Display",
+      "fontName" : {
+        "family" : "SF Pro Display",
+        "style" : "Regular"
+      },
+      "fontSize" : 34,
+      "fontWeight" : "400",
+      "height" : 40,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : -1
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 40
+      },
+      "name" : "Kemajuan",
+      "textAlignHorizontal" : "LEFT",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "WIDTH_AND_HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 135,
+      "x" : 20,
+      "y" : 72
+    },
+    {
+      "height" : 874,
+      "name" : "Dot grid",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"874.0\" viewBox=\"0 0 402.0 874.0\" fill=\"none\"><path d=\"M8.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 \" fill=\"#000000\" fill-opacity=\"0.07\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    }
+  ],
+  "clipsContent" : true,
+  "fills" : [
+    {
+      "color" : {
+        "b" : 0.94499999999999995,
+        "g" : 0.95299999999999996,
+        "r" : 0.95299999999999996
+      },
+      "opacity" : 1,
+      "type" : "SOLID"
+    }
+  ],
+  "height" : 874,
+  "name" : "11 Progress – bubble wrap",
+  "type" : "FRAME",
+  "width" : 402,
+  "x" : 0,
+  "y" : 0
+}

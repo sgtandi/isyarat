@@ -1,0 +1,82 @@
+[
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Ajarkan isyarat"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Reference (self-check)\/Label\/Contoh: Senang",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Record panel\/Content\/Rekam contoh isyarat",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Halo",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Count\/8",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Saya\/Saya",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Bold",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Saya\/Count\/6"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Senang\/Senang",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Bold",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Senang\/Count\/2"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Bertemu\/Bertemu",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Bertemu\/Count\/0",
+    "family" : "SF Pro Text",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Kamu\/Kamu",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Kamu\/Count\/0",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Netral\/Netral",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Netral\/Count\/5",
+    "style" : "Bold",
+    "family" : "SF Pro Text"
+  }
+]

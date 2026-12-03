@@ -1,0 +1,27 @@
+[
+  {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson bar\/Perkenalan",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera",
+    "style" : "Medium"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Mulai",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 362,
+    "x" : 20,
+    "y" : 782
+  }
+]

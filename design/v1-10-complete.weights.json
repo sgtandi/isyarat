@@ -1,0 +1,67 @@
+[
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Lesson bar\/Perkenalan",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Practice panel\/Content\/Header\/PERKENALAN",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Practice panel\/Content\/Header\/5 dari 5",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Practice panel\/Content\/Sentence\/Halo,",
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Practice panel\/Content\/Sentence\/saya",
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/senang"
+  },
+  {
+    "family" : "SF Pro Display",
+    "path" : "Practice panel\/Content\/Sentence\/bertemu",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/kamu."
+  },
+  {
+    "path" : "Completion\/Kalimat selesai!",
+    "family" : "SF Pro Display",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Completion\/“Halo, saya senang bertemu kamu.”",
+    "family" : "SF Pro Display"
+  },
+  {
+    "path" : "Completion\/Button – Pelajaran berikutnya\/Pelajaran berikutnya",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Completion\/Button – Ulangi\/Ulangi",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

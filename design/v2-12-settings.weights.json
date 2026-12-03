@@ -1,0 +1,27 @@
+[
+  {
+    "family" : "SF Pro",
+    "path" : "Button - Liquid Glass - Symbol – Back – Belajar\/Symbol",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Section 1\/Latihan"
+  },
+  {
+    "path" : "Section 3\/Rekaman",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Section 4\/Tentang",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

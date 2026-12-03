@@ -1,0 +1,27 @@
+[
+  {
+    "family" : "SF Pro Text",
+    "path" : "Lesson bar\/Perkenalan",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Kamera belum diizinkan",
+    "style" : "Bold",
+    "family" : "SF Pro Display"
+  },
+  {
+    "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera",
+    "family" : "SF Pro Text",
+    "style" : "Medium"
+  },
+  {
+    "path" : "Button – Buka Pengaturan\/Buka Pengaturan",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

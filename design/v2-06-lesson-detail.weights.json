@@ -1,0 +1,62 @@
+[
+  {
+    "path" : "Button - Liquid Glass - Symbol – Back\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Siapa nama kamu?",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Sign card – Siapa\/Isyarat 1 dari 3",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "PT Serif",
+    "path" : "Sign card – Siapa\/Siapa",
+    "style" : "Bold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Sign card – Nama\/Isyarat 2 dari 3"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Sign card – Nama\/Nama"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Sign card – Kamu\/Isyarat 3 dari 3",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Sign card – Kamu\/Kamu",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "path" : "“Nama” — isyarat 2 dari 3",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

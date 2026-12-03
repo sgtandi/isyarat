@@ -1,0 +1,27 @@
+[
+  {
+    "style" : "Bold",
+    "path" : "Pengaturan",
+    "family" : "SF Pro Display"
+  },
+  {
+    "path" : "Section 1\/Latihan",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Section 3\/Rekaman",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Section 4\/Tentang"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

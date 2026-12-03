@@ -1,0 +1,82 @@
+[
+  {
+    "family" : "SF Pro",
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+  },
+  {
+    "path" : "Lesson bar\/Perkenalan",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/Halo,",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/saya"
+  },
+  {
+    "family" : "PT Serif",
+    "path" : "Lesson sheet\/Sentence\/senang",
+    "style" : "Bold"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/bertemu"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Prompt\/Kamu",
+    "family" : "PT Serif"
+  },
+  {
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Completed lesson\/Perkenalan · Pelajaran 1",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Completed lesson\/Done\/Selesai",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Completed lesson\/Halo, saya senang bertemu kamu.",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "family" : "SF Pro",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

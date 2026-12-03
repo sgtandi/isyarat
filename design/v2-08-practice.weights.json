@@ -1,0 +1,77 @@
+[
+  {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "style" : "Semibold",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Lesson bar\/Perkenalan",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/Halo,",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/saya",
+    "style" : "Bold",
+    "family" : "PT Serif"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/senang",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "style" : "Bold",
+    "family" : "PT Serif"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "family" : "PT Serif"
+  },
+  {
+    "path" : "Lesson sheet\/Prompt\/Senang",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "family" : "SF Pro",
+    "style" : "Medium",
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "family" : "SF Pro Rounded",
+    "path" : "Lesson sheet\/Step row\/Step 3 – Senang\/Badge\/3",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Lesson sheet\/Step row\/Step 3 – Senang\/Senang"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 4 – Bertemu\/Badge\/4",
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5",
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Perkenalan · Pelajaran 2 dari 3"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Bold",
+    "path" : "Siapa nama kamu?"
+  },
+  {
+    "path" : "Isyarat dalam kalimat ini",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Signs\/Sign 1 – Siapa\/Siapa",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Signs\/Sign 2 – Nama\/Nama",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Signs\/Sign 3 – Kamu\/Kamu",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Button – Ajarkan 2 isyarat\/Ajarkan 2 isyarat"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

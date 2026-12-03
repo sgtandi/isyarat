@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Text",
+    "height" : 44,
+    "label" : "Lanjutkan",
+    "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 132,
+    "x" : 18,
+    "y" : 127
+  },
+  {
+    "component" : "Symbol",
+    "height" : 56,
+    "label" : "􀣋",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings",
+    "tint" : "clear",
+    "width" : 56,
+    "x" : 326,
+    "y" : 0
+  }
+]

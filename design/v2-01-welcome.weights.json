@@ -1,0 +1,42 @@
+[
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Card – Halo\/Perkenalan"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Card – Halo\/Halo"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Card – Terima kasih\/Sehari-hari",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Card – Terima kasih\/Terima kasih",
+    "style" : "Bold",
+    "family" : "PT Serif"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Card – Sampai jumpa\/Perkenalan",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "PT Serif",
+    "path" : "Card – Sampai jumpa\/Sampai jumpa",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

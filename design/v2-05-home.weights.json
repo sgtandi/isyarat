@@ -1,0 +1,62 @@
+[
+  {
+    "path" : "Lesson card 1 – done\/Perkenalan · Pelajaran 1",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Lesson card 1 – done\/Done\/Selesai",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "PT Serif",
+    "path" : "Lesson card 1 – done\/Halo, saya senang bertemu kamu.",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Lesson card 2 – current\/Siapa nama kamu?",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text\/Label",
+    "family" : "SF Pro"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Lesson card 3 – next\/Sampai jumpa besok."
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Lesson card 1 – next\/Keluarga · Pelajaran 1",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson card 1 – next\/Ini ibu saya.",
+    "style" : "Bold",
+    "family" : "PT Serif"
+  },
+  {
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

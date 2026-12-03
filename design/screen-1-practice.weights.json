@@ -1,0 +1,82 @@
+[
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Display",
+    "path" : "Top bar\/Isyarat",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Top bar\/Mode picker\/Latihan",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Top bar\/Mode picker\/Rekam",
+    "family" : "SF Pro Text",
+    "style" : "Medium"
+  },
+  {
+    "path" : "Practice panel\/Content\/Header\/PERKENALAN",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Header\/2 dari 5"
+  },
+  {
+    "path" : "Practice panel\/Content\/Sentence\/Halo,",
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/saya",
+    "family" : "SF Pro Display"
+  },
+  {
+    "path" : "Practice panel\/Content\/Sentence\/senang",
+    "style" : "Semibold",
+    "family" : "SF Pro Display"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/bertemu"
+  },
+  {
+    "path" : "Practice panel\/Content\/Sentence\/kamu.",
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Practice panel\/Content\/Prompt\/Senang",
+    "style" : "Bold",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4"
+  },
+  {
+    "path" : "Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
+  }
+]

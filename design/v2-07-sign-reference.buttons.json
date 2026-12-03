@@ -1,0 +1,32 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Sheet\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 338,
+    "y" : 20
+  },
+  {
+    "component" : "Symbol",
+    "height" : 40,
+    "label" : "􀊆",
+    "path" : "Sheet\/Reference video\/Button - Liquid Glass - Symbol – Pause",
+    "tint" : "clear",
+    "width" : 40,
+    "x" : 10,
+    "y" : 234
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Rekam ulang isyarat ini",
+    "path" : "Sheet\/Button - Liquid Glass - Text",
+    "tint" : "clear",
+    "width" : 362,
+    "x" : 20,
+    "y" : 716
+  }
+]

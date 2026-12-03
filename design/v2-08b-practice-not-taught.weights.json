@@ -1,0 +1,87 @@
+[
+  {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "style" : "Semibold",
+    "family" : "SF Pro"
+  },
+  {
+    "path" : "Lesson bar\/Perkenalan",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/Halo,"
+  },
+  {
+    "family" : "PT Serif",
+    "path" : "Lesson sheet\/Sentence\/saya",
+    "style" : "Bold"
+  },
+  {
+    "family" : "PT Serif",
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/senang"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "family" : "PT Serif",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "family" : "PT Serif"
+  },
+  {
+    "path" : "Lesson sheet\/Needs training\/Ajari aplikasi dulu",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Lesson sheet\/Needs training\/Button - Liquid Glass - Text\/Label",
+    "family" : "SF Pro",
+    "style" : "Medium"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Badge\/1",
+    "style" : "Semibold",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Halo",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold",
+    "path" : "Lesson sheet\/Step row\/Step 2 – Saya\/Badge\/2"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 3 – Senang\/Badge\/3",
+    "style" : "Semibold",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "path" : "Lesson sheet\/Step row\/Step 4 – Bertemu\/Badge\/4",
+    "style" : "Semibold",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "family" : "SF Pro Rounded",
+    "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

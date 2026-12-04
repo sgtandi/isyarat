@@ -22,7 +22,7 @@ targets:
         INFOPLIST_KEY_NSCameraUsageDescription: "Isyarat memakai kamera depan untuk membaca gerakan tangan Anda. Video diproses di iPhone ini dan tidak disimpan atau dikirim ke mana pun."
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
-        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleDarkContent
         TARGETED_DEVICE_FAMILY: "1"
   IsyaratTests:
     type: bundle.unit-test

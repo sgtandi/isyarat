@@ -4,8 +4,8 @@ import SwiftUI
 struct IsyaratApp: App {
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .preferredColorScheme(.dark)
+            AppShell()
+                .preferredColorScheme(.light)
         }
     }
 }

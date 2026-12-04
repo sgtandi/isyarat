@@ -1,8 +1,8 @@
 [
   {
-    "family" : "SF Pro",
     "style" : "Semibold",
-    "path" : "Button - Liquid Glass - Symbol – Back\/Symbol"
+    "path" : "Button - Liquid Glass - Symbol – Back\/Symbol",
+    "family" : "SF Pro"
   },
   {
     "family" : "Inter",
@@ -10,53 +10,53 @@
     "path" : "Siapa nama kamu?"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Sign card – Siapa\/Isyarat 1 dari 3"
   },
   {
     "path" : "Sign card – Siapa\/Siapa",
-    "family" : "Inter",
-    "style" : "Bold"
+    "style" : "Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Sign card – Nama\/Isyarat 2 dari 3",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
+    "family" : "Inter",
     "path" : "Sign card – Nama\/Nama",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Sign card – Kamu\/Isyarat 3 dari 3"
+  },
+  {
+    "path" : "Sign card – Kamu\/Kamu",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Sign card – Kamu\/Isyarat 3 dari 3"
-  },
-  {
     "family" : "Inter",
-    "style" : "Bold",
-    "path" : "Sign card – Kamu\/Kamu"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
     "path" : "“Nama” — isyarat 2 dari 3"
   },
   {
     "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "Inter",
-    "style" : "Medium"
-  },
-  {
     "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter"
   },
   {
-    "path" : "Status bar\/Time",
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   }
 ]

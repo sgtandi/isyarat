@@ -5,53 +5,53 @@
     "path" : "Plan slip\/Rencana belajar"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Plan slip\/Keluarga dan teman Tuli"
   },
   {
     "path" : "Plan slip\/Baru mulai",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Plan slip\/Unit 1 · Perkenalan",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
+    "family" : "Inter",
     "path" : "Plan slip\/5 menit sehari",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Plan slip\/19.00, Senin–Jumat",
     "family" : "Inter",
     "style" : "Semi Bold"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Plan slip\/19.00, Senin–Jumat"
-  },
-  {
     "family" : "Inter",
-    "style" : "Semi Bold",
     "path" : "Pelajaran pertama"
   },
   {
     "path" : "Lesson card 1 – next\/Perkenalan · Pelajaran 1",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
     "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
     "style" : "Bold",
-    "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu.",
-    "family" : "Inter"
+    "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu."
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter",
     "style" : "Medium",
-    "family" : "Inter"
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Status bar\/Time"
   }
 ]

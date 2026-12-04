@@ -1,13 +1,13 @@
 [
   {
-    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+    "style" : "Semibold"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Lesson bar\/Perkenalan"
+    "path" : "Lesson bar\/Perkenalan",
+    "family" : "Inter"
   },
   {
     "style" : "Semi Bold",
@@ -15,19 +15,19 @@
     "family" : "Inter"
   },
   {
-    "style" : "Bold",
     "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu.",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Bold"
   },
   {
-    "path" : "Section – Langkah pelajaran ini\/Langkah pelajaran ini",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "path" : "Section – Langkah pelajaran ini\/Langkah pelajaran ini"
   },
   {
-    "path" : "Step 1 – Kenali\/Number\/1",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "path" : "Step 1 – Kenali\/Number\/1"
   },
   {
     "path" : "Step 1 – Kenali\/Kenali",
@@ -35,9 +35,9 @@
     "style" : "Semi Bold"
   },
   {
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "path" : "Step 2 – Ajari aplikasi\/Number\/2",
-    "style" : "Semi Bold"
+    "path" : "Step 2 – Ajari aplikasi\/Number\/2"
   },
   {
     "family" : "Inter",
@@ -45,23 +45,23 @@
     "path" : "Step 2 – Ajari aplikasi\/Ajari aplikasi"
   },
   {
-    "family" : "Inter",
     "path" : "Step 3 – Peragakan\/Number\/3",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "path" : "Step 3 – Peragakan\/Peragakan",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "path" : "Step 3 – Peragakan\/Peragakan"
   },
   {
     "family" : "Inter",
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
   }
 ]

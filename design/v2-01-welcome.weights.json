@@ -1,42 +1,42 @@
 [
   {
     "path" : "Card – Halo\/Perkenalan",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
+    "family" : "Inter",
     "path" : "Card – Halo\/Halo",
+    "style" : "Bold"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Card – Terima kasih\/Sehari-hari"
+  },
+  {
+    "path" : "Card – Terima kasih\/Terima kasih",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
     "style" : "Semi Bold",
-    "path" : "Card – Terima kasih\/Sehari-hari",
-    "family" : "Inter"
-  },
-  {
     "family" : "Inter",
-    "style" : "Bold",
-    "path" : "Card – Terima kasih\/Terima kasih"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
     "path" : "Card – Sampai jumpa\/Perkenalan"
   },
   {
     "path" : "Card – Sampai jumpa\/Sampai jumpa",
-    "family" : "Inter",
-    "style" : "Bold"
-  },
-  {
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
+    "style" : "Bold",
     "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Status bar\/Time"
   }
 ]

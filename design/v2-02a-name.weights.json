@@ -1,22 +1,22 @@
 [
   {
+    "family" : "SF Pro",
     "style" : "Semibold",
-    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
-    "family" : "SF Pro"
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol"
   },
   {
+    "path" : "Top bar\/Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
-    "style" : "Medium",
-    "path" : "Top bar\/Button - Liquid Glass - Text\/Label"
+    "style" : "Medium"
   },
   {
-    "family" : "Inter",
     "style" : "Medium",
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

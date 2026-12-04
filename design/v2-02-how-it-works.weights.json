@@ -1,32 +1,32 @@
 [
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Step 1 – Lihat contohnya\/Lihat contohnya"
   },
   {
-    "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya",
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya"
+  },
+  {
+    "path" : "Step 3 – Peragakan di depan kamera\/Peragakan di depan kamera",
     "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
-    "path" : "Step 3 – Peragakan di depan kamera\/Peragakan di depan kamera",
-    "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang"
   },
   {
+    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
-    "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label"
+    "style" : "Medium"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   }
 ]

@@ -1,23 +1,23 @@
 [
   {
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "style" : "Semibold"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Lesson bar\/Perkenalan"
   },
   {
     "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Sentence\/Halo,",
-    "family" : "Inter",
-    "style" : "Bold"
+    "style" : "Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Sentence\/saya",
@@ -30,39 +30,44 @@
     "path" : "Lesson sheet\/Sentence\/senang"
   },
   {
-    "family" : "Inter",
     "path" : "Lesson sheet\/Sentence\/bertemu",
-    "style" : "Bold"
+    "style" : "Bold",
+    "family" : "Inter"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "style" : "Bold",
     "family" : "Inter",
-    "style" : "Bold"
-  },
-  {
-    "family" : "Inter",
-    "path" : "Lesson sheet\/Prompt\/Kamu",
-    "style" : "Bold"
+    "path" : "Lesson sheet\/Sentence\/kamu."
   },
   {
     "family" : "Inter",
+    "style" : "Bold",
+    "path" : "Lesson sheet\/Prompt\/Kamu"
+  },
+  {
     "style" : "Medium",
-    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label"
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
   },
   {
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "path" : "Completed lesson\/Perkenalan · Pelajaran 1",
-    "style" : "Semi Bold"
+    "path" : "Completed lesson\/Perkenalan · Pelajaran 1"
   },
   {
-    "path" : "Completed lesson\/Done\/Selesai",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "path" : "Completed lesson\/Done\/Selesai"
   },
   {
-    "path" : "Completed lesson\/Halo, saya senang bertemu kamu.",
+    "style" : "Bold",
     "family" : "Inter",
-    "style" : "Bold"
+    "path" : "Completed lesson\/Halo, saya senang bertemu kamu."
+  },
+  {
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter",
+    "style" : "Medium"
   },
   {
     "style" : "Medium",
@@ -70,13 +75,8 @@
     "family" : "Inter"
   },
   {
-    "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "Inter"
-  },
-  {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
   }
 ]

@@ -1,17 +1,17 @@
 [
   {
-    "family" : "SF Pro Display",
     "style" : "Bold",
+    "family" : "SF Pro Display",
     "path" : "Belajar BISINDO, satu kalimat setiap har"
   },
   {
     "path" : "Button – Mulai\/Mulai",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Status bar\/Time",
     "style" : "Semibold",
     "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

@@ -1,32 +1,32 @@
 [
   {
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold",
-    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol"
+    "style" : "Semibold"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
+    "family" : "Inter",
     "path" : "Option – Baru mulai (chosen)\/Baru mulai"
   },
   {
     "path" : "Option – Tahu beberapa isyarat\/Tahu beberapa isyarat",
-    "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
     "style" : "Semi Bold",
-    "path" : "Option – Bisa bercakap sederhana\/Bisa bercakap sederhana",
     "family" : "Inter"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Option – Bisa bercakap sederhana\/Bisa bercakap sederhana"
+  },
+  {
+    "family" : "Inter",
     "style" : "Medium",
-    "family" : "Inter"
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Status bar\/Time"
   }
 ]

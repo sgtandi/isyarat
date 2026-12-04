@@ -1,52 +1,52 @@
 [
   {
-    "path" : "Lesson card 1 – done\/Perkenalan · Pelajaran 1",
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "family" : "Inter"
+    "path" : "Lesson card 1 – done\/Perkenalan · Pelajaran 1"
   },
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Lesson card 1 – done\/Done\/Selesai",
-    "family" : "Inter"
+    "path" : "Lesson card 1 – done\/Done\/Selesai"
   },
   {
     "path" : "Lesson card 1 – done\/Halo, saya senang bertemu kamu.",
+    "style" : "Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2"
+  },
+  {
+    "path" : "Lesson card 2 – current\/Siapa nama kamu?",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Bold",
-    "path" : "Lesson card 2 – current\/Siapa nama kamu?"
-  },
-  {
-    "family" : "Inter",
     "style" : "Medium",
+    "family" : "Inter",
     "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text\/Label"
   },
   {
-    "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3",
     "family" : "Inter",
+    "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3",
     "style" : "Semi Bold"
   },
   {
     "path" : "Lesson card 3 – next\/Sampai jumpa besok.",
-    "family" : "Inter",
-    "style" : "Bold"
+    "style" : "Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lesson card 1 – next\/Keluarga · Pelajaran 1",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "family" : "Inter",
     "style" : "Bold",
+    "family" : "Inter",
     "path" : "Lesson card 1 – next\/Ini ibu saya."
   },
   {
@@ -55,8 +55,8 @@
     "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
   }
 ]

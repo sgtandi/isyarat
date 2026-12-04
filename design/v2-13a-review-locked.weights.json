@@ -1,22 +1,22 @@
 [
   {
-    "style" : "Semi Bold",
+    "path" : "Belum ada yang bisa diulang",
     "family" : "Inter",
-    "path" : "Belum ada yang bisa diulang"
+    "style" : "Semi Bold"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
+    "path" : "Button - Liquid Glass - Text\/Label",
     "style" : "Medium"
   },
   {
-    "family" : "SF Pro",
     "style" : "Semibold",
+    "family" : "SF Pro",
     "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

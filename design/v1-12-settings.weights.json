@@ -1,27 +1,27 @@
 [
   {
-    "family" : "SF Pro Display",
     "style" : "Bold",
+    "family" : "SF Pro Display",
     "path" : "Pengaturan"
   },
   {
+    "path" : "Section 1\/Latihan",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
     "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Section 1\/Latihan"
+    "path" : "Section 3\/Rekaman"
   },
   {
-    "style" : "Semibold",
-    "path" : "Section 3\/Rekaman",
-    "family" : "SF Pro Text"
-  },
-  {
+    "family" : "SF Pro Text",
     "path" : "Section 4\/Tentang",
-    "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

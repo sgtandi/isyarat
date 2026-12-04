@@ -1,8 +1,8 @@
 [
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Practice (behind)\/Status bar\/Time"
+    "path" : "Practice (behind)\/Status bar\/Time",
+    "family" : "SF Pro Text"
   },
   {
     "style" : "Semibold",
@@ -10,58 +10,58 @@
     "family" : "SF Pro Text"
   },
   {
-    "style" : "Semibold",
     "path" : "Practice (behind)\/Practice panel\/Content\/Header\/PERKENALAN",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Header\/2 dari 5",
     "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Display",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Header\/2 dari 5"
+  },
+  {
+    "style" : "Semibold",
+    "family" : "SF Pro Display",
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/Halo,"
   },
   {
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya",
     "family" : "SF Pro Display",
-    "style" : "Semibold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya"
+    "style" : "Semibold"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/senang",
     "family" : "SF Pro Display",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/senang",
     "style" : "Semibold"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/bertemu",
-    "family" : "SF Pro Display",
-    "style" : "Semibold"
-  },
-  {
     "style" : "Semibold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/kamu.",
     "family" : "SF Pro Display"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang",
-    "style" : "Bold",
-    "family" : "SF Pro Rounded"
+    "family" : "SF Pro Display",
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/kamu."
   },
   {
-    "family" : "SF Pro Text",
+    "family" : "SF Pro Rounded",
+    "style" : "Bold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang"
+  },
+  {
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Button – Contoh\/Contoh"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
-    "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Rounded"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang"
   },
   {
@@ -71,23 +71,23 @@
   },
   {
     "family" : "SF Pro Rounded",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5"
   },
   {
-    "family" : "SF Pro Display",
     "style" : "Bold",
-    "path" : "Sheet\/Senang"
+    "path" : "Sheet\/Senang",
+    "family" : "SF Pro Display"
   },
   {
-    "path" : "Sheet\/Speed\/Normal",
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "path" : "Sheet\/Speed\/Normal"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Sheet\/Speed\/Lambat 0,5×",
-    "style" : "Medium"
+    "style" : "Medium",
+    "family" : "SF Pro Text"
   },
   {
     "family" : "SF Pro Text",
@@ -95,9 +95,9 @@
     "path" : "Sheet\/Bentuk tangan"
   },
   {
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "path" : "Sheet\/Letak",
-    "style" : "Semibold"
+    "path" : "Sheet\/Letak"
   },
   {
     "path" : "Sheet\/Gerakan",
@@ -105,13 +105,13 @@
     "style" : "Semibold"
   },
   {
-    "path" : "Sheet\/Button – Rekam ulang isyarat ini\/Rekam ulang isyarat ini",
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "path" : "Sheet\/Button – Rekam ulang isyarat ini\/Rekam ulang isyarat ini"
   },
   {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

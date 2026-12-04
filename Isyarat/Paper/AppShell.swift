@@ -85,29 +85,34 @@ private struct TabBar: View {
     @Binding var tab: AppTab
     let onSettings: () -> Void
 
+    @Namespace private var lozenge
+
     var body: some View {
-        HStack(alignment: .bottom) {
+        HStack(alignment: .center) {
             HStack(spacing: 0) {
                 ForEach(AppTab.allCases, id: \.self) { t in
                     Button {
-                        tab = t
+                        withAnimation(.snappy(duration: 0.3)) { tab = t }
                     } label: {
-                        VStack(spacing: 5) {
-                            Image(systemName: t.icon)
-                                .font(.system(size: 19, weight: .semibold))
-                            Circle().frame(width: 4, height: 4).opacity(tab == t ? 1 : 0)
-                        }
-                        .foregroundStyle(.white.opacity(tab == t ? 1 : 0.45))
-                        .frame(width: 66, height: 56)
-                        .padding(.top, 8)
-                        .contentShape(Rectangle())
+                        Image(systemName: t.icon)
+                            .font(.system(size: 19, weight: .semibold))
+                            .foregroundStyle(tab == t ? Paper.ink : Color(red: 0.557, green: 0.557, blue: 0.576))
+                            .frame(width: 62, height: 48)
+                            .background {
+                                if tab == t {
+                                    Capsule().fill(Paper.ink.opacity(0.07))
+                                        .matchedGeometryEffect(id: "current", in: lozenge)
+                                }
+                            }
+                            .contentShape(Capsule())
                     }
                     .buttonStyle(.plain)
                     .accessibilityLabel(t.name)
                     .accessibilityAddTraits(tab == t ? .isSelected : [])
                 }
             }
-            .background(Paper.ink, in: Capsule())
+            .padding(4)
+            .modifier(GlassCapsule())
             Spacer()
             RoundIconButton(systemName: "gearshape", action: onSettings)
                 .accessibilityLabel("Pengaturan")
@@ -115,5 +120,16 @@ private struct TabBar: View {
         .padding(.horizontal, 20)
         .padding(.bottom, 4)
         .sensoryFeedback(.selection, trigger: tab)
+    }
+}
+
+/// Clear Liquid Glass on iOS 26, like the Settings button; a white capsule before that.
+private struct GlassCapsule: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 26.0, *) {
+            content.glassEffect(.regular.interactive(), in: Capsule())
+        } else {
+            content.background(.white, in: Capsule()).modifier(PaperShadow())
+        }
     }
 }

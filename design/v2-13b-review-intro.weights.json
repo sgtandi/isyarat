@@ -1,28 +1,28 @@
 [
   {
     "path" : "Daily review\/Ulangan harian · Jumat, 4 Des",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "family" : "Inter",
     "style" : "Bold",
+    "family" : "Inter",
     "path" : "Daily review\/Isyarat dari Perkenalan, diacak."
   },
   {
-    "path" : "Daily review\/Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
+    "path" : "Daily review\/Button - Liquid Glass - Text\/Label",
     "style" : "Medium"
   },
   {
-    "style" : "Semi Bold",
+    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran",
     "family" : "Inter",
-    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Lessons row\/Lesson 1 – ready\/Perkenalan · Pelajaran 1",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lessons row\/Lesson 1 – ready\/Halo, saya senang bertemu kamu.",
@@ -30,24 +30,24 @@
     "style" : "Semi Bold"
   },
   {
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2",
-    "style" : "Semi Bold"
-  },
-  {
-    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?",
-    "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
-    "path" : "Section – Kemajuan ulangan\/Kemajuan ulangan",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2"
   },
   {
     "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Section – Kemajuan ulangan\/Kemajuan ulangan"
+  },
+  {
     "path" : "Stat – Ulangan selesai\/2",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "style" : "Semi Bold",
@@ -60,29 +60,29 @@
     "path" : "Free practice\/Latihan bebas"
   },
   {
-    "family" : "Inter",
     "path" : "Free practice\/Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "style" : "Medium",
+    "family" : "Inter"
   },
   {
-    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol",
+    "style" : "Semibold",
     "family" : "SF Pro",
-    "style" : "Semibold"
-  },
-  {
-    "family" : "Inter",
-    "path" : "Intro sheet\/Ulang",
-    "style" : "Semi Bold"
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
     "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Intro sheet\/Point – Ulangan harian\/Ulangan harian"
+    "path" : "Intro sheet\/Ulang"
   },
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Intro sheet\/Point – Ulang per pelajaran\/Ulang per pelajaran"
+    "path" : "Intro sheet\/Point – Ulangan harian\/Ulangan harian",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Intro sheet\/Point – Ulang per pelajaran\/Ulang per pelajaran",
+    "family" : "Inter"
   },
   {
     "family" : "Inter",
@@ -90,13 +90,13 @@
     "path" : "Intro sheet\/Point – Latihan bebas\/Latihan bebas"
   },
   {
-    "family" : "Inter",
     "style" : "Medium",
+    "family" : "Inter",
     "path" : "Intro sheet\/Button - Liquid Glass - Text\/Label"
   },
   {
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "style" : "Semibold"
   }
 ]

@@ -1,7 +1,7 @@
 [
   {
-    "family" : "SF Pro",
     "style" : "Semibold",
+    "family" : "SF Pro",
     "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
@@ -10,14 +10,14 @@
     "path" : "Lesson bar\/Perkenalan"
   },
   {
-    "style" : "Semi Bold",
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
     "family" : "Inter",
-    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1"
+    "style" : "Semi Bold"
   },
   {
-    "family" : "Inter",
     "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/Halo,"
+    "path" : "Lesson sheet\/Sentence\/Halo,",
+    "family" : "Inter"
   },
   {
     "style" : "Bold",
@@ -25,44 +25,44 @@
     "family" : "Inter"
   },
   {
-    "style" : "Bold",
     "path" : "Lesson sheet\/Sentence\/senang",
+    "family" : "Inter",
+    "style" : "Bold"
+  },
+  {
+    "style" : "Bold",
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Sentence\/bertemu"
+  },
+  {
+    "style" : "Bold",
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Sentence\/kamu."
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Needs training\/Ajari aplikasi dulu"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Lesson sheet\/Needs training\/Button - Liquid Glass - Text\/Label",
     "family" : "Inter"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/bertemu",
     "family" : "Inter",
-    "style" : "Bold"
+    "style" : "Semi Bold",
+    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Badge\/1"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Bold"
+    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Halo"
   },
   {
-    "family" : "Inter",
-    "path" : "Lesson sheet\/Needs training\/Ajari aplikasi dulu",
-    "style" : "Semi Bold"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Medium",
-    "path" : "Lesson sheet\/Needs training\/Button - Liquid Glass - Text\/Label"
-  },
-  {
-    "family" : "Inter",
-    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Badge\/1",
-    "style" : "Semi Bold"
-  },
-  {
-    "path" : "Lesson sheet\/Step row\/Step 1 – Halo\/Halo",
-    "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
-    "family" : "Inter",
     "path" : "Lesson sheet\/Step row\/Step 2 – Saya\/Badge\/2",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "family" : "Inter",
@@ -76,12 +76,12 @@
   },
   {
     "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5",
-    "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

@@ -1196,19 +1196,25 @@ func bubblesIcon(_ color: String) -> Node {
 /// Dark pill with the two tabs (dot under the current one), and a white round Settings button: reference 1's bottom bar.
 func tabBarV2(selected: Int) -> Node {
     let pillW = 198.0, h = 56.0, y = H - 34 - h - 6
-    var kids: [Node] = []
-    func c(_ i: Int) -> String { selected == i ? "#FFFFFF" : "#7C7C7C" }
-    let icons: [Node] = [handRaisedIcon(0, 0, color: c(0)), placed(restartIconColored(c(1)), 0, 0), bubblesIcon(c(2))]
-    for (i, ic) in icons.enumerated() {
-        let cx = 22 + Double(i) * 66
-        let iw = ic["width"] as! Double, ih = ic["height"] as! Double
-        kids.append(placed(ic, cx + (22 - iw) / 2, (h - ih) / 2 - 3))
-        if i == selected { kids.append(rect("Current", cx + 9, h - 12, 4, 4, fill: solid(white), radius: 2)) }
-    }
     return frame("Bottom bar", 0, y, W, h, [
-        frame("Tabs – \(["Belajar", "Ulang", "Kemajuan"][selected])", 20, 0, pillW, h, fill: solid(ink), radius: h / 2, effects: softShadow(0.18, y: 8, r: 20), kids),
+        frame("Tabs – \(["Belajar", "Ulang", "Kemajuan"][selected])", 20, 0, pillW, h, radius: h / 2,
+              [glassBG(pillW, h, tint: .clear), tabIcons(selected: selected)]),
         glassSymbol("Settings", .gearshape, x: W - 20 - h, y: 0, d: h),
     ])
+}
+
+/// The three tab icons on clear glass: ink for the current tab on a soft grey lozenge, grey for the rest.
+func tabIcons(selected: Int) -> Node {
+    let pillW = 198.0, h = 56.0
+    func c(_ i: Int) -> String { selected == i ? "#111111" : "#8E8E93" }
+    var kids: [Node] = [rect("Current", 6 + Double(selected) * 62, 4, 62, h - 8, fill: solid(ink, 0.07), radius: (h - 8) / 2)]
+    let icons: [Node] = [handRaisedIcon(0, 0, color: c(0)), placed(restartIconColored(c(1)), 0, 0), bubblesIcon(c(2))]
+    for (i, ic) in icons.enumerated() {
+        let cx = 6 + Double(i) * 62 + 31
+        let iw = ic["width"] as! Double, ih = ic["height"] as! Double
+        kids.append(placed(ic, cx - iw / 2, (h - ih) / 2))
+    }
+    return frame("Tab icons", 0, 0, pillW, h, kids)
 }
 
 /// A printed lesson card: one sheet of the stack on Home.

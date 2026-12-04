@@ -1,22 +1,22 @@
 [
   {
-    "path" : "Status bar\/Time",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
-  },
-  {
     "family" : "SF Pro Text",
     "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  },
+  {
+    "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Lesson bar\/Perkenalan"
   },
   {
     "path" : "Practice panel\/Content\/Header\/PERKENALAN",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Practice panel\/Content\/Header\/5 dari 5"
   },
   {
@@ -26,23 +26,23 @@
   },
   {
     "family" : "SF Pro Display",
-    "path" : "Practice panel\/Content\/Sentence\/saya",
-    "style" : "Semibold"
-  },
-  {
-    "family" : "SF Pro Display",
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/senang"
+    "path" : "Practice panel\/Content\/Sentence\/saya"
   },
   {
-    "path" : "Practice panel\/Content\/Sentence\/bertemu",
-    "family" : "SF Pro Display",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/senang",
+    "family" : "SF Pro Display"
   },
   {
+    "style" : "Semibold",
     "family" : "SF Pro Display",
+    "path" : "Practice panel\/Content\/Sentence\/bertemu"
+  },
+  {
     "path" : "Practice panel\/Content\/Sentence\/kamu.",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Display"
   },
   {
     "family" : "SF Pro Display",
@@ -50,9 +50,9 @@
     "path" : "Completion\/Kalimat selesai!"
   },
   {
+    "style" : "Semibold",
     "family" : "SF Pro Display",
-    "path" : "Completion\/“Halo, saya senang bertemu kamu.”",
-    "style" : "Semibold"
+    "path" : "Completion\/“Halo, saya senang bertemu kamu.”"
   },
   {
     "path" : "Completion\/Button – Pelajaran berikutnya\/Pelajaran berikutnya",
@@ -60,8 +60,8 @@
     "style" : "Semibold"
   },
   {
-    "path" : "Completion\/Button – Ulangi\/Ulangi",
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "path" : "Completion\/Button – Ulangi\/Ulangi"
   }
 ]

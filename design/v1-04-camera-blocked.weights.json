@@ -1,12 +1,12 @@
 [
   {
     "path" : "Lesson bar\/Perkenalan",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Display",
     "style" : "Bold",
+    "family" : "SF Pro Display",
     "path" : "Kamera belum diizinkan"
   },
   {
@@ -16,12 +16,12 @@
   },
   {
     "family" : "SF Pro Text",
-    "path" : "Button – Buka Pengaturan\/Buka Pengaturan",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Button – Buka Pengaturan\/Buka Pengaturan"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
   }
 ]

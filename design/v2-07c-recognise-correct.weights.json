@@ -5,28 +5,28 @@
     "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
-    "family" : "Inter",
     "path" : "Lesson bar\/Kenali isyarat",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "path" : "Video print\/Speed\/0,5×",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
-    "family" : "Inter",
-    "path" : "Feedback sheet\/Feedback – correct\/Benar, itu “Senang”.",
-    "style" : "Semi Bold"
+    "path" : "Video print\/Speed\/0,5×"
   },
   {
     "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Feedback sheet\/Feedback – correct\/Benar, itu “Senang”."
+  },
+  {
     "style" : "Medium",
-    "path" : "Feedback sheet\/Feedback – correct\/Button - Liquid Glass - Text\/Label"
+    "path" : "Feedback sheet\/Feedback – correct\/Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
   },
   {
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "path" : "Status bar\/Time",
-    "style" : "Semibold"
+    "path" : "Status bar\/Time"
   }
 ]

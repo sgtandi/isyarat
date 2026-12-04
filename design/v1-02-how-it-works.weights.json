@@ -1,17 +1,17 @@
 [
   {
-    "path" : "Cara kerjanya",
+    "family" : "SF Pro Display",
     "style" : "Bold",
-    "family" : "SF Pro Display"
+    "path" : "Cara kerjanya"
   },
   {
     "path" : "Step 1 – Lihat contohnya\/Lihat contohnya",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya"
   },
   {
@@ -21,17 +21,17 @@
   },
   {
     "family" : "SF Pro Text",
-    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Button – Lanjut\/Lanjut"
+    "path" : "Button – Lanjut\/Lanjut",
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Status bar\/Time"
   }
 ]

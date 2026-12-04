@@ -1,23 +1,23 @@
 [
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Status bar\/Time"
-  },
-  {
-    "family" : "SF Pro Display",
-    "style" : "Bold",
-    "path" : "Top bar\/Isyarat"
-  },
-  {
-    "path" : "Top bar\/Mode picker\/Latihan",
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
-    "style" : "Medium",
+    "style" : "Bold",
+    "family" : "SF Pro Display",
+    "path" : "Top bar\/Isyarat"
+  },
+  {
+    "style" : "Semibold",
+    "family" : "SF Pro Text",
+    "path" : "Top bar\/Mode picker\/Latihan"
+  },
+  {
     "path" : "Top bar\/Mode picker\/Rekam",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Medium"
   },
   {
     "style" : "Semibold",
@@ -25,29 +25,29 @@
     "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Header\/5 dari 5"
+    "path" : "Practice panel\/Content\/Header\/5 dari 5",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/Halo,"
   },
   {
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/Halo,",
+    "family" : "SF Pro Display",
+    "path" : "Practice panel\/Content\/Sentence\/saya"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/senang",
     "family" : "SF Pro Display"
   },
   {
     "family" : "SF Pro Display",
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/saya"
-  },
-  {
-    "family" : "SF Pro Display",
-    "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/senang"
-  },
-  {
-    "family" : "SF Pro Display",
-    "path" : "Practice panel\/Content\/Sentence\/bertemu",
-    "style" : "Semibold"
+    "path" : "Practice panel\/Content\/Sentence\/bertemu"
   },
   {
     "family" : "SF Pro Display",
@@ -55,18 +55,18 @@
     "path" : "Practice panel\/Content\/Sentence\/kamu."
   },
   {
-    "path" : "Completion\/Kalimat selesai!",
+    "family" : "SF Pro Display",
     "style" : "Bold",
-    "family" : "SF Pro Display"
+    "path" : "Completion\/Kalimat selesai!"
   },
   {
     "path" : "Completion\/“Halo, saya senang bertemu kamu.”",
-    "family" : "SF Pro Display",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Display"
   },
   {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "family" : "SF Pro Text",
     "path" : "Completion\/Button – Ulangi\/Ulangi"
   }
 ]

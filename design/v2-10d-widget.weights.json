@@ -5,19 +5,14 @@
     "path" : "Home Screen\/Isyarat widget\/Isyarat"
   },
   {
-    "family" : "Inter",
     "path" : "Home Screen\/Isyarat widget\/1 hari",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "path" : "Home Screen\/Isyarat widget\/Pelajaran 2",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Semi Bold"
-  },
-  {
-    "family" : "Inter",
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "path" : "Home Screen\/Isyarat widget\/Pelajaran 2"
   },
   {
     "family" : "Inter",
@@ -25,8 +20,13 @@
     "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
   }
 ]

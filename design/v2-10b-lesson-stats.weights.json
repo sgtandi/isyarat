@@ -1,8 +1,8 @@
 [
   {
-    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Stat – isyarat diajarkan\/5"
+    "path" : "Stat – isyarat diajarkan\/5",
+    "family" : "Inter"
   },
   {
     "style" : "Semi Bold",
@@ -10,23 +10,23 @@
     "family" : "Inter"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Stat – waktu latihan\/3 menit",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Daily target\/3 dari 5 menit",
     "family" : "Inter",
     "style" : "Semi Bold"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Semi Bold",
     "family" : "Inter",
-    "style" : "Medium"
+    "path" : "Daily target\/3 dari 5 menit"
   },
   {
+    "style" : "Medium",
+    "family" : "Inter",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "style" : "Semibold",
     "family" : "SF Pro Text",
-    "path" : "Status bar\/Time",
-    "style" : "Semibold"
+    "path" : "Status bar\/Time"
   }
 ]

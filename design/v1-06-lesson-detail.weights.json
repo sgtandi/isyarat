@@ -1,13 +1,13 @@
 [
   {
     "path" : "Perkenalan · Pelajaran 2 dari 3",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
     "path" : "Siapa nama kamu?",
-    "style" : "Bold",
-    "family" : "SF Pro Display"
+    "family" : "SF Pro Display",
+    "style" : "Bold"
   },
   {
     "family" : "SF Pro Text",
@@ -15,9 +15,9 @@
     "path" : "Isyarat dalam kalimat ini"
   },
   {
-    "path" : "Signs\/Sign 1 – Siapa\/Siapa",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Signs\/Sign 1 – Siapa\/Siapa"
   },
   {
     "path" : "Signs\/Sign 2 – Nama\/Nama",
@@ -25,9 +25,9 @@
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semibold",
     "path" : "Signs\/Sign 3 – Kamu\/Kamu",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   },
   {
     "style" : "Semibold",

@@ -1,12 +1,12 @@
 [
   {
-    "style" : "Semi Bold",
     "path" : "Lesson card 1 – done\/Perkenalan · Pelajaran 1",
+    "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
-    "path" : "Lesson card 1 – done\/Done\/Selesai",
     "style" : "Semi Bold",
+    "path" : "Lesson card 1 – done\/Done\/Selesai",
     "family" : "Inter"
   },
   {
@@ -15,9 +15,9 @@
     "style" : "Bold"
   },
   {
-    "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2"
   },
   {
     "family" : "Inter",
@@ -25,29 +25,29 @@
     "path" : "Lesson card 2 – current\/Siapa nama kamu?"
   },
   {
+    "family" : "Inter",
     "style" : "Medium",
-    "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text\/Label",
-    "family" : "Inter"
+    "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text\/Label"
   },
   {
     "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Lesson card 3 – next\/Sampai jumpa besok.",
-    "style" : "Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Bold"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Lesson card 1 – next\/Keluarga · Pelajaran 1",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "style" : "Bold",
-    "path" : "Lesson card 1 – next\/Ini ibu saya.",
-    "family" : "Inter"
+    "path" : "Lesson card 1 – next\/Ini ibu saya."
   },
   {
     "family" : "SF Pro",
@@ -55,8 +55,8 @@
     "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

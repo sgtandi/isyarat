@@ -1,12 +1,12 @@
 [
   {
-    "style" : "Semibold",
     "path" : "Practice (behind)\/Status bar\/Time",
+    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
-    "path" : "Practice (behind)\/Lesson bar\/Perkenalan",
     "style" : "Semi Bold",
+    "path" : "Practice (behind)\/Lesson bar\/Perkenalan",
     "family" : "Inter"
   },
   {
@@ -15,9 +15,9 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Header\/2 dari 5",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Header\/2 dari 5"
   },
   {
     "family" : "Inter",
@@ -25,29 +25,29 @@
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/Halo,"
   },
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya",
-    "family" : "Inter"
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/senang",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/bertemu",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/kamu.",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "style" : "Bold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang",
-    "family" : "Inter"
+    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang"
   },
   {
     "family" : "Inter",
@@ -55,14 +55,14 @@
     "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Button – Contoh\/Contoh"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3"
   },
   {
+    "family" : "Inter",
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4",
@@ -70,29 +70,29 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",
-    "style" : "Semi Bold",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Sheet\/Button - Liquid Glass - Symbol – Close\/Symbol",
-    "family" : "SF Pro",
-    "style" : "Semibold"
+    "style" : "Semi Bold"
   },
   {
     "family" : "SF Pro",
     "style" : "Semibold",
-    "path" : "Sheet\/Reference video\/Button - Liquid Glass - Symbol – Pause\/Symbol"
+    "path" : "Sheet\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Sheet\/Speed\/Normal"
+    "family" : "SF Pro",
+    "path" : "Sheet\/Reference video\/Button - Liquid Glass - Symbol – Pause\/Symbol",
+    "style" : "Semibold"
   },
   {
-    "style" : "Medium",
+    "path" : "Sheet\/Speed\/Normal",
     "family" : "Inter",
-    "path" : "Sheet\/Speed\/Lambat 0,5×"
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Sheet\/Speed\/Lambat 0,5×",
+    "family" : "Inter",
+    "style" : "Medium"
   },
   {
     "path" : "Sheet\/Bentuk tangan",
@@ -100,9 +100,9 @@
     "style" : "Semi Bold"
   },
   {
-    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Sheet\/Letak",
-    "style" : "Semi Bold"
+    "family" : "Inter"
   },
   {
     "style" : "Semi Bold",
@@ -116,7 +116,7 @@
   },
   {
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "path" : "Status bar\/Time"
   }
 ]

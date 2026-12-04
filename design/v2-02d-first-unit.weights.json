@@ -1,17 +1,17 @@
 [
   {
+    "family" : "SF Pro",
     "style" : "Semibold",
-    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
-    "family" : "SF Pro"
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Unit 1 – Perkenalan (chosen)\/Unit 1",
+    "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
-    "path" : "Unit 1 – Perkenalan (chosen)\/Perkenalan",
     "style" : "Semi Bold",
+    "path" : "Unit 1 – Perkenalan (chosen)\/Perkenalan",
     "family" : "Inter"
   },
   {
@@ -20,9 +20,9 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Unit 2 – Keluarga\/Unit 2",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Unit 2 – Keluarga\/Unit 2"
   },
   {
     "family" : "Inter",
@@ -31,23 +31,23 @@
   },
   {
     "path" : "Unit 3 – Angka 1–10\/Unit 3",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Unit 3 – Angka 1–10\/Angka 1–10",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Unit 4 – Sehari-hari\/Unit 4",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Unit 4 – Sehari-hari\/Sehari-hari",
-    "family" : "Inter"
+    "path" : "Unit 4 – Sehari-hari\/Sehari-hari"
   },
   {
     "family" : "Inter",
@@ -55,8 +55,8 @@
     "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
+    "family" : "SF Pro Text",
     "path" : "Status bar\/Time",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "style" : "Semibold"
   }
 ]

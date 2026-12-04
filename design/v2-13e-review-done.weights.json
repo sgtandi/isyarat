@@ -5,9 +5,9 @@
     "family" : "Inter"
   },
   {
-    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Daily review – done\/Done\/Selesai",
-    "style" : "Semi Bold"
+    "family" : "Inter"
   },
   {
     "path" : "Daily review – done\/Semua 5 isyarat masih terbaca.",
@@ -15,29 +15,29 @@
     "style" : "Bold"
   },
   {
-    "style" : "Semi Bold",
-    "family" : "Inter",
-    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Lessons row\/Lesson 1 – reviewed\/Perkenalan · Pelajaran 1"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Lessons row\/Lesson 1 – reviewed\/Halo, saya senang bertemu kamu."
-  },
-  {
-    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2",
+    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran",
     "family" : "Inter",
     "style" : "Semi Bold"
   },
   {
-    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?",
+    "family" : "Inter",
+    "path" : "Lessons row\/Lesson 1 – reviewed\/Perkenalan · Pelajaran 1",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lessons row\/Lesson 1 – reviewed\/Halo, saya senang bertemu kamu.",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "family" : "Inter"
+    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Section – Kemajuan ulangan\/Kemajuan ulangan",
@@ -45,14 +45,14 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Stat – Ulangan selesai\/3",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
-    "path" : "Stat – Waktu mengulang\/9 menit",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Stat – Waktu mengulang\/9 menit"
   },
   {
     "family" : "Inter",
@@ -65,9 +65,9 @@
     "path" : "Free practice\/Button - Liquid Glass - Text\/Label"
   },
   {
+    "family" : "SF Pro",
     "style" : "Semibold",
-    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol",
-    "family" : "SF Pro"
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
     "family" : "SF Pro Text",

@@ -1,22 +1,22 @@
 [
   {
-    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol"
   },
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Notification preview\/Isyarat",
-    "family" : "Inter"
+    "path" : "Notification preview\/Isyarat"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Reminder settings\/Day 1 (on)\/S",
+    "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
-    "path" : "Reminder settings\/Day 2 (on)\/S",
     "style" : "Semi Bold",
+    "path" : "Reminder settings\/Day 2 (on)\/S",
     "family" : "Inter"
   },
   {
@@ -25,9 +25,9 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Reminder settings\/Day 4 (on)\/K",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Reminder settings\/Day 4 (on)\/K"
   },
   {
     "family" : "Inter",
@@ -36,23 +36,23 @@
   },
   {
     "path" : "Reminder settings\/Day 6\/S",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Reminder settings\/Day 7\/M",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "style" : "Medium",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Medium"
   },
   {
+    "family" : "Inter",
     "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "Inter"
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
     "family" : "SF Pro Text",

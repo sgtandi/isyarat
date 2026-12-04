@@ -1,13 +1,13 @@
 [
   {
     "path" : "Status bar\/Time",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
     "path" : "Lesson bar\/Ajarkan isyarat",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
     "path" : "Reference (self-check)\/Label\/Contoh: Senang",
@@ -15,29 +15,29 @@
     "style" : "Semibold"
   },
   {
-    "style" : "Semibold",
-    "family" : "SF Pro Text",
-    "path" : "Record panel\/Content\/Rekam contoh isyarat"
-  },
-  {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Halo"
-  },
-  {
-    "family" : "SF Pro Text",
-    "style" : "Bold",
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Count\/8"
-  },
-  {
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Saya\/Saya",
+    "path" : "Record panel\/Content\/Rekam contoh isyarat",
     "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Halo",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Halo\/Count\/8",
+    "style" : "Bold"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Saya\/Saya"
+  },
+  {
+    "family" : "SF Pro Text",
     "path" : "Record panel\/Content\/Sign chips\/Chip – Saya\/Count\/6",
-    "style" : "Bold",
-    "family" : "SF Pro Text"
+    "style" : "Bold"
   },
   {
     "path" : "Record panel\/Content\/Sign chips\/Chip – Senang\/Senang",
@@ -45,14 +45,14 @@
     "style" : "Semibold"
   },
   {
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Senang\/Count\/2",
     "family" : "SF Pro Text",
-    "style" : "Bold"
+    "style" : "Bold",
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Senang\/Count\/2"
   },
   {
+    "family" : "SF Pro Text",
     "path" : "Record panel\/Content\/Sign chips\/Chip – Bertemu\/Bertemu",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "style" : "Semibold"
   },
   {
     "family" : "SF Pro Text",
@@ -60,23 +60,23 @@
     "path" : "Record panel\/Content\/Sign chips\/Chip – Bertemu\/Count\/0"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Kamu\/Kamu",
-    "family" : "SF Pro Text"
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Kamu\/Kamu"
   },
   {
-    "style" : "Bold",
     "path" : "Record panel\/Content\/Sign chips\/Chip – Kamu\/Count\/0",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Bold"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Record panel\/Content\/Sign chips\/Chip – Netral\/Netral",
-    "family" : "SF Pro Text"
+    "path" : "Record panel\/Content\/Sign chips\/Chip – Netral\/Netral"
   },
   {
-    "style" : "Bold",
     "path" : "Record panel\/Content\/Sign chips\/Chip – Netral\/Count\/5",
+    "style" : "Bold",
     "family" : "SF Pro Text"
   }
 ]

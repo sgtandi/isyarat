@@ -10,9 +10,9 @@
     "family" : "Inter"
   },
   {
-    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Stat – waktu latihan\/3 menit",
-    "style" : "Semi Bold"
+    "family" : "Inter"
   },
   {
     "path" : "Daily target\/3 dari 5 menit",
@@ -20,13 +20,13 @@
     "style" : "Semi Bold"
   },
   {
-    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
-    "path" : "Button - Liquid Glass - Text\/Label"
+    "style" : "Medium"
   },
   {
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "path" : "Status bar\/Time",
+    "style" : "Semibold"
   }
 ]

@@ -1,28 +1,28 @@
 [
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Fact – Tetap di iPhone ini\/Tetap di iPhone ini",
-    "family" : "Inter"
+    "path" : "Fact – Tetap di iPhone ini\/Tetap di iPhone ini"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Fact – Hanya titik tangan dan wajah\/Hanya titik tangan dan wajah",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Fact – Cari tempat yang terang\/Cari tempat yang terang",
     "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "Inter",
-    "style" : "Medium"
+    "style" : "Semi Bold",
+    "path" : "Fact – Cari tempat yang terang\/Cari tempat yang terang",
+    "family" : "Inter"
   },
   {
     "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
     "style" : "Medium"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
     "family" : "SF Pro Text",

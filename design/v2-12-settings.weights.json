@@ -5,9 +5,9 @@
     "path" : "Button - Liquid Glass - Symbol – Back – Belajar\/Symbol"
   },
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Section 1\/Latihan",
-    "family" : "Inter"
+    "path" : "Section 1\/Latihan"
   },
   {
     "family" : "Inter",
@@ -20,8 +20,8 @@
     "path" : "Section 4\/Tentang"
   },
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

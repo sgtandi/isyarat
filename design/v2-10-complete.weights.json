@@ -1,38 +1,38 @@
 [
   {
     "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
-    "style" : "Semibold",
-    "family" : "SF Pro"
-  },
-  {
-    "style" : "Semi Bold",
-    "path" : "Lesson bar\/Perkenalan",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
-    "style" : "Semi Bold",
-    "family" : "Inter"
-  },
-  {
-    "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/Halo,",
-    "family" : "Inter"
+    "family" : "SF Pro",
+    "style" : "Semibold"
   },
   {
     "family" : "Inter",
-    "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/saya"
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Perkenalan"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/senang",
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/Halo,",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "path" : "Lesson sheet\/Sentence\/saya",
+    "family" : "Inter",
+    "style" : "Bold"
+  },
+  {
+    "family" : "Inter",
     "style" : "Bold",
-    "family" : "Inter"
+    "path" : "Lesson sheet\/Sentence\/senang"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "style" : "Bold"
   },
   {
     "path" : "Lesson sheet\/Sentence\/kamu.",
@@ -40,24 +40,24 @@
     "style" : "Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Lesson sheet\/Prompt\/Kamu",
-    "style" : "Bold",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
-    "family" : "Inter",
-    "style" : "Medium"
+    "style" : "Bold"
   },
   {
     "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Completed lesson\/Perkenalan · Pelajaran 1"
+    "style" : "Medium",
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label"
   },
   {
-    "style" : "Semi Bold",
     "family" : "Inter",
-    "path" : "Completed lesson\/Done\/Selesai"
+    "path" : "Completed lesson\/Perkenalan · Pelajaran 1",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Completed lesson\/Done\/Selesai",
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Completed lesson\/Halo, saya senang bertemu kamu.",
@@ -65,9 +65,9 @@
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
+    "style" : "Medium",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "family" : "Inter"
   },
   {
     "style" : "Medium",

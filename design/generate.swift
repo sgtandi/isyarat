@@ -763,7 +763,7 @@ func tabBar(selected: Int) -> Node {
 }
 
 func screen(_ name: String, _ children: [Node]) -> Node {
-    frame(name, 0, 0, W, H, fill: solid(bg), clip: true, (lightMode ? [paperDots()] : []) + children + [statusBar(), homeIndicator()])
+    frame(name, 0, 0, W, H, fill: solid(bg), clip: true, children + [statusBar(), homeIndicator()])
 }
 
 /// Grouped list section: optional header, rows on a surface, optional footer. Returns the node and its height.
@@ -1170,7 +1170,7 @@ func settingsScreen() -> Node {
 }
 
 // MARK: - v2 "paper" direction (after the user's three references)
-// 1. Newspaper stack: light paper ground with a faint dot grid, content as physical paper objects stacked
+// 1. Newspaper stack: light paper ground, content as physical paper objects stacked
 //    down the screen, a pill picker on top, a dark pill tab bar bottom-left and a white round button bottom-right.
 // 2. Bubble wrap: the streak is a sheet of bubbles, one per day; a practised day is a popped bubble.
 // 3. Frosted pocket: sign cards tucked into frosted sleeves in a carousel (Lesson detail).
@@ -1186,13 +1186,6 @@ func softShadow(_ a: Double = 0.08, y: Double = 6, r: Double = 18) -> [[String: 
      ["type": "DROP_SHADOW", "color": ["r": 0, "g": 0, "b": 0, "a": a * 0.6], "offset": ["x": 0, "y": 1], "radius": 2, "spread": 0, "visible": true, "blendMode": "NORMAL"]]
 }
 
-/// The faint dot grid of reference 1, as one path so it stays one layer.
-func paperDots() -> Node {
-    var d = ""
-    var y = 9.0
-    while y < H { var x = 9.0; while x < W { d += "M\(x - 0.8) \(y) a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 "; x += 18 }; y += 18 }
-    return svg("Dot grid", 0, 0, W, H, "<path d=\"\(d)\" fill=\"#000000\" fill-opacity=\"0.07\"/>")
-}
 
 func bubblesIcon(_ color: String) -> Node {
     var b = ""

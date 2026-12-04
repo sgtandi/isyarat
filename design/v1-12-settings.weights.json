@@ -1,8 +1,8 @@
 [
   {
-    "path" : "Pengaturan",
     "family" : "SF Pro Display",
-    "style" : "Bold"
+    "style" : "Bold",
+    "path" : "Pengaturan"
   },
   {
     "family" : "SF Pro Text",
@@ -10,18 +10,18 @@
     "path" : "Section 1\/Latihan"
   },
   {
-    "path" : "Section 3\/Rekaman",
     "style" : "Semibold",
+    "path" : "Section 3\/Rekaman",
     "family" : "SF Pro Text"
   },
   {
     "path" : "Section 4\/Tentang",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
     "path" : "Status bar\/Time",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   }
 ]

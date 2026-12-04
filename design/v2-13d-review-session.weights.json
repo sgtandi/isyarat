@@ -1,18 +1,18 @@
 [
   {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+    "style" : "Semibold"
   },
   {
     "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Lesson bar\/Ulangan harian"
+    "path" : "Lesson bar\/Ulangan harian",
+    "style" : "Semi Bold"
   },
   {
-    "style" : "Semi Bold",
+    "path" : "Review sheet\/Ulangan harian",
     "family" : "Inter",
-    "path" : "Review sheet\/Ulangan harian"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Review sheet\/Prompt\/Saya",
@@ -20,9 +20,9 @@
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
+    "style" : "Medium",
     "path" : "Review sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "family" : "Inter"
   },
   {
     "style" : "Semibold",

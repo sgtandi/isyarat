@@ -1,18 +1,18 @@
 [
   {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+    "style" : "Semibold"
   },
   {
-    "path" : "Lesson bar\/Perkenalan",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Perkenalan"
   },
   {
+    "family" : "Inter",
     "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Lesson sheet\/Sentence\/Halo,",
@@ -20,24 +20,24 @@
     "style" : "Bold"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/saya",
-    "style" : "Bold",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Lesson sheet\/Sentence\/senang",
     "family" : "Inter",
+    "path" : "Lesson sheet\/Sentence\/saya",
     "style" : "Bold"
   },
   {
     "family" : "Inter",
     "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/bertemu"
+    "path" : "Lesson sheet\/Sentence\/senang"
   },
   {
-    "style" : "Bold",
     "family" : "Inter",
-    "path" : "Lesson sheet\/Sentence\/kamu."
+    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Lesson sheet\/Sentence\/kamu.",
+    "family" : "Inter",
+    "style" : "Bold"
   },
   {
     "path" : "Lesson sheet\/Prompt\/Senang",
@@ -45,9 +45,9 @@
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
+    "style" : "Medium",
     "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
-    "style" : "Medium"
+    "family" : "Inter"
   },
   {
     "style" : "Semi Bold",
@@ -61,8 +61,8 @@
   },
   {
     "style" : "Semi Bold",
-    "path" : "Lesson sheet\/Step row\/Step 4 – Bertemu\/Badge\/4",
-    "family" : "Inter"
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Step row\/Step 4 – Bertemu\/Badge\/4"
   },
   {
     "family" : "Inter",
@@ -70,8 +70,8 @@
     "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   }
 ]

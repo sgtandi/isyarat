@@ -6,8 +6,8 @@
   },
   {
     "style" : "Semi Bold",
-    "path" : "Lesson bar\/Ajarkan isyarat",
-    "family" : "Inter"
+    "family" : "Inter",
+    "path" : "Lesson bar\/Ajarkan isyarat"
   },
   {
     "family" : "Inter",
@@ -20,9 +20,9 @@
     "family" : "Inter"
   },
   {
-    "family" : "Inter",
+    "style" : "Bold",
     "path" : "Teach sheet\/Rekam contoh isyarat",
-    "style" : "Bold"
+    "family" : "Inter"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Halo",
@@ -30,24 +30,24 @@
     "style" : "Semi Bold"
   },
   {
-    "style" : "Bold",
-    "family" : "Inter",
-    "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Count\/8"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Saya"
-  },
-  {
-    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Count\/6",
+    "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Count\/8",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
+    "family" : "Inter",
+    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Saya",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Bold",
+    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Count\/6"
+  },
+  {
+    "family" : "Inter",
     "path" : "Teach sheet\/Sign chips\/Chip – Senang\/Senang",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Senang\/Count\/2",
@@ -55,38 +55,38 @@
     "style" : "Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Bertemu",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
-    "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Count\/0",
+    "family" : "Inter",
+    "style" : "Bold",
+    "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Count\/0"
+  },
+  {
+    "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Kamu",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Count\/0",
     "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Kamu"
-  },
-  {
-    "style" : "Bold",
-    "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Count\/0",
-    "family" : "Inter"
-  },
-  {
     "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Netral",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "style" : "Bold",
-    "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Count\/5",
-    "family" : "Inter"
+    "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Count\/5"
   },
   {
     "path" : "Status bar\/Time",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   }
 ]

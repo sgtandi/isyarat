@@ -1,13 +1,13 @@
 [
   {
     "family" : "Inter",
-    "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label"
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium"
   },
   {
-    "style" : "Semi Bold",
+    "path" : "1",
     "family" : "Inter",
-    "path" : "1"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Bubble wrap – minggu ini\/Sen",
@@ -15,9 +15,9 @@
     "style" : "Semi Bold"
   },
   {
-    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Bubble wrap – minggu ini\/Sel",
-    "style" : "Semi Bold"
+    "family" : "Inter"
   },
   {
     "style" : "Semi Bold",
@@ -30,14 +30,14 @@
     "path" : "Bubble wrap – minggu ini\/Kam"
   },
   {
-    "path" : "Bubble wrap – minggu ini\/Jum",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Bubble wrap – minggu ini\/Jum"
   },
   {
+    "family" : "Inter",
     "path" : "Bubble wrap – minggu ini\/Sab",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Bubble wrap – minggu ini\/Min",
@@ -45,13 +45,13 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "Inter"
+    "style" : "Medium"
   },
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

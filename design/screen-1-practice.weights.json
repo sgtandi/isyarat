@@ -1,17 +1,17 @@
 [
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   },
   {
-    "style" : "Bold",
     "path" : "Top bar\/Isyarat",
-    "family" : "SF Pro Display"
+    "family" : "SF Pro Display",
+    "style" : "Bold"
   },
   {
-    "style" : "Semibold",
     "path" : "Top bar\/Mode picker\/Latihan",
+    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
@@ -20,23 +20,23 @@
     "path" : "Top bar\/Mode picker\/Rekam"
   },
   {
-    "path" : "Practice panel\/Content\/Header\/PERKENALAN",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Practice panel\/Content\/Header\/2 dari 5",
     "family" : "SF Pro Text",
+    "path" : "Practice panel\/Content\/Header\/PERKENALAN",
     "style" : "Semibold"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/Halo,",
-    "family" : "SF Pro Display"
+    "path" : "Practice panel\/Content\/Header\/2 dari 5"
   },
   {
-    "path" : "Practice panel\/Content\/Sentence\/saya",
+    "family" : "SF Pro Display",
     "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/Halo,"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/saya",
     "family" : "SF Pro Display"
   },
   {
@@ -50,9 +50,9 @@
     "family" : "SF Pro Display"
   },
   {
-    "family" : "SF Pro Display",
+    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Sentence\/kamu.",
-    "style" : "Semibold"
+    "family" : "SF Pro Display"
   },
   {
     "path" : "Practice panel\/Content\/Prompt\/Senang",
@@ -60,9 +60,9 @@
     "style" : "Bold"
   },
   {
-    "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
     "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3"
   },
   {
     "family" : "SF Pro Text",
@@ -70,13 +70,13 @@
     "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang"
   },
   {
+    "family" : "SF Pro Rounded",
     "path" : "Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4",
-    "style" : "Semibold",
-    "family" : "SF Pro Rounded"
+    "style" : "Semibold"
   },
   {
-    "path" : "Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",
     "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5"
   }
 ]

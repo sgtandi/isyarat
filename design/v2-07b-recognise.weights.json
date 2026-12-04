@@ -1,13 +1,13 @@
 [
   {
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
+    "family" : "Inter",
     "path" : "Lesson bar\/Kenali isyarat",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Video print\/Speed\/0,5×",
@@ -15,13 +15,13 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "Inter"
+    "style" : "Medium"
   },
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

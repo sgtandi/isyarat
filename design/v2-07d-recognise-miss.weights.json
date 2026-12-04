@@ -1,18 +1,18 @@
 [
   {
     "family" : "SF Pro",
-    "style" : "Semibold",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "style" : "Semibold"
   },
   {
-    "path" : "Lesson bar\/Kenali isyarat",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Kenali isyarat"
   },
   {
+    "family" : "Inter",
     "path" : "Video print\/Speed\/0,5×",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Feedback sheet\/Feedback – miss\/Belum tepat",
@@ -20,18 +20,18 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Feedback sheet\/Feedback – miss\/Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "Inter"
-  },
-  {
-    "path" : "Feedback sheet\/Feedback – miss\/Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
+    "path" : "Feedback sheet\/Feedback – miss\/Button - Liquid Glass - Text\/Label",
     "style" : "Medium"
   },
   {
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Feedback sheet\/Feedback – miss\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "style" : "Semibold"
   }
 ]

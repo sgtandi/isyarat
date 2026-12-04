@@ -5,9 +5,9 @@
     "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
-    "path" : "Lesson bar\/Perkenalan",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Perkenalan"
   },
   {
     "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera",
@@ -15,13 +15,13 @@
     "style" : "Medium"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
     "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter"
   },
   {
-    "style" : "Semibold",
     "path" : "Status bar\/Time",
+    "style" : "Semibold",
     "family" : "SF Pro Text"
   }
 ]

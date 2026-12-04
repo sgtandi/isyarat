@@ -1,12 +1,12 @@
 [
   {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "path" : "Step 1 – Lihat contohnya\/Lihat contohnya",
-    "family" : "Inter"
+    "path" : "Step 1 – Lihat contohnya\/Lihat contohnya"
   },
   {
-    "style" : "Semi Bold",
     "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya",
+    "style" : "Semi Bold",
     "family" : "Inter"
   },
   {
@@ -15,9 +15,9 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang"
   },
   {
     "family" : "Inter",
@@ -25,8 +25,8 @@
     "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
-    "path" : "Status bar\/Time",
     "style" : "Semibold",
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text"
   }
 ]

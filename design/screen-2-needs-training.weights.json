@@ -1,13 +1,13 @@
 [
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   },
   {
+    "family" : "SF Pro Display",
     "path" : "Top bar\/Isyarat",
-    "style" : "Bold",
-    "family" : "SF Pro Display"
+    "style" : "Bold"
   },
   {
     "family" : "SF Pro Text",
@@ -15,9 +15,9 @@
     "path" : "Top bar\/Mode picker\/Latihan"
   },
   {
-    "path" : "Top bar\/Mode picker\/Rekam",
     "family" : "SF Pro Text",
-    "style" : "Medium"
+    "style" : "Medium",
+    "path" : "Top bar\/Mode picker\/Rekam"
   },
   {
     "path" : "Practice panel\/Content\/Header\/PERKENALAN",
@@ -25,9 +25,9 @@
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Header\/0 dari 5",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   },
   {
     "style" : "Semibold",
@@ -40,24 +40,24 @@
     "path" : "Practice panel\/Content\/Sentence\/saya"
   },
   {
+    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Sentence\/senang",
-    "style" : "Semibold",
     "family" : "SF Pro Display"
   },
   {
-    "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/bertemu",
-    "family" : "SF Pro Display"
-  },
-  {
-    "path" : "Practice panel\/Content\/Sentence\/kamu.",
     "family" : "SF Pro Display",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/bertemu"
   },
   {
-    "path" : "Practice panel\/Content\/Needs training card\/Ajari aplikasi dulu",
+    "family" : "SF Pro Display",
     "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "path" : "Practice panel\/Content\/Sentence\/kamu."
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Practice panel\/Content\/Needs training card\/Ajari aplikasi dulu",
+    "style" : "Semibold"
   },
   {
     "family" : "SF Pro Text",
@@ -65,29 +65,29 @@
     "path" : "Practice panel\/Content\/Needs training card\/Button – Mulai merekam\/Mulai merekam"
   },
   {
-    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Step row\/Step 1 – Halo\/Badge\/1",
+    "style" : "Semibold",
     "family" : "SF Pro Rounded"
   },
   {
-    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Step row\/Step 1 – Halo\/Halo",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
+    "family" : "SF Pro Rounded",
     "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Step row\/Step 2 – Saya\/Badge\/2",
-    "family" : "SF Pro Rounded"
+    "path" : "Practice panel\/Content\/Step row\/Step 2 – Saya\/Badge\/2"
   },
   {
     "path" : "Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
-    "style" : "Semibold",
-    "family" : "SF Pro Rounded"
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
   },
   {
     "path" : "Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4",
-    "style" : "Semibold",
-    "family" : "SF Pro Rounded"
+    "family" : "SF Pro Rounded",
+    "style" : "Semibold"
   },
   {
     "path" : "Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",

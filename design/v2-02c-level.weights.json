@@ -5,9 +5,9 @@
     "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol"
   },
   {
-    "path" : "Option – Baru mulai (chosen)\/Baru mulai",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Option – Baru mulai (chosen)\/Baru mulai"
   },
   {
     "path" : "Option – Tahu beberapa isyarat\/Tahu beberapa isyarat",
@@ -15,18 +15,18 @@
     "style" : "Semi Bold"
   },
   {
-    "path" : "Option – Bisa bercakap sederhana\/Bisa bercakap sederhana",
     "style" : "Semi Bold",
+    "path" : "Option – Bisa bercakap sederhana\/Bisa bercakap sederhana",
     "family" : "Inter"
   },
   {
-    "style" : "Medium",
     "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
     "family" : "Inter"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   }
 ]

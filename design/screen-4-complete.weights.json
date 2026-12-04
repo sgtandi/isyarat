@@ -5,9 +5,9 @@
     "path" : "Status bar\/Time"
   },
   {
-    "path" : "Top bar\/Isyarat",
     "family" : "SF Pro Display",
-    "style" : "Bold"
+    "style" : "Bold",
+    "path" : "Top bar\/Isyarat"
   },
   {
     "path" : "Top bar\/Mode picker\/Latihan",
@@ -15,9 +15,9 @@
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Medium",
     "path" : "Top bar\/Mode picker\/Rekam",
-    "style" : "Medium"
+    "family" : "SF Pro Text"
   },
   {
     "style" : "Semibold",
@@ -30,24 +30,24 @@
     "path" : "Practice panel\/Content\/Header\/5 dari 5"
   },
   {
+    "style" : "Semibold",
     "path" : "Practice panel\/Content\/Sentence\/Halo,",
-    "style" : "Semibold",
     "family" : "SF Pro Display"
   },
   {
-    "style" : "Semibold",
-    "path" : "Practice panel\/Content\/Sentence\/saya",
-    "family" : "SF Pro Display"
-  },
-  {
-    "path" : "Practice panel\/Content\/Sentence\/senang",
     "family" : "SF Pro Display",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice panel\/Content\/Sentence\/saya"
   },
   {
-    "path" : "Practice panel\/Content\/Sentence\/bertemu",
+    "family" : "SF Pro Display",
     "style" : "Semibold",
-    "family" : "SF Pro Display"
+    "path" : "Practice panel\/Content\/Sentence\/senang"
+  },
+  {
+    "family" : "SF Pro Display",
+    "path" : "Practice panel\/Content\/Sentence\/bertemu",
+    "style" : "Semibold"
   },
   {
     "family" : "SF Pro Display",
@@ -55,18 +55,18 @@
     "path" : "Practice panel\/Content\/Sentence\/kamu."
   },
   {
-    "style" : "Bold",
     "path" : "Completion\/Kalimat selesai!",
+    "style" : "Bold",
     "family" : "SF Pro Display"
   },
   {
-    "style" : "Semibold",
     "path" : "Completion\/“Halo, saya senang bertemu kamu.”",
-    "family" : "SF Pro Display"
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Completion\/Button – Ulangi\/Ulangi",
-    "family" : "SF Pro Text"
+    "path" : "Completion\/Button – Ulangi\/Ulangi"
   }
 ]

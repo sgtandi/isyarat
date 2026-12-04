@@ -1,8 +1,8 @@
 [
   {
     "style" : "Semibold",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
-    "family" : "SF Pro"
+    "family" : "SF Pro",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
     "family" : "Inter",
@@ -15,9 +15,9 @@
     "family" : "Inter"
   },
   {
-    "family" : "Inter",
+    "style" : "Bold",
     "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu.",
-    "style" : "Bold"
+    "family" : "Inter"
   },
   {
     "path" : "Section – Langkah pelajaran ini\/Langkah pelajaran ini",
@@ -25,29 +25,29 @@
     "style" : "Semi Bold"
   },
   {
-    "style" : "Semi Bold",
-    "family" : "Inter",
-    "path" : "Step 1 – Kenali\/Number\/1"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Step 1 – Kenali\/Kenali"
-  },
-  {
-    "family" : "Inter",
-    "style" : "Semi Bold",
-    "path" : "Step 2 – Ajari aplikasi\/Number\/2"
-  },
-  {
-    "path" : "Step 2 – Ajari aplikasi\/Ajari aplikasi",
+    "path" : "Step 1 – Kenali\/Number\/1",
     "family" : "Inter",
     "style" : "Semi Bold"
   },
   {
-    "path" : "Step 3 – Peragakan\/Number\/3",
+    "path" : "Step 1 – Kenali\/Kenali",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Step 2 – Ajari aplikasi\/Number\/2",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
     "style" : "Semi Bold",
-    "family" : "Inter"
+    "path" : "Step 2 – Ajari aplikasi\/Ajari aplikasi"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Step 3 – Peragakan\/Number\/3",
+    "style" : "Semi Bold"
   },
   {
     "path" : "Step 3 – Peragakan\/Peragakan",
@@ -55,13 +55,13 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "Inter"
+    "style" : "Medium"
   },
   {
-    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

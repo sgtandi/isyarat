@@ -1,13 +1,13 @@
 [
   {
-    "path" : "Home Screen\/Isyarat widget\/Isyarat",
     "family" : "Inter",
-    "style" : "Semi Bold"
+    "style" : "Semi Bold",
+    "path" : "Home Screen\/Isyarat widget\/Isyarat"
   },
   {
+    "family" : "Inter",
     "path" : "Home Screen\/Isyarat widget\/1 hari",
-    "style" : "Semi Bold",
-    "family" : "Inter"
+    "style" : "Semi Bold"
   },
   {
     "path" : "Home Screen\/Isyarat widget\/Pelajaran 2",
@@ -15,14 +15,14 @@
     "style" : "Semi Bold"
   },
   {
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "Inter"
+    "style" : "Medium"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
-    "style" : "Medium"
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
     "family" : "SF Pro Text",

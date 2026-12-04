@@ -5,9 +5,9 @@
     "style" : "Semibold"
   },
   {
-    "path" : "Button - Liquid Glass - Text\/Label",
     "family" : "Inter",
-    "style" : "Medium"
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
   },
   {
     "family" : "SF Pro Text",

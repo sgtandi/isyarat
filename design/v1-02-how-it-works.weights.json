@@ -1,18 +1,18 @@
 [
   {
-    "style" : "Bold",
     "path" : "Cara kerjanya",
+    "style" : "Bold",
     "family" : "SF Pro Display"
   },
   {
-    "style" : "Semibold",
     "path" : "Step 1 – Lihat contohnya\/Lihat contohnya",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya",
-    "family" : "SF Pro Text"
+    "path" : "Step 2 – Ajari aplikasinya\/Ajari aplikasinya"
   },
   {
     "family" : "SF Pro Text",
@@ -20,18 +20,18 @@
     "path" : "Step 3 – Peragakan di depan kamera\/Peragakan di depan kamera"
   },
   {
-    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Button – Lanjut\/Lanjut",
     "family" : "SF Pro Text",
+    "path" : "Step 4 – Tahan sampai tercentang\/Tahan sampai tercentang",
     "style" : "Semibold"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "path" : "Button – Lanjut\/Lanjut"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
   }
 ]

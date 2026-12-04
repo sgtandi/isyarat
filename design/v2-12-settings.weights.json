@@ -1,23 +1,23 @@
 [
   {
     "family" : "SF Pro",
-    "path" : "Button - Liquid Glass - Symbol – Back – Belajar\/Symbol",
-    "style" : "Semibold"
-  },
-  {
-    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Section 1\/Latihan"
+    "path" : "Button - Liquid Glass - Symbol – Back – Belajar\/Symbol"
   },
   {
-    "path" : "Section 3\/Rekaman",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "style" : "Semi Bold",
+    "path" : "Section 1\/Latihan",
+    "family" : "Inter"
   },
   {
-    "path" : "Section 4\/Tentang",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Section 3\/Rekaman"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Section 4\/Tentang"
   },
   {
     "path" : "Status bar\/Time",

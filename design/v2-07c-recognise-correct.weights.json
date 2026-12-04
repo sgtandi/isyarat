@@ -1,0 +1,32 @@
+[
+  {
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Lesson bar\/Kenali isyarat",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Video print\/Speed\/0,5×",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Feedback sheet\/Feedback – correct\/Benar, itu “Senang”.",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Feedback sheet\/Feedback – correct\/Button - Liquid Glass - Text\/Label",
+    "family" : "Inter",
+    "style" : "Medium"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

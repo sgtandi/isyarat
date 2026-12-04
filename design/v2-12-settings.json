@@ -129,9 +129,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -139,7 +139,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -168,9 +168,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -178,7 +178,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -190,7 +190,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 39,
+                  "width" : 41,
                   "x" : 16,
                   "y" : 14
                 }
@@ -249,9 +249,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -259,7 +259,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -271,7 +271,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 217,
+                  "width" : 224,
                   "x" : 16,
                   "y" : 14
                 }
@@ -330,9 +330,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -340,7 +340,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -352,7 +352,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 134,
+                  "width" : 137,
                   "x" : 16,
                   "y" : 14
                 }
@@ -403,17 +403,17 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
-            "style" : "Semibold"
+            "family" : "Inter",
+            "style" : "Semi Bold"
           },
           "fontSize" : 13,
           "fontWeight" : "590",
           "height" : 18,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -456,9 +456,9 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
+            "family" : "Inter",
             "style" : "Regular"
           },
           "fontSize" : 13,
@@ -466,7 +466,7 @@
           "height" : 36,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -510,9 +510,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 13,
@@ -520,7 +520,7 @@
                   "height" : 18,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.080000000000000002
+                    "value" : -0.040000000000000001
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -532,7 +532,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 136,
+                  "width" : 137,
                   "x" : 16,
                   "y" : 34
                 },
@@ -549,9 +549,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -559,7 +559,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -571,7 +571,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 117,
+                  "width" : 121,
                   "x" : 16,
                   "y" : 10
                 }
@@ -622,17 +622,17 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
-            "style" : "Semibold"
+            "family" : "Inter",
+            "style" : "Semi Bold"
           },
           "fontSize" : 13,
           "fontWeight" : "590",
           "height" : 18,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -749,9 +749,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -759,7 +759,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -771,7 +771,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 129,
+                  "width" : 133,
                   "x" : 16,
                   "y" : 14
                 }
@@ -836,9 +836,9 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
+            "family" : "Inter",
             "style" : "Regular"
           },
           "fontSize" : 13,
@@ -846,7 +846,7 @@
           "height" : 36,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -881,9 +881,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -891,7 +891,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -903,8 +903,8 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 57,
-                  "x" : 271,
+                  "width" : 58,
+                  "x" : 270,
                   "y" : 14
                 },
                 {
@@ -929,9 +929,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -939,7 +939,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -951,7 +951,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 90,
+                  "width" : 93,
                   "x" : 16,
                   "y" : 14
                 }
@@ -1069,9 +1069,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -1079,7 +1079,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -1091,7 +1091,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 186,
+                  "width" : 190,
                   "x" : 16,
                   "y" : 14
                 }
@@ -1209,9 +1209,9 @@
                       "type" : "SOLID"
                     }
                   ],
-                  "fontFamily" : "SF Pro Text",
+                  "fontFamily" : "Inter",
                   "fontName" : {
-                    "family" : "SF Pro Text",
+                    "family" : "Inter",
                     "style" : "Regular"
                   },
                   "fontSize" : 17,
@@ -1219,7 +1219,7 @@
                   "height" : 22,
                   "letterSpacing" : {
                     "unit" : "PIXELS",
-                    "value" : -0.42999999999999999
+                    "value" : -0.22
                   },
                   "lineHeight" : {
                     "unit" : "PIXELS",
@@ -1231,7 +1231,7 @@
                   "textAutoResize" : "WIDTH_AND_HEIGHT",
                   "textDecoration" : "NONE",
                   "type" : "TEXT",
-                  "width" : 130,
+                  "width" : 134,
                   "x" : 16,
                   "y" : 14
                 }
@@ -1282,17 +1282,17 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
-            "style" : "Semibold"
+            "family" : "Inter",
+            "style" : "Semi Bold"
           },
           "fontSize" : 13,
           "fontWeight" : "590",
           "height" : 18,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -1304,7 +1304,7 @@
           "textAutoResize" : "WIDTH_AND_HEIGHT",
           "textDecoration" : "NONE",
           "type" : "TEXT",
-          "width" : 48,
+          "width" : 47,
           "x" : 16,
           "y" : 0
         }
@@ -1333,9 +1333,9 @@
           "type" : "SOLID"
         }
       ],
-      "fontFamily" : "SF Pro Display",
+      "fontFamily" : "Inter",
       "fontName" : {
-        "family" : "SF Pro Display",
+        "family" : "Inter",
         "style" : "Regular"
       },
       "fontSize" : 34,
@@ -1343,7 +1343,7 @@
       "height" : 40,
       "letterSpacing" : {
         "unit" : "PIXELS",
-        "value" : -1
+        "value" : -0.73999999999999999
       },
       "lineHeight" : {
         "unit" : "PIXELS",
@@ -1355,7 +1355,7 @@
       "textAutoResize" : "WIDTH_AND_HEIGHT",
       "textDecoration" : "NONE",
       "type" : "TEXT",
-      "width" : 155,
+      "width" : 179,
       "x" : 20,
       "y" : 108
     },

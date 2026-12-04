@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 0,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 50,
+    "label" : "Lanjut",
+    "path" : "Feedback sheet\/Feedback – correct\/Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 326,
+    "x" : 0,
+    "y" : 60
+  }
+]

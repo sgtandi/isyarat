@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Text",
+    "height" : 44,
+    "label" : "Buka kamera",
+    "path" : "Free practice\/Button - Liquid Glass - Text",
+    "tint" : "#E6E6EA",
+    "width" : 140,
+    "x" : 18,
+    "y" : 120
+  },
+  {
+    "component" : "Symbol",
+    "height" : 56,
+    "label" : "􀣋",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings",
+    "tint" : "clear",
+    "width" : 56,
+    "x" : 326,
+    "y" : 0
+  }
+]

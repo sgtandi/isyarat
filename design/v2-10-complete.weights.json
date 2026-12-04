@@ -1,82 +1,82 @@
 [
   {
-    "family" : "SF Pro",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "style" : "Semibold",
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+    "family" : "SF Pro"
   },
   {
+    "style" : "Semi Bold",
     "path" : "Lesson bar\/Perkenalan",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
+    "style" : "Bold",
     "path" : "Lesson sheet\/Sentence\/Halo,",
-    "family" : "PT Serif",
-    "style" : "Bold"
+    "family" : "Inter"
   },
   {
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold",
     "path" : "Lesson sheet\/Sentence\/saya"
   },
   {
-    "family" : "PT Serif",
     "path" : "Lesson sheet\/Sentence\/senang",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "PT Serif",
+    "path" : "Lesson sheet\/Sentence\/bertemu",
     "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/bertemu"
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Sentence\/kamu.",
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "style" : "Bold",
     "path" : "Lesson sheet\/Prompt\/Kamu",
-    "family" : "PT Serif"
+    "style" : "Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "SF Pro"
+    "family" : "Inter",
+    "style" : "Medium"
   },
   {
-    "path" : "Completed lesson\/Perkenalan · Pelajaran 1",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Completed lesson\/Perkenalan · Pelajaran 1"
   },
   {
-    "path" : "Completed lesson\/Done\/Selesai",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Completed lesson\/Done\/Selesai"
   },
   {
     "path" : "Completed lesson\/Halo, saya senang bertemu kamu.",
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "SF Pro",
-    "style" : "Medium",
-    "path" : "Button - Liquid Glass - Text\/Label"
-  },
-  {
+    "family" : "Inter",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "style" : "Medium",
-    "family" : "SF Pro"
+    "style" : "Medium"
   },
   {
-    "path" : "Status bar\/Time",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "path" : "Status bar\/Time"
   }
 ]

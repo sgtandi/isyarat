@@ -43,17 +43,32 @@ func solid(_ c: RGB, _ a: Double = 1) -> [[String: Any]] {
 enum Weight: String { case light = "Light", regular = "Regular", medium = "Medium", semibold = "Semibold", bold = "Bold" }
 let weightNumber: [Weight: Int] = [.light: 300, .regular: 400, .medium: 510, .semibold: 590, .bold: 700]
 
+// Paper (v2) screens are set in Inter. The font files live in design/fonts (Inter 4.1, OFL) and are registered
+// for this process only, so text is measured with the same face Figma renders.
+var interMode = false
+for f in (try? FileManager.default.contentsOfDirectory(at: URL(fileURLWithPath: #filePath).deletingLastPathComponent().appendingPathComponent("fonts"),
+                                                     includingPropertiesForKeys: nil)) ?? [] where f.pathExtension == "ttf" {
+    CTFontManagerRegisterFontsForURL(f as CFURL, .process, nil)
+}
+
 struct Style {
     let size: Double, weight: Weight, lineHeight: Double, tracking: Double, rounded: Bool
     var serif = false
     var sfPro = false
-    var family: String { serif ? "PT Serif" : sfPro ? "SF Pro" : rounded ? "SF Pro Rounded" : (size >= 20 ? "SF Pro Display" : "SF Pro Text") }
+    /// System glyphs (SF Symbols, the status bar clock) keep Apple's font in every theme.
+    var system = false
+    var inter: Bool { interMode && !system }
+    var family: String { inter ? "Inter" : serif ? "PT Serif" : sfPro ? "SF Pro" : rounded ? "SF Pro Rounded" : (size >= 20 ? "SF Pro Display" : "SF Pro Text") }
     var nsFont: NSFont {
-        let ps = family.replacingOccurrences(of: " ", with: "") + "-" + weight.rawValue
+        let ps = family.replacingOccurrences(of: " ", with: "") + "-" + (inter && weight == .semibold ? "SemiBold" : weight.rawValue)
         guard let f = NSFont(name: ps, size: size) else { fatalError("missing font \(ps)") }
         return f
     }
-    func with(_ w: Weight) -> Style { Style(size: size, weight: w, lineHeight: lineHeight, tracking: tracking, rounded: rounded, serif: serif, sfPro: sfPro) }
+    func with(_ w: Weight) -> Style { Style(size: size, weight: w, lineHeight: lineHeight, tracking: tracking, rounded: rounded, serif: serif, sfPro: sfPro, system: system) }
+    /// Figma's style name: Inter spells it "Semi Bold".
+    var figmaStyle: String { inter && weight == .semibold ? "Semi Bold" : weight.rawValue }
+    /// Inter's own size-dependent tracking (rsms.me/inter/dynmetrics); Apple's table for SF.
+    var kern: Double { inter ? (size * (-0.0223 + 0.185 * exp(-0.1745 * size)) * 100).rounded() / 100 : tracking }
 }
 // iOS Dynamic Type at the default size, with Apple's tracking table.
 let caption2 = Style(size: 11, weight: .regular, lineHeight: 13, tracking: 0.06, rounded: false)
@@ -68,7 +83,7 @@ let signWord = Style(size: 40, weight: .bold, lineHeight: 48, tracking: 0.37, ro
 let stepNumber = Style(size: 16, weight: .semibold, lineHeight: 21, tracking: 0, rounded: true)
 
 func measure(_ s: String, _ st: Style) -> Double {
-    let a = NSAttributedString(string: s, attributes: [.font: st.nsFont, .kern: st.tracking])
+    let a = NSAttributedString(string: s, attributes: [.font: st.nsFont, .kern: st.kern])
     return ceil(a.size().width)
 }
 
@@ -113,9 +128,9 @@ func text(_ s: String, _ st: Style, x: Double, y: Double, color: RGB? = nil, opa
     return ["type": "TEXT", "name": name ?? String(s.prefix(40)), "x": x, "y": y, "width": w,
             "height": st.lineHeight * Double(lines), "characters": s,
             "fontFamily": st.family, "fontWeight": String(weightNumber[st.weight]!),
-            "fontName": ["family": st.family, "style": st.weight.rawValue],
+            "fontName": ["family": st.family, "style": st.figmaStyle],
             "fontSize": st.size, "lineHeight": ["unit": "PIXELS", "value": st.lineHeight],
-            "letterSpacing": ["unit": "PIXELS", "value": st.tracking],
+            "letterSpacing": ["unit": "PIXELS", "value": st.kern],
             "textAlignHorizontal": align.rawValue, "textAlignVertical": "TOP",
             "textAutoResize": width == nil ? "WIDTH_AND_HEIGHT" : "HEIGHT",
             "textDecoration": underline ? "UNDERLINE" : "NONE",
@@ -216,7 +231,7 @@ func scrim() -> Node {
 }
 
 func statusBar() -> Node {
-    let time = Style(size: 17, weight: .semibold, lineHeight: 22, tracking: -0.43, rounded: false)
+    let time = Style(size: 17, weight: .semibold, lineHeight: 22, tracking: -0.43, rounded: false, system: true)
     let tw = measure("9:41", time) + 1
     return frame("Status bar", 0, 0, W, 62, [
         text("9:41", time, x: 80.75 - tw / 2, y: 21.5, name: "Time"),
@@ -566,7 +581,7 @@ enum GlassTint { case prominent, clear, grey
     var label: RGB { self == .prominent ? white : ink }
 }
 let glassLabel = Style(size: 17, weight: .medium, lineHeight: 18, tracking: 0, rounded: false, sfPro: true)
-let glassSymbolStyle = Style(size: 19, weight: .semibold, lineHeight: 22, tracking: 0, rounded: false, sfPro: true)
+let glassSymbolStyle = Style(size: 19, weight: .semibold, lineHeight: 22, tracking: 0, rounded: false, sfPro: true, system: true)
 /// SF Symbols code points (SF Pro private use area), checked by rendering them.
 enum SFSymbol: String { case xmark = "\u{100184}", chevronLeft = "\u{100189}", gearshape = "\u{1008CB}", pauseFill = "\u{100286}" }
 
@@ -1187,9 +1202,10 @@ func bubblesIcon(_ color: String) -> Node {
 
 /// Dark pill with the two tabs (dot under the current one), and a white round Settings button: reference 1's bottom bar.
 func tabBarV2(selected: Int) -> Node {
-    let pillW = 132.0, h = 56.0, y = H - 34 - h - 6
+    let pillW = 198.0, h = 56.0, y = H - 34 - h - 6
     var kids: [Node] = []
-    let icons: [Node] = [handRaisedIcon(0, 0, color: selected == 0 ? "#FFFFFF" : "#7C7C7C"), bubblesIcon(selected == 1 ? "#FFFFFF" : "#7C7C7C")]
+    func c(_ i: Int) -> String { selected == i ? "#FFFFFF" : "#7C7C7C" }
+    let icons: [Node] = [handRaisedIcon(0, 0, color: c(0)), placed(restartIconColored(c(1)), 0, 0), bubblesIcon(c(2))]
     for (i, ic) in icons.enumerated() {
         let cx = 22 + Double(i) * 66
         let iw = ic["width"] as! Double, ih = ic["height"] as! Double
@@ -1197,7 +1213,7 @@ func tabBarV2(selected: Int) -> Node {
         if i == selected { kids.append(rect("Current", cx + 9, h - 12, 4, 4, fill: solid(white), radius: 2)) }
     }
     return frame("Bottom bar", 0, y, W, h, [
-        frame("Tabs – \(selected == 0 ? "Belajar" : "Kemajuan")", 20, 0, pillW, h, fill: solid(ink), radius: h / 2, effects: softShadow(0.18, y: 8, r: 20), kids),
+        frame("Tabs – \(["Belajar", "Ulang", "Kemajuan"][selected])", 20, 0, pillW, h, fill: solid(ink), radius: h / 2, effects: softShadow(0.18, y: 8, r: 20), kids),
         glassSymbol("Settings", .gearshape, x: W - 20 - h, y: 0, d: h),
     ])
 }
@@ -1340,7 +1356,7 @@ func progressV2() -> Node {
         ] + (i < stats.count - 1 ? [rect("Rule", 0, 43.5, contentW, 0.5, fill: solid(ink, 0.12))] : [])))
         y += 44
     }
-    kids.append(tabBarV2(selected: 1))
+    kids.append(tabBarV2(selected: 2))
     return screen("11 Progress – bubble wrap", kids)
 }
 
@@ -1653,6 +1669,793 @@ func completeV2() -> Node {
     return n
 }
 
+// MARK: - v2 onboarding questions (after Mobbin's Vocabulary onboarding)
+// The flow asks a few questions before the first lesson and shows the plan they add up to. Only the questions whose
+// answers change something in the app are kept: the name greets on Home, the reason and level pick the first unit,
+// the daily target and reminder feed the streak. Vocabulary's icon, theme, bundle, trial and widget steps have no
+// counterpart here. Each answer can be changed later in Settings.
+
+let questionTitle = Style(size: 30, weight: .regular, lineHeight: 36, tracking: -0.8, rounded: false)
+let onboardingSteps = 6
+
+/// Back, a progress line for the six questions, and an optional skip.
+func onboardingTop(step: Int, skip: Bool = false) -> Node {
+    // Ends short of the skip button so the line keeps one length on every question.
+    let tx = 76.0, tw = W - tx - 16 - 84 - 16
+    var kids: [Node] = [
+        glassSymbol("Back", .chevronLeft, x: 16, y: 60),
+        frame("Progress – \(step) dari \(onboardingSteps)", tx, 80, tw, 4, fill: solid(ink, 0.1), radius: 2, clip: true, [
+            rect("Done", 0, 0, tw * Double(step) / Double(onboardingSteps), 4, fill: solid(ink), radius: 2),
+        ]),
+    ]
+    if skip { kids.append(glassButton("Lewati", x: W - 16 - 84, y: 60, w: 84, h: 44, tint: .clear)) }
+    return frame("Top bar", 0, 0, W, 110, kids)
+}
+
+/// Title and helper line under the top bar. Returns the nodes and the y below them.
+func question(_ title: String, _ helper: String, y: Double = 132) -> ([Node], Double) {
+    let (t, th) = textBlock(title, questionTitle, x: side, y: y, width: contentW)
+    let (h, hh) = textBlock(helper, subheadline, x: side, y: y + th + 10, width: contentW, opacity: 0.55)
+    return ([t, h], y + th + 10 + hh)
+}
+
+/// Check mark in a filled ink box (multi) or circle (single); an empty outline when not chosen.
+func choiceMark(selected: Bool, multi: Bool, x: Double, y: Double) -> Node {
+    let r = multi ? 7.0 : 12.0
+    if selected {
+        return frame("Mark – chosen", x, y, 24, 24, fill: solid(ink), radius: r, [checkmarkIcon("checkmark", 4, 4, size: 16, stroke: 2.4, color: "#FFFFFF")])
+    }
+    return frame("Mark – empty", x, y, 24, 24, radius: r, strokes: solid(ink, 0.25), strokeWeight: 1.5)
+}
+
+/// A printed answer row: white, a hairline edge, an ink edge once chosen.
+func optionRow(_ title: String, subtitle: String? = nil, selected: Bool, multi: Bool, y: Double, leading: Node? = nil) -> (Node, Double) {
+    let lx = leading == nil ? 18.0 : 64.0
+    let tw = contentW - lx - 18 - 24 - 12
+    var kids: [Node] = []
+    var h = 60.0
+    if let s = subtitle {
+        let (sn, sh) = textBlock(s, footnote, x: lx, y: 38, width: tw, opacity: 0.55)
+        kids += [text(title, headline, x: lx, y: 14), sn]
+        h = 38 + sh + 14
+    } else {
+        kids.append(text(title, body, x: lx, y: 19))
+    }
+    if let l = leading { kids.insert(placed(l, 18, (h - (l["height"] as! Double)) / 2), at: 0) }
+    kids.append(choiceMark(selected: selected, multi: multi, x: contentW - 18 - 24, y: (h - 24) / 2))
+    return (frame("Option – \(title)\(selected ? " (chosen)" : "")", side, y, contentW, h, fill: solid(white), radius: 14,
+                  effects: softShadow(selected ? 0.08 : 0.04, y: 3, r: 10),
+                  strokes: solid(ink, selected ? 1 : 0.08), strokeWeight: selected ? 1.5 : 1, kids), h)
+}
+
+// MARK: 02a Name (with the keyboard up)
+
+/// The light iOS keyboard, drawn flat: letters, the suggestion bar and the bottom row.
+func keyboard() -> Node {
+    let kbH = 291.0, y0 = H - kbH
+    let keyStyle = Style(size: 22, weight: .regular, lineHeight: 28, tracking: 0, rounded: false, sfPro: true, system: true)
+    let small = Style(size: 16, weight: .regular, lineHeight: 21, tracking: 0, rounded: false, sfPro: true, system: true)
+    let keyShadow: [[String: Any]] = [["type": "DROP_SHADOW", "color": ["r": 0.54, "g": 0.54, "b": 0.56, "a": 1.0], "offset": ["x": 0, "y": 1], "radius": 0, "spread": 0, "visible": true, "blendMode": "NORMAL"]]
+    let kw = (W - 6 - 9 * 6) / 10, kh = 42.0
+    var kids: [Node] = []
+    // Suggestions
+    let sugg = ["“Andi”", "Andika", "Andini"]
+    let sw = W / 3
+    for (i, s) in sugg.enumerated() {
+        kids.append(text(s, small, x: Double(i) * sw, y: 12, opacity: 0.9, width: sw, align: .center))
+        if i > 0 { kids.append(rect("Divider", Double(i) * sw, 10, 0.5, 26, fill: solid(ink, 0.2))) }
+    }
+    func key(_ l: String, x: Double, y: Double, w: Double, fill: RGB = white, st: Style? = nil, glyph: Node? = nil) -> Node {
+        var k: [Node] = []
+        if let g = glyph { k.append(placed(g, (w - (g["width"] as! Double)) / 2, (kh - (g["height"] as! Double)) / 2)) }
+        else { let s = st ?? keyStyle; k.append(text(l, s, x: 0, y: (kh - s.lineHeight) / 2 - (s.size > 20 ? 1 : 0), color: ink, width: w, align: .center)) }
+        return frame("Key \(l)", x, y, w, kh, fill: solid(fill), radius: 6, effects: keyShadow, k)
+    }
+    let grey = RGB(r: 0.67, g: 0.69, b: 0.73)
+    let rows = ["qwertyuiop", "asdfghjkl", "zxcvbnm"]
+    var y = 46.0
+    for (r, row) in rows.enumerated() {
+        let n = Double(row.count)
+        var x = r == 1 ? (W - n * kw - (n - 1) * 6) / 2 : 3
+        if r == 2 {
+            kids.append(key("shift", x: 3, y: y, w: 44, fill: grey, glyph: svg("shift", 0, 0, 20, 18, "<path d=\"M10 1.5 L18.5 10 H13.5 V16.5 H6.5 V10 H1.5 Z\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>")))
+            x = (W - n * kw - (n - 1) * 6) / 2
+        }
+        for ch in row { kids.append(key(String(ch), x: x, y: y, w: kw)); x += kw + 6 }
+        if r == 2 {
+            kids.append(key("delete", x: W - 3 - 44, y: y, w: 44, fill: grey, glyph: svg("delete", 0, 0, 24, 18, "<path d=\"M7.5 1.5 H21 A1.5 1.5 0 0 1 22.5 3 V15 A1.5 1.5 0 0 1 21 16.5 H7.5 L1.5 9 Z M11 6 L17 12 M17 6 L11 12\" stroke=\"#111111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>")))
+        }
+        y += kh + 12
+    }
+    kids.append(key("123", x: 3, y: y, w: 92, fill: grey, st: small))
+    kids.append(key("spasi", x: 101, y: y, w: W - 101 - 101, st: small))
+    kids.append(key("selesai", x: W - 3 - 92, y: y, w: 92, fill: RGB(r: 0.0, g: 0.48, b: 1.0), st: small))
+    var done = kids.removeLast()
+    var dk = done["children"] as! [Node]; dk[0]["fills"] = solid(white); done["children"] = dk
+    kids.append(done)
+    return frame("Keyboard", 0, y0, W, kbH, fill: solid(RGB(r: 0.82, g: 0.83, b: 0.86)), kids)
+}
+
+func nameV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 1, skip: true)]
+    let (q, y) = question("Siapa nama Anda?", "Dipakai untuk menyapa Anda di Beranda. Tetap di iPhone ini.")
+    kids += q
+    let entered = "Andi"
+    let tw = measure(entered, body)
+    kids.append(frame("Name field (focused)", side, y + 24, contentW, 56, fill: solid(white), radius: 14,
+                      strokes: solid(ink), strokeWeight: 1.5, [
+        text(entered, body, x: 18, y: 17),
+        rect("Caret", 18 + tw + 1, 16, 2, 24, fill: solid(ink), radius: 1),
+    ]))
+    kids.append(capsuleButton("Lanjut", x: side, y: H - 291 - 16 - 52, w: contentW))
+    kids.append(keyboard())
+    return screen("02a Name – paper", kids)
+}
+
+// MARK: 02b Why are you learning (multi)
+
+func reasonV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 2)]
+    let (q, top) = question("Kenapa Anda belajar BISINDO?", "Pilih satu atau lebih. Contoh kalimat akan mengikuti jawaban ini.")
+    kids += q
+    let options: [(String, Bool)] = [
+        ("Bercakap dengan keluarga Tuli", true),
+        ("Teman atau rekan kerja Tuli", true),
+        ("Melayani pelanggan Tuli", false),
+        ("Tugas sekolah atau kuliah", false),
+        ("Ingin tahu saja", false),
+    ]
+    var y = top + 28
+    for (t, s) in options {
+        let (n, h) = optionRow(t, selected: s, multi: true, y: y)
+        kids.append(n); y += h + 10
+    }
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("02b Reason – paper", kids)
+}
+
+// MARK: 02c Level (single, with a bar glyph)
+
+func levelBars(_ n: Int) -> Node {
+    var b = ""
+    for i in 0..<3 {
+        let h = 10.0 + Double(i) * 7, x = 6.0 + Double(i) * 10
+        b += "<rect x=\"\(x)\" y=\"\(34 - h)\" width=\"6\" height=\"\(h)\" rx=\"2\" fill=\"#111111\" fill-opacity=\"\(i < n ? 1 : 0.15)\"/>"
+    }
+    return frame("Level \(n)", 0, 0, 34, 40, fill: solid(paper), radius: 10, [svg("Bars", 0, 2, 40, 36, b)])
+}
+
+func levelV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 3)]
+    let (q, top) = question("Seberapa kenal Anda dengan BISINDO?", "Kami mulai dari pelajaran yang pas. Anda bisa pindah unit kapan saja.")
+    kids += q
+    let options: [(String, String, Bool)] = [
+        ("Baru mulai", "Belum tahu isyarat apa pun.", true),
+        ("Tahu beberapa isyarat", "Sapaan, angka, atau huruf jari.", false),
+        ("Bisa bercakap sederhana", "Ingin melatih kelancaran dan kalimat yang lebih panjang.", false),
+    ]
+    var y = top + 28
+    for (i, (t, s, sel)) in options.enumerated() {
+        let (n, h) = optionRow(t, subtitle: s, selected: sel, multi: false, y: y, leading: levelBars(i + 1))
+        kids.append(n); y += h + 12
+    }
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("02c Level – paper", kids)
+}
+
+// MARK: 02d First unit (single, a 2×2 of the real units)
+
+func unitTile(_ n: Int, _ title: String, signs: String, lessons: Int, selected: Bool, tag: String?, x: Double, y: Double, w: Double, h: Double) -> Node {
+    let p = 14.0, cw = w - p * 2
+    var kids: [Node] = [
+        text("Unit \(n)", caption.with(.semibold), x: p, y: 18, opacity: 0.55),
+        rect("Rule", p, 44, cw, 1, fill: solid(ink, 0.85)),
+        rect("Rule thin", p, 47, cw, 0.5, fill: solid(ink, 0.5)),
+    ]
+    let (t, th) = textBlock(title, title3.with(.semibold), x: p, y: 58, width: cw)
+    kids.append(t)
+    let (s, _) = textBlock(signs, footnote, x: p, y: 50 + th + 6, width: cw, opacity: 0.55)
+    kids.append(s)
+    kids.append(text("\(lessons) pelajaran", caption, x: p, y: h - 14 - 16, opacity: 0.55))
+    kids.append(choiceMark(selected: selected, multi: false, x: w - p - 24, y: 12))
+    if let tg = tag {
+        let tgw = measure(tg, caption.with(.semibold)) + 16
+        kids.append(frame("Tag – \(tg)", w - p - tgw, h - 14 - 20, tgw, 20, fill: solid(accent, 0.45), radius: 4, [
+            text(tg, caption.with(.semibold), x: 8, y: 2, color: ink)]))
+    }
+    return frame("Unit \(n) – \(title)\(selected ? " (chosen)" : "")", x, y, w, h, fill: solid(white), radius: 6,
+                 effects: softShadow(selected ? 0.1 : 0.05, y: 6, r: 18),
+                 strokes: solid(ink, selected ? 1 : 0.06), strokeWeight: selected ? 2 : 1, kids)
+}
+
+func unitV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 4)]
+    let (q, top) = question("Mulai dari unit mana?", "Untuk yang baru mulai, Perkenalan paling pas. Unit lain tetap terbuka.")
+    kids += q
+    let units: [(String, String)] = [("Perkenalan", "Halo · Saya · Nama"), ("Keluarga", "Ibu · Ayah · Adik"), ("Angka 1–10", "Satu · Dua · Tiga"), ("Sehari-hari", "Makan · Minum · Tidur")]
+    let gap = 12.0, tw = (contentW - gap) / 2, th = 176.0
+    for (i, (t, s)) in units.enumerated() {
+        let c = Double(i % 2), r = Double(i / 2)
+        kids.append(unitTile(i + 1, t, signs: s, lessons: 3, selected: i == 0, tag: i == 0 ? "Disarankan" : nil,
+                             x: side + c * (tw + gap), y: top + 28 + r * (th + gap), w: tw, h: th))
+    }
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("02d First unit – paper", kids)
+}
+
+// MARK: 02e Daily target, with the week as a strip of bubble wrap (the streak from Progress)
+
+func routineV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 5)]
+    let (q, top) = question("Berapa lama latihan tiap hari?", "Satu gelembung pecah untuk tiap hari Anda mencapai target.")
+    kids += q
+    // This week, Mon–Sun; today is Friday 4 December and nothing is popped yet.
+    let col = W / 7, d = 44.0
+    var cells: [Node] = []
+    for (i, dn) in ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"].enumerated() {
+        let isToday = i == 4
+        cells.append(text(dn, caption2.with(.semibold), x: Double(i) * col, y: 12, opacity: isToday ? 1 : 0.5, width: col, align: .center))
+        cells.append(bubble("Day \(dn)", x: Double(i) * col + (col - d) / 2, y: 32, d: d, popped: false, label: nil, faint: i < 4))
+        if isToday { cells.append(rect("Today", Double(i) * col + col / 2 - 2, 82, 4, 4, fill: solid(ink), radius: 2)) }
+    }
+    let stripY = top + 24
+    kids.append(frame("Bubble wrap – minggu ini", 0, stripY, W, 98, fill: solid(RGB(r: 0.925, g: 0.925, b: 0.93)), [
+        svg("Sheet sheen", 0, 0, W, 98, "<defs><linearGradient id=\"sh2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFFFFF\" stop-opacity=\"0.5\"/><stop offset=\"0.5\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#FFFFFF\" stop-opacity=\"0.35\"/></linearGradient></defs><rect width=\"\(W)\" height=\"98\" fill=\"url(#sh2)\"/>"),
+    ] + cells))
+    let options: [(String, String, Bool)] = [
+        ("3 menit sehari", "Satu kalimat. Cukup untuk menjaga kebiasaan.", false),
+        ("5 menit sehari", "Satu kalimat, lalu ulang yang kemarin.", true),
+        ("10 menit sehari", "Dua kalimat baru dan satu ulangan.", false),
+    ]
+    var y = stripY + 98 + 24
+    for (t, s, sel) in options {
+        let (n, h) = optionRow(t, subtitle: s, selected: sel, multi: false, y: y)
+        kids.append(n); y += h + 12
+    }
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("02e Daily target – paper", kids)
+}
+
+// MARK: 02f Reminder (then the system notification prompt)
+
+func appIcon(_ d: Double) -> Node {
+    frame("App icon", 0, 0, d, d, fill: solid(paper), radius: d * 0.225, strokes: solid(ink, 0.08), strokeWeight: 0.5, [
+        handMotif("Hand", x: (d - 155 * d / 260) / 2 + d * 0.02, y: d * 0.08, scale: d / 260, joint: d / 22, bone: d / 30, boneOpacity: 0.9),
+    ])
+}
+
+func reminderV2() -> Node {
+    var kids: [Node] = [onboardingTop(step: 6)]
+    let (q, top) = question("Ingatkan Anda berlatih?", "Satu notifikasi sehari, di jam yang Anda pilih. Tidak lebih.")
+    kids += q
+    // The notification as it will arrive.
+    let nw = contentW, nh = 86.0
+    var y = top + 28
+    let (msg, _) = textBlock("Waktunya latihan, Andi. Pelajaran 2: “Siapa nama kamu?”", subheadline, x: 64, y: 38, width: nw - 64 - 16)
+    kids.append(frame("Notification preview", side, y, nw, nh, fill: solid(white, 0.9), radius: 24, effects: softShadow(0.1, y: 10, r: 26), strokes: solid(white), strokeWeight: 1, [
+        placed(appIcon(38), 14, 16),
+        text("Isyarat", subheadline.with(.semibold), x: 64, y: 16),
+        text("19.00", footnote, x: nw - 16 - measure("19.00", footnote) - 1, y: 17, opacity: 0.5),
+        msg,
+    ]))
+    y += nh + 28
+    // Settings for it: the time, and which days.
+    let rowW = contentW
+    var rows: [Node] = [
+        text("Jam", body, x: 18, y: 19),
+        frame("Time", rowW - 18 - 78, 12, 78, 36, fill: solid(ink, 0.06), radius: 8, [text("19.00", body, x: 0, y: 7, width: 78, align: .center)]),
+        rect("Rule", 18, 60, rowW - 18, 0.5, fill: solid(ink, 0.12)),
+        text("Hari", body, x: 18, y: 79),
+    ]
+    let days = ["S", "S", "R", "K", "J", "S", "M"], dd = 34.0, dg = (rowW - 36 - 7 * dd) / 6
+    for (i, dl) in days.enumerated() {
+        let on = i < 5
+        rows.append(frame("Day \(i + 1)\(on ? " (on)" : "")", 18 + Double(i) * (dd + dg), 112, dd, dd, fill: on ? solid(ink) : [], radius: dd / 2,
+                          strokes: on ? [] : solid(ink, 0.2), strokeWeight: on ? 0 : 1.5, [
+            text(dl, footnote.with(.semibold), x: 0, y: 8, color: on ? white : ink, opacity: on ? 1 : 0.6, width: dd, align: .center)]))
+    }
+    kids.append(frame("Reminder settings", side, y, rowW, 162, fill: solid(white), radius: 14, effects: softShadow(0.04, y: 3, r: 10), strokes: solid(ink, 0.08), strokeWeight: 1, rows))
+    y += 162 + 12
+    kids.append(text("Senin sampai Jumat. Bisa diubah di Pengaturan.", footnote, x: side, y: y, opacity: 0.55))
+    kids.append(capsuleButton("Izinkan notifikasi", x: side, y: 730, w: contentW))
+    kids.append(glassButton("Nanti saja", x: (W - 140) / 2, y: 792, w: 140, h: 44, tint: .clear))
+    return screen("02f Reminder – paper", kids)
+}
+
+// MARK: 02g Plan ready: the answers as one printed slip, the first lesson under it
+
+func planV2() -> Node {
+    var kids: [Node] = []
+    let (t, th) = textBlock("Rencana Anda siap, Andi.", titleRegular, x: side, y: 92, width: contentW)
+    kids.append(t)
+    var y = 92 + th + 8
+    kids.append(text("Semua bisa diubah di Pengaturan.", subheadline, x: side, y: y, opacity: 0.55))
+    y += 20 + 24
+    let cw = contentW, p = 18.0, ci = cw - p * 2
+    var slip: [Node] = [
+        text("Rencana belajar", caption.with(.semibold), x: p, y: 16, opacity: 0.55),
+        text("4 Des 2026", caption, x: cw - p - measure("4 Des 2026", caption) - 1, y: 16, opacity: 0.55),
+        rect("Rule", p, 40, ci, 1, fill: solid(ink, 0.85)),
+        rect("Rule thin", p, 43, ci, 0.5, fill: solid(ink, 0.5)),
+    ]
+    let lines: [(String, String)] = [
+        ("Tujuan", "Keluarga dan teman Tuli"),
+        ("Tingkat", "Baru mulai"),
+        ("Mulai dari", "Unit 1 · Perkenalan"),
+        ("Target", "5 menit sehari"),
+        ("Pengingat", "19.00, Senin–Jumat"),
+    ]
+    var ly = 54.0
+    for (i, (k, v)) in lines.enumerated() {
+        let vs = subheadline.with(.semibold)
+        slip.append(text(k, subheadline, x: p, y: ly + 12, opacity: 0.6))
+        slip.append(text(v, vs, x: cw - p - measure(v, vs) - 1, y: ly + 12))
+        if i < lines.count - 1 { slip.append(rect("Rule \(i + 1)", p, ly + 43.5, ci, 0.5, fill: solid(ink, 0.12))) }
+        ly += 44
+    }
+    let slipH = ly + 10
+    kids.append(frame("Plan slip", side, y, cw, slipH, fill: solid(white), radius: 6, effects: softShadow(0.09, y: 10, r: 26), slip))
+    y += slipH + 28
+    kids.append(text("Pelajaran pertama", caption.with(.semibold), x: side, y: y, opacity: 0.55))
+    y += 16 + 10
+    var first = lessonCard(1, unit: "Perkenalan", sentence: "Halo, saya senang bertemu kamu.", signs: ["Halo", "Saya", "Senang", "Bertemu", "Kamu"], state: "next", x: side, y: y, w: contentW)
+    first["y"] = y
+    kids.append(first)
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("02g Plan ready – paper", kids)
+}
+
+// MARK: - v2 Review tab "Ulang" (after Mobbin's Mimo practice flow)
+// A third tab for going back over what is already learned: locked until the first lesson is done, a one-time
+// explainer, then a daily review on top, review by lesson, the review stats, and free practice at the bottom.
+// Everything here only uses signs the learner has already taught the app, so nothing needs recording first.
+
+let learned = ["Halo", "Saya", "Senang", "Bertemu", "Kamu"]
+let reviewOrder = ["Senang", "Saya", "Kamu", "Halo", "Bertemu"]   // shuffled, never the sentence order
+
+func tabHeader(_ title: String, _ helper: String) -> [Node] {
+    [text(title, titleRegular, x: side, y: 72),
+     text(helper, subheadline, x: side, y: 116, opacity: 0.55)]
+}
+
+/// Section label with an optional action on the right.
+func sectionLabel(_ s: String, y: Double, action: String? = nil) -> Node {
+    var kids: [Node] = [text(s, headline, x: 0, y: 0)]
+    if let a = action { kids.append(text(a, subheadline, x: contentW - measure(a, subheadline) - 1, y: 1, opacity: 0.55)) }
+    return frame("Section – \(s)", side, y, contentW, 22, kids)
+}
+
+func bottomFade() -> Node {
+    svg("Fade", 0, H - 190, W, 190, "<defs><linearGradient id=\"f\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F3F1\" stop-opacity=\"0\"/><stop offset=\"0.55\" stop-color=\"#F3F3F1\" stop-opacity=\"0.95\"/></linearGradient></defs><rect width=\"\(W)\" height=\"190\" fill=\"url(#f)\"/>")
+}
+
+/// Today's review as a printed card: the five learned signs, shuffled; or stamped done.
+func dailyReviewCard(y: Double, done: Bool) -> Node {
+    let w = contentW, p = 18.0, cw = w - p * 2
+    var kids: [Node] = [
+        text("Ulangan harian · Jumat, 4 Des", caption.with(.semibold), x: p, y: 16, opacity: 0.55),
+        rect("Rule", p, 40, cw, 1, fill: solid(ink, 0.85)),
+        rect("Rule thin", p, 43, cw, 0.5, fill: solid(ink, 0.5)),
+    ]
+    if done {
+        kids.append(frame("Done", w - p - 74, 12, 74, 24, fill: solid(accent), radius: 12, [
+            placed(checkmarkIcon("checkmark", 0, 0, size: 14, stroke: 2.4, color: "#111111"), 9, 5),
+            text("Selesai", caption.with(.semibold), x: 26, y: 4, color: ink)]))
+        let (t, th) = textBlock("Semua 5 isyarat masih terbaca.", serifTitle, x: p, y: 56, width: cw)
+        kids.append(t)
+        var ty = 56 + th + 10
+        kids.append(text("Yang paling lama tertahan: Bertemu (1,4 detik)", footnote, x: p, y: ty, opacity: 0.6))
+        ty += 18 + 18
+        kids.append(text("Ulangan berikutnya besok, dengan isyarat dari Pelajaran 2 bila sudah selesai.", footnote, x: p, y: ty, opacity: 0.55, width: cw))
+        ty += 36 + 18
+        return frame("Daily review – done", side, y, w, ty, fill: solid(white), radius: 6, effects: softShadow(0.09, y: 10, r: 26), kids)
+    }
+    let meta = "5 isyarat · ±3 menit"
+    kids.append(text(meta, caption, x: w - p - measure(meta, caption) - 1, y: 16, opacity: 0.55))
+    let (t, th) = textBlock("Isyarat dari Perkenalan, diacak.", serifTitle, x: p, y: 56, width: cw - 80)
+    kids.append(t)
+    var ty = 56 + th + 10
+    kids.append(text(reviewOrder.joined(separator: "  ·  "), footnote, x: p, y: ty, opacity: 0.55))
+    ty += 18 + 16
+    kids.append(glassButton("Mulai", x: p, y: ty, w: 112, h: 44))
+    kids.append(handMotif("Hand", x: w - p - 155 * 0.4, y: 50, scale: 0.4, joint: 2.6, bone: 1.8, boneOpacity: 0.9))
+    ty += 44 + 18
+    return frame("Daily review", side, y, w, ty, fill: solid(white), radius: 6, effects: softShadow(0.09, y: 10, r: 26), kids)
+}
+
+/// One lesson in the "by lesson" row: done lessons can be reviewed, later ones wait.
+func lessonReviewTile(_ n: Int, _ sentence: String, state: String, x: Double, y: Double) -> Node {
+    let w = 206.0, h = 128.0, p = 14.0
+    var kids: [Node] = [
+        text("Perkenalan · Pelajaran \(n)", caption.with(.semibold), x: p, y: 14, opacity: 0.55),
+    ]
+    let (s, _) = textBlock(sentence, headline, x: p, y: 38, width: w - p * 2)
+    kids.append(s)
+    switch state {
+    case "reviewed":
+        kids.append(text("Diulang hari ini", footnote, x: p, y: h - 14 - 18, opacity: 0.6))
+        kids.append(choiceMark(selected: true, multi: false, x: w - p - 24, y: h - 14 - 21))
+    case "ready":
+        kids.append(text("Siap diulang", footnote, x: p, y: h - 14 - 18, opacity: 0.6))
+        kids.append(frame("Go", w - p - 28, h - 14 - 26, 28, 28, fill: solid(ink, 0.06), radius: 14, [
+            placed(strokeIcon("chevron.right", 8, 12, width: 2, "M2 1.5 L6.5 6 L2 10.5"), 11, 8)]))
+    default:
+        kids.append(text("Selesaikan dulu", footnote, x: p, y: h - 14 - 18, opacity: 0.45))
+    }
+    var f = frame("Lesson \(n) – \(state)", x, y, w, h, fill: solid(white), radius: 10,
+                  effects: state == "locked" ? [] : softShadow(0.05, y: 4, r: 12),
+                  strokes: solid(ink, state == "locked" ? 0.1 : 0.06), strokeWeight: 1, kids)
+    if state == "locked" { f["opacity"] = 0.55 }
+    return f
+}
+
+func statTile(_ value: String, _ label: String, x: Double, y: Double, w: Double) -> Node {
+    frame("Stat – \(label)", x, y, w, 76, fill: solid(white), radius: 10, strokes: solid(ink, 0.06), strokeWeight: 1, [
+        text(value, title2.with(.semibold), x: 14, y: 12),
+        text(label, footnote, x: 14, y: 46, opacity: 0.55),
+    ])
+}
+
+func freePracticeCard(y: Double) -> Node {
+    let w = contentW
+    let (d, dh) = textBlock("Peragakan isyarat apa saja yang sudah diajarkan. Aplikasi menebak yang mana.", subheadline, x: 18, y: 44, width: w - 36 - 70, opacity: 0.6)
+    return frame("Free practice", side, y, w, 44 + dh + 16 + 44 + 18, fill: solid(white), radius: 10, strokes: solid(ink, 0.06), strokeWeight: 1, [
+        text("Latihan bebas", headline, x: 18, y: 16),
+        d,
+        handMotif("Hand", x: w - 18 - 155 * 0.28, y: 18, scale: 0.28, joint: 2, bone: 1.4, boneOpacity: 0.9),
+        glassButton("Buka kamera", x: 18, y: 44 + dh + 16, w: 140, h: 44, tint: .grey),
+    ])
+}
+
+/// The filled tab: before (13c) and after (13e) today's review.
+func reviewTab(done: Bool) -> Node {
+    var kids = tabHeader("Ulang", "Supaya isyarat yang sudah dipelajari tetap teringat.")
+    var y = 156.0
+    let card = dailyReviewCard(y: y, done: done)
+    kids.append(card)
+    y += (card["height"] as! Double) + 28
+    kids.append(sectionLabel("Ulang per pelajaran", y: y, action: "Lihat semua"))
+    y += 22 + 12
+    kids.append(frame("Lessons row", 0, y, W, 128, clip: true, [
+        lessonReviewTile(1, "Halo, saya senang bertemu kamu.", state: done ? "reviewed" : "ready", x: side, y: 0),
+        lessonReviewTile(2, "Siapa nama kamu?", state: "locked", x: side + 218, y: 0),
+    ]))
+    y += 128 + 28
+    kids.append(sectionLabel("Kemajuan ulangan", y: y))
+    y += 22 + 12
+    let tw = (contentW - 12) / 2
+    kids.append(statTile(done ? "3" : "2", "Ulangan selesai", x: side, y: y, w: tw))
+    kids.append(statTile(done ? "9 menit" : "6 menit", "Waktu mengulang", x: side + tw + 12, y: y, w: tw))
+    y += 76 + 28
+    kids.append(freePracticeCard(y: y))
+    kids.append(bottomFade())
+    kids.append(tabBarV2(selected: 1))
+    return screen(done ? "13e Review – done today" : "13c Review", kids)
+}
+
+// MARK: 13a Locked: nothing learned yet
+
+func reviewLockedV2() -> Node {
+    var kids = tabHeader("Ulang", "Supaya isyarat yang sudah dipelajari tetap teringat.")
+    // Three blank cards, waiting to be filled: the review stack before there is anything in it.
+    let w = 250.0, x = (W - w) / 2
+    for i in 0..<3 {
+        let cy = 196 + Double(i) * 26
+        let ww = w - Double(2 - i) * 24
+        kids.append(frame("Blank card \(i + 1)", x + Double(2 - i) * 12, cy, ww, 150, fill: solid(white, i == 2 ? 1 : 0.7), radius: 6,
+                          effects: softShadow(0.06, y: 6, r: 16), strokes: solid(ink, 0.06), strokeWeight: 1,
+                          i == 2 ? [rect("Rule", 16, 36, ww - 32, 1, fill: solid(ink, 0.2)), rect("Rule thin", 16, 39, ww - 32, 0.5, fill: solid(ink, 0.15)),
+                                    rect("Line", 16, 58, ww * 0.55, 10, fill: solid(ink, 0.07), radius: 5),
+                                    rect("Line", 16, 78, ww * 0.35, 10, fill: solid(ink, 0.07), radius: 5)] : []))
+    }
+    let (t, th) = textBlock("Belum ada yang bisa diulang", title3.with(.semibold), x: side, y: 430, width: contentW, align: .center)
+    kids.append(t)
+    let (b, bh) = textBlock("Selesaikan Pelajaran 1. Isyarat yang sudah Anda ajarkan ke aplikasi akan muncul di sini untuk diulang tiap hari.", subheadline, x: 44, y: 430 + th + 8, width: W - 88, opacity: 0.6, align: .center)
+    kids.append(b)
+    kids.append(glassButton("Lanjutkan Pelajaran 1", x: (W - 230) / 2, y: 430 + th + 8 + bh + 24, w: 230, h: 50))
+    kids.append(tabBarV2(selected: 1))
+    return screen("13a Review – locked", kids)
+}
+
+// MARK: 13b First visit: what this tab is for, as a sheet over the filled tab
+
+func reviewIntroV2() -> Node {
+    let under = reviewTab(done: false)
+    var all = under["children"] as! [Node]
+    let chrome = Array(all.suffix(2))
+    all.removeLast(2)
+    var kids = all
+    kids.append(rect("Dim", 0, 0, W, H, fill: solid(black, 0.3)))
+    let p = 24.0, sw = W - 16, iw = sw - p * 2
+    var s: [Node] = [
+        rect("Grabber", (sw - 36) / 2, 8, 36, 5, fill: solid(ink, 0.18), radius: 2.5),
+        handMotif("Hand", x: (sw - 155 * 0.62) / 2 + 6, y: 30, scale: 0.62, joint: 3.4, bone: 2.4, boneOpacity: 0.9),
+    ]
+    var y = 30 + 225 * 0.62 + 14
+    s.append(text("Ulang", title2.with(.semibold), x: 0, y: y, width: sw, align: .center))
+    y += 28 + 6
+    let (lead, lh) = textBlock("Isyarat yang jarang dipakai cepat terlupa. Beberapa menit sehari cukup untuk menjaganya.", subheadline, x: p, y: y, width: iw, opacity: 0.6, align: .center)
+    s.append(lead); y += lh + 22
+    let points: [(Node, String, String)] = [
+        (calendarIcon("#111111"), "Ulangan harian", "Lima isyarat dari pelajaran yang sudah selesai, diacak. Sekitar 3 menit."),
+        (restartIconColored("#111111"), "Ulang per pelajaran", "Peragakan lagi kalimat dari pelajaran mana pun yang sudah selesai."),
+        (handPointsIcon(), "Latihan bebas", "Peragakan isyarat apa saja; aplikasi menebak isyarat yang mana."),
+    ]
+    for (icon, t, d) in points {
+        let (dn, dh) = textBlock(d, footnote, x: 40, y: 22, width: iw - 40, opacity: 0.6)
+        s.append(frame("Point – \(t)", p, y, iw, 22 + dh, [placed(icon, 0, 0), text(t, headline, x: 40, y: 0), dn]))
+        y += 22 + dh + 18
+    }
+    y += 6
+    s.append(glassButton("Mengerti", x: p, y: y, w: iw, h: 52))
+    y += 52 + 34 + 8
+    kids.append(frame("Intro sheet", 8, H - 8 - y, sw, y, fill: solid(white), radius: 34, effects: softShadow(0.15, y: -4, r: 30), s))
+    var n = under; n["name"] = "13b Review – first visit"; n["children"] = kids + chrome
+    return n
+}
+
+// MARK: 13d The daily review itself: one sign at a time, no sentence around it
+
+func reviewSessionV2(step: Int = 1, progress: Double = 0.55) -> Node {
+    let count = "\(step + 1) dari 5"
+    var kids: [Node] = [
+        text("Ulangan harian", caption.with(.semibold), x: sheetP, y: 16, opacity: 0.55),
+        text(count, caption, x: sheetW - sheetP - measure(count, caption) - 1, y: 16, opacity: 0.55),
+        rect("Rule", sheetP, 40, sheetInner, 1, fill: solid(ink, 0.85)),
+        rect("Rule thin", sheetP, 43, sheetInner, 0.5, fill: solid(ink, 0.5)),
+    ]
+    var y = 58.0
+    let word = reviewOrder[step]
+    kids.append(frame("Prompt", sheetP, y, sheetInner, 86, [
+        text("Isyaratkan", subheadline, x: 0, y: 0, opacity: 0.55),
+        text(word, serifWord, x: 0, y: 20),
+        glassButton("Contoh", x: measure(word, serifWord) + 12, y: 27, w: 96, h: 34, tint: .grey),
+        text("Tahan sebentar…", footnote, x: 0, y: 68, opacity: 0.6),
+        holdRingV2(progress: progress, x: sheetInner - 68, y: 9),
+    ]))
+    y += 86 + 22
+    // Five segments: done in deep green, current in ink, the rest faint. Words stay hidden until reached.
+    let gap = 6.0, segW = (sheetInner - gap * 4) / 5
+    var segs: [Node] = []
+    for i in 0..<5 {
+        let fill: [[String: Any]] = i < step ? solid(RGB(r: 0.078, g: 0.627, b: 0.435)) : (i == step ? solid(ink) : solid(ink, 0.1))
+        segs.append(rect("Segment \(i + 1)", Double(i) * (segW + gap), 0, segW, 6, fill: fill, radius: 3))
+        segs.append(text(i < step ? reviewOrder[i] : (i == step ? "Sekarang" : "?"), caption, x: Double(i) * (segW + gap), y: 14,
+                         opacity: i <= step ? 0.7 : 0.35, width: segW, align: .center))
+    }
+    kids.append(frame("Review progress", sheetP, y, sheetInner, 30, segs))
+    y += 30 + 20
+    let s = sheet("Review sheet", height: y, kids)
+    let sheetY = s["y"] as! Double
+    return screen("13d Review – session", [
+        lessonTopBar("Ulangan harian", "Perkenalan · 5 isyarat"),
+        cameraPrint(y: 120, h: sheetY + 44 - 120),
+        s,
+    ])
+}
+
+// MARK: - v2 lesson flow additions (after Mobbin's Mimo "Completing a lesson")
+// Mimo opens a lesson with an intro, checks understanding with tap-to-answer questions that end in a feedback panel
+// ("That's right" / "Almost there" with Skip and Try again), and closes with stats, the streak, and a widget prompt.
+// Isyarat keeps that rhythm around its own camera loop: an intro that lays out the lesson's three steps, a "what does
+// this sign mean?" check before the learner records anything, a feedback state for a camera miss, then stats,
+// the first popped bubble, and the widget. Mimo's leaderboard has no counterpart: Isyarat has no social features.
+
+let deepGreen = RGB(r: 0.078, g: 0.627, b: 0.435)   // accentDeepHex
+let missTint = RGB(r: 0.98, g: 0.88, b: 0.86)
+
+/// Round mark for feedback: a check on the accent, or an x on a pale red.
+func feedbackMark(correct: Bool) -> Node {
+    if correct {
+        return frame("Mark – correct", 0, 0, 36, 36, fill: solid(accent), radius: 18, [checkmarkIcon("checkmark", 9, 9, size: 18, stroke: 2.6, color: "#111111")])
+    }
+    return frame("Mark – miss", 0, 0, 36, 36, fill: solid(missTint), radius: 18, [
+        svg("xmark", 12, 12, 12, 12, "<path d=\"M1.5 1.5 L10.5 10.5 M10.5 1.5 L1.5 10.5\" stroke=\"#C4271C\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>")])
+}
+
+/// The panel that slides up after an answer: mark, verdict, one line, then the next action(s).
+func feedbackPanel(correct: Bool, title: String, body: String, primary: String, secondary: String? = nil, width: Double = sheetW, inset: Double = sheetP) -> (Node, Double) {
+    let iw = width - inset * 2
+    let (b, bh) = textBlock(body, subheadline, x: 48, y: 24, width: iw - 48, opacity: 0.65)
+    var kids: [Node] = [
+        feedbackMark(correct: correct),
+        text(title, headline, x: 48, y: 0, color: correct ? ink : redOnPaper),
+        b,
+    ]
+    let by = max(36, 24 + bh) + 16
+    if let s = secondary {
+        let bw = (iw - 10) / 2
+        kids.append(glassButton(s, x: 0, y: by, w: bw, h: 50, tint: .grey))
+        kids.append(glassButton(primary, x: bw + 10, y: by, w: bw, h: 50))
+    } else {
+        kids.append(glassButton(primary, x: 0, y: by, w: iw, h: 50))
+    }
+    let h = by + 50
+    return (frame("Feedback – \(correct ? "correct" : "miss")", inset, 0, iw, h, kids), h)
+}
+
+// MARK: 07a Lesson intro: what the sentence is for and the three steps ahead
+
+func lessonIntroV2() -> Node {
+    var kids: [Node] = [lessonTopBar("Perkenalan", "Pelajaran 1 dari 3")]
+    var card = lessonCard(1, unit: "Perkenalan", sentence: "Halo, saya senang bertemu kamu.", signs: learned, state: "next", x: side, y: 0, w: contentW)
+    card["y"] = 132.0
+    kids.append(card)
+    var y = 132 + (card["height"] as! Double) + 26
+    let (u, uh) = textBlock("Dipakai saat pertama kali bertemu seseorang. Ekspresi wajah ikut membawa arti: tersenyum saat mengisyaratkan “senang”.", body, x: side, y: y, width: contentW, opacity: 0.7)
+    kids.append(u); y += uh + 28
+    kids.append(sectionLabel("Langkah pelajaran ini", y: y)); y += 22 + 14
+    let steps: [(String, String)] = [
+        ("Kenali", "Tonton tiap isyarat, lalu tebak artinya."),
+        ("Ajari aplikasi", "Rekam tiap isyarat 3 kali dengan kamera depan."),
+        ("Peragakan", "Isyaratkan kalimatnya dari awal sampai akhir."),
+    ]
+    for (i, (t, d)) in steps.enumerated() {
+        let (dn, dh) = textBlock(d, subheadline, x: 44, y: 22, width: contentW - 44, opacity: 0.6)
+        kids.append(frame("Step \(i + 1) – \(t)", side, y, contentW, 22 + dh, [
+            frame("Number", 0, 0, 28, 28, fill: i == 0 ? solid(ink) : [], radius: 14, strokes: i == 0 ? [] : solid(ink, 0.25), strokeWeight: 1.5, [
+                text("\(i + 1)", footnote.with(.semibold), x: 0, y: 5, color: i == 0 ? white : ink, width: 28, align: .center)]),
+            text(t, headline, x: 44, y: 0),
+            dn,
+        ]))
+        if i < steps.count - 1 { kids.append(rect("Connector", side + 13, y + 32, 2, 10 + dh - 4, fill: solid(ink, 0.12), radius: 1)) }
+        y += 22 + dh + 18
+    }
+    kids.append(capsuleButton("Mulai", x: side, y: 782, w: contentW))
+    return screen("07a Lesson intro – paper", kids)
+}
+
+// MARK: 07b–d Recognise: watch a sign, pick its meaning
+
+/// state: "picked" (answer chosen, not checked), "correct", "miss".
+func recogniseV2(state: String) -> Node {
+    var kids: [Node] = [lessonTopBar("Kenali isyarat", "Perkenalan · 3 dari 5")]
+    let (q, qh) = textBlock("Apa arti isyarat ini?", questionTitle, x: side, y: 128, width: contentW)
+    kids.append(q)
+    let vy = 128 + qh + 18, vh = 236.0
+    kids.append(frame("Video print", side, vy, contentW, vh, fill: solid(white), radius: 8, effects: softShadow(0.1, y: 10, r: 26), [
+        signerStill("Video", x: 6, y: 6, w: contentW - 12, h: vh - 12, radius: 4),
+        frame("Speed", contentW - 6 - 12 - 58, 18, 58, 28, fill: solid(black, 0.5), radius: 14, [text("0,5×", footnote.with(.semibold), x: 0, y: 5, color: white, width: 58, align: .center)]),
+        frame("Replay", 18, vh - 6 - 12 - 40, 40, 40, fill: solid(black, 0.5), radius: 20, [placed(restartIconColored("#FFFFFF"), 10, 10)]),
+    ]))
+    var y = vy + vh + 22
+    let answer = "Senang", wrong = "Bertemu"
+    for opt in ["Bertemu", "Senang", "Halo"] {
+        let picked = state == "miss" ? opt == wrong : opt == answer
+        var (n, h) = optionRow(opt, selected: picked, multi: false, y: y)
+        if picked && state == "correct" { n["strokes"] = solid(deepGreen); n["strokeWeight"] = 2.0 }
+        if picked && state == "miss" { n["strokes"] = solid(redOnPaper); n["strokeWeight"] = 2.0 }
+        if state != "picked" && !picked { n["opacity"] = 0.5 }
+        kids.append(n); y += h + 10
+    }
+    switch state {
+    case "picked":
+        kids.append(capsuleButton("Periksa", x: side, y: 782, w: contentW))
+        return screen("07b Recognise – answer picked", kids)
+    case "correct":
+        let (p, ph) = feedbackPanel(correct: true, title: "Benar, itu “Senang”.", body: "Berikutnya: Bertemu.", primary: "Lanjut")
+        kids.append(sheet("Feedback sheet", height: ph + 40, [placed(p, sheetP, 20)]))
+        return screen("07c Recognise – correct", kids)
+    default:
+        let (p, ph) = feedbackPanel(correct: false, title: "Belum tepat", body: "Itu isyarat “Bertemu”. Tonton sekali lagi dengan kecepatan 0,5×.", primary: "Coba lagi", secondary: "Lewati")
+        kids.append(sheet("Feedback sheet", height: ph + 40, [placed(p, sheetP, 20)]))
+        return screen("07d Recognise – miss", kids)
+    }
+}
+
+// MARK: 08c Practice – the camera did not read the sign
+
+func practiceMissV2() -> Node {
+    var kids = sheetHeader(step: 2)
+    let (sent, sh) = sentenceV2(step: 2, y: 56)
+    kids.append(sent)
+    var y = 56 + sh + 18
+    let (p, ph) = feedbackPanel(correct: false, title: "Belum terbaca", body: "Tangan kanan keluar dari bingkai. Mundur sedikit sampai kedua tangan terlihat.", primary: "Coba lagi", secondary: "Lewati")
+    kids.append(placed(p, sheetP, y))
+    y += ph + 18
+    kids.append(stepRowV2(step: 2, y: y))
+    y += 62 + 18
+    let s = sheet("Lesson sheet", height: y, kids)
+    let sheetY = s["y"] as! Double
+    return screen("08c Practice – not read – paper", [
+        lessonTopBar("Perkenalan", "Pelajaran 1 dari 3"),
+        cameraPrint(y: 120, h: sheetY + 44 - 120, skeleton: false),
+        s,
+    ])
+}
+
+// MARK: 10b Lesson stats
+
+func lessonStatsV2() -> Node {
+    var kids: [Node] = []
+    kids.append(frame("Done badge", (W - 96) / 2, 132, 96, 96, fill: solid(accent), radius: 48, effects: softShadow(0.1, y: 10, r: 24), [
+        checkmarkIcon("checkmark", 24, 24, size: 48, stroke: 5, color: "#111111")]))
+    kids.append(text("Pelajaran 1 selesai", titleRegular, x: 0, y: 256, width: W, align: .center))
+    kids.append(text("Anda bisa memperkenalkan diri dalam BISINDO.", subheadline, x: 0, y: 304, opacity: 0.6, width: W, align: .center))
+    let tw = (contentW - 20) / 3
+    let stats: [(String, String)] = [("5", "isyarat diajarkan"), ("4 dari 5", "terbaca sekali coba"), ("3 menit", "waktu latihan")]
+    for (i, (v, l)) in stats.enumerated() {
+        kids.append(frame("Stat – \(l)", side + Double(i) * (tw + 10), 360, tw, 84, fill: solid(white), radius: 10, strokes: solid(ink, 0.06), strokeWeight: 1, [
+            text(v, headline, x: 12, y: 14),
+            text(l, caption, x: 12, y: 40, opacity: 0.55, width: tw - 24),
+        ]))
+    }
+    var y = 360.0 + 84 + 26
+    kids.append(frame("Daily target", side, y, contentW, 70, fill: solid(white), radius: 10, strokes: solid(ink, 0.06), strokeWeight: 1, [
+        text("Target harian", subheadline, x: 16, y: 14),
+        text("3 dari 5 menit", subheadline.with(.semibold), x: contentW - 16 - measure("3 dari 5 menit", subheadline.with(.semibold)) - 1, y: 14),
+        rect("Track", 16, 46, contentW - 32, 8, fill: solid(ink, 0.08), radius: 4),
+        rect("Done", 16, 46, (contentW - 32) * 0.6, 8, fill: solid(deepGreen), radius: 4),
+    ]))
+    y += 70 + 14
+    kids.append(text("Dua menit lagi untuk memecahkan gelembung hari ini.", footnote, x: side, y: y, opacity: 0.55))
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("10b Lesson stats – paper", kids)
+}
+
+// MARK: 10c First bubble popped (the streak starts)
+
+func streakStartV2() -> Node {
+    var kids: [Node] = []
+    kids.append(glassButton("Bagikan", x: W - 16 - 100, y: 60, w: 100, h: 44, tint: .clear))
+    // One big bubble, popped.
+    var big = bubble("Today – big", x: (W - 170) / 2, y: 150, d: 170, popped: true, label: nil, faint: false)
+    big["name"] = "Bubble – hari ini"
+    kids.append(big)
+    kids.append(text("1", Style(size: 56, weight: .semibold, lineHeight: 64, tracking: -1.5, rounded: false), x: 0, y: 150 + 53, width: W, align: .center))
+    let (t, th) = textBlock("Gelembung pertama pecah", titleRegular, x: side, y: 348, width: contentW, align: .center)
+    kids.append(t)
+    let (b, bh) = textBlock("Satu gelembung pecah untuk tiap hari Anda mencapai target. Besok, gelembung kedua.", subheadline, x: 44, y: 348 + th + 10, width: W - 88, opacity: 0.6, align: .center)
+    kids.append(b)
+    let stripY = 348 + th + 10 + bh + 30
+    let col = W / 7, d = 44.0
+    var cells: [Node] = []
+    for (i, dn) in ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"].enumerated() {
+        let isToday = i == 4
+        cells.append(text(dn, caption2.with(.semibold), x: Double(i) * col, y: 12, opacity: isToday ? 1 : 0.5, width: col, align: .center))
+        cells.append(bubble("Day \(dn)", x: Double(i) * col + (col - d) / 2, y: 32, d: d, popped: isToday, label: nil, faint: i < 4))
+    }
+    kids.append(frame("Bubble wrap – minggu ini", 0, stripY, W, 90, fill: solid(RGB(r: 0.925, g: 0.925, b: 0.93)), cells))
+    kids.append(capsuleButton("Lanjut", x: side, y: 782, w: contentW))
+    return screen("10c Streak started – paper", kids)
+}
+
+// MARK: 10d Widget offer
+
+func widgetOfferV2() -> Node {
+    var kids: [Node] = []
+    // A Home Screen in miniature: app icons as blanks, the Isyarat widget filled in.
+    let pw = 284.0, ph = 360.0, px = (W - pw) / 2, py = 92.0
+    var phone: [Node] = []
+    let g = 18.0, cell = (pw - g * 5) / 4
+    for r in 0..<5 { for c in 0..<4 {
+        if r < 2 && c < 2 { continue }
+        phone.append(rect("App", g + Double(c) * (cell + g), 40 + Double(r) * (cell + 22), cell, cell, fill: solid(ink, 0.07), radius: cell * 0.225))
+    } }
+    let ww = cell * 2 + g, wh = cell * 2 + 22
+    var w: [Node] = [
+        text("Isyarat", caption2.with(.semibold), x: 10, y: 9, opacity: 0.55),
+        text("1 hari", Style(size: 20, weight: .semibold, lineHeight: 24, tracking: -0.4, rounded: false), x: 10, y: 24),
+    ]
+    let bd = (ww - 20 - 6 * 2) / 7
+    for i in 0..<7 {
+        w.append(frame("Dot \(i + 1)", 10 + Double(i) * (bd + 2), 56, bd, bd, fill: i == 4 ? solid(ink) : solid(ink, i < 4 ? 0.06 : 0.12), radius: bd / 2))
+    }
+    w.append(text("Berikutnya", caption2, x: 10, y: wh - 36, opacity: 0.55))
+    w.append(text("Pelajaran 2", caption2.with(.semibold), x: 10, y: wh - 22))
+    phone.append(frame("Isyarat widget", g, 40, ww, wh, fill: solid(white), radius: 18, effects: softShadow(0.08, y: 4, r: 12), w))
+    kids.append(frame("Home Screen", px, py, pw, ph, fill: solid(RGB(r: 0.9, g: 0.9, b: 0.89)), radius: 38, clip: true,
+                      strokes: solid(ink, 0.12), strokeWeight: 6, [rect("Island", (pw - 70) / 2, 12, 70, 20, fill: solid(black), radius: 10)] + phone))
+    kids.append(svg("Fade", 0, py + ph - 120, W, 122, "<defs><linearGradient id=\"wf\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F3F1\" stop-opacity=\"0\"/><stop offset=\"0.8\" stop-color=\"#F3F3F1\" stop-opacity=\"1\"/></linearGradient></defs><rect width=\"\(W)\" height=\"122\" fill=\"url(#wf)\"/>"))
+    let (t, th) = textBlock("Pasang widget Isyarat", titleRegular, x: side, y: 478, width: contentW, align: .center)
+    kids.append(t)
+    let (b, _) = textBlock("Gelembung minggu ini dan pelajaran berikutnya, langsung di Layar Utama. Ketuk untuk mulai latihan.", subheadline, x: 40, y: 478 + th + 10, width: W - 80, opacity: 0.6, align: .center)
+    kids.append(b)
+    kids.append(capsuleButton("Tambahkan widget", x: side, y: 730, w: contentW))
+    kids.append(glassButton("Nanti saja", x: (W - 140) / 2, y: 792, w: 140, h: 44, tint: .clear))
+    return screen("10d Widget – paper", kids)
+}
+
 // MARK: - Write
 
 let dir = URL(fileURLWithPath: CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "design")
@@ -1676,22 +2479,44 @@ let screens: [(String, Node)] = [
     ("v1-12-settings", settingsScreen()),
 ]
 setLight()
+interMode = true
 largeTitle = titleRegular
 let screensV2: [(String, Node)] = [
     ("v2-01-welcome", welcomeV2()),
     ("v2-02-how-it-works", howItWorksScreen()),
+    ("v2-02a-name", nameV2()),
+    ("v2-02b-reason", reasonV2()),
+    ("v2-02c-level", levelV2()),
+    ("v2-02d-first-unit", unitV2()),
+    ("v2-02e-daily-target", routineV2()),
+    ("v2-02f-reminder", reminderV2()),
+    ("v2-02g-plan", planV2()),
     ("v2-03-camera-access", cameraAccessScreen()),
     ("v2-04-camera-blocked", cameraBlockedScreen()),
     ("v2-05-home", homeV2()),
     ("v2-06-lesson-detail", lessonDetailV2()),
     ("v2-07-sign-reference", signReferenceScreen()),
+    ("v2-07a-lesson-intro", lessonIntroV2()),
+    ("v2-07b-recognise", recogniseV2(state: "picked")),
+    ("v2-07c-recognise-correct", recogniseV2(state: "correct")),
+    ("v2-07d-recognise-miss", recogniseV2(state: "miss")),
     ("v2-08-practice", practiceV2()),
     ("v2-08b-practice-not-taught", notTaughtV2()),
+    ("v2-08c-practice-miss", practiceMissV2()),
     ("v2-09-teach", teachV2()),
     ("v2-10-complete", completeV2()),
+    ("v2-10b-lesson-stats", lessonStatsV2()),
+    ("v2-10c-streak-start", streakStartV2()),
+    ("v2-10d-widget", widgetOfferV2()),
     ("v2-11-progress", progressV2()),
+    ("v2-13a-review-locked", reviewLockedV2()),
+    ("v2-13b-review-intro", reviewIntroV2()),
+    ("v2-13c-review", reviewTab(done: false)),
+    ("v2-13d-review-session", reviewSessionV2()),
+    ("v2-13e-review-done", reviewTab(done: true)),
     ("v2-12-settings", settingsScreen()),
 ]
+interMode = false
 setDark()
 let allScreens = screens + screensV2
 /// The bridge's importer stacks children in reverse, so flip every child list to keep the SwiftUI z-order.

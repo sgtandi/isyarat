@@ -1,27 +1,27 @@
 [
   {
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
     "path" : "Lesson bar\/Perkenalan",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera",
+    "family" : "Inter",
     "style" : "Medium"
   },
   {
-    "style" : "Medium",
     "path" : "Button - Liquid Glass - Text\/Label",
-    "family" : "SF Pro"
+    "style" : "Medium",
+    "family" : "Inter"
   },
   {
-    "path" : "Status bar\/Time",
     "style" : "Semibold",
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text"
   }
 ]

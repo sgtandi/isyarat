@@ -1,0 +1,32 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 0,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 50,
+    "label" : "Lewati",
+    "path" : "Lesson sheet\/Feedback – miss\/Button - Liquid Glass - Text",
+    "tint" : "#E6E6EA",
+    "width" : 158,
+    "x" : 0,
+    "y" : 100
+  },
+  {
+    "component" : "Text",
+    "height" : 50,
+    "label" : "Coba lagi",
+    "path" : "Lesson sheet\/Feedback – miss\/Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 158,
+    "x" : 168,
+    "y" : 100
+  }
+]

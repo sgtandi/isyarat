@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆉",
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 16,
+    "y" : 60
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Lanjut",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 362,
+    "x" : 20,
+    "y" : 782
+  }
+]

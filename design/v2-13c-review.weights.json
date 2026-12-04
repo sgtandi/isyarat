@@ -1,0 +1,77 @@
+[
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Daily review\/Ulangan harian · Jumat, 4 Des"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Daily review\/Isyarat dari Perkenalan, diacak.",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Daily review\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran"
+  },
+  {
+    "path" : "Lessons row\/Lesson 1 – ready\/Perkenalan · Pelajaran 1",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lessons row\/Lesson 1 – ready\/Halo, saya senang bertemu kamu.",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Section – Kemajuan ulangan\/Kemajuan ulangan",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Stat – Ulangan selesai\/2",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Stat – Waktu mengulang\/6 menit",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Free practice\/Latihan bebas",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "style" : "Medium",
+    "family" : "Inter",
+    "path" : "Free practice\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "family" : "SF Pro",
+    "style" : "Semibold",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

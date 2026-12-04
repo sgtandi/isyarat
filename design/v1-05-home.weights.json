@@ -1,82 +1,82 @@
 [
   {
-    "family" : "SF Pro Display",
-    "style" : "Bold",
-    "path" : "Belajar"
-  },
-  {
-    "path" : "Continue card\/Berikutnya",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Continue card\/Siapa nama kamu?",
+    "path" : "Belajar",
     "family" : "SF Pro Display",
     "style" : "Bold"
   },
   {
+    "path" : "Continue card\/Berikutnya",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  },
+  {
+    "family" : "SF Pro Display",
+    "style" : "Bold",
+    "path" : "Continue card\/Siapa nama kamu?"
+  },
+  {
+    "style" : "Semibold",
     "path" : "Continue card\/Button – Lanjutkan\/Lanjutkan",
-    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semibold",
     "path" : "This week\/Minggu ini",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Unit",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Unit Perkenalan\/Unit 1 – Perkenalan\/Perkenalan",
-    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
     "style" : "Semibold",
+    "path" : "Unit",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Unit Perkenalan\/Unit 1 – Perkenalan\/Perkenalan",
+    "family" : "SF Pro Text"
+  },
+  {
     "path" : "Unit Perkenalan\/Lesson 2\/Number\/2",
+    "style" : "Semibold",
     "family" : "SF Pro Rounded"
   },
   {
-    "path" : "Unit Perkenalan\/Lesson 2\/Siapa nama kamu?",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
-  },
-  {
-    "family" : "SF Pro Rounded",
-    "style" : "Semibold",
-    "path" : "Unit Perkenalan\/Lesson 3\/Number\/3"
-  },
-  {
-    "path" : "Unit 2 – Keluarga\/Keluarga",
     "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Unit Perkenalan\/Lesson 2\/Siapa nama kamu?"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Unit Perkenalan\/Lesson 3\/Number\/3",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "family" : "SF Pro Text",
+    "path" : "Unit 2 – Keluarga\/Keluarga",
     "style" : "Semibold"
   },
   {
     "path" : "Unit 3 – Angka 1–10\/Angka 1–10",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
-    "style" : "Semibold",
     "path" : "Unit 4 – Sehari-hari\/Sehari-hari",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Tab bar\/Belajar",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
     "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Tab bar\/Kemajuan"
+    "path" : "Tab bar\/Belajar"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Tab bar\/Kemajuan",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "family" : "SF Pro Text"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   }
 ]

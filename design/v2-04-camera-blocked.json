@@ -125,9 +125,9 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro",
+            "family" : "Inter",
             "style" : "Medium"
           },
           "fontSize" : 17,
@@ -135,7 +135,7 @@
           "height" : 18,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : 0
+            "value" : -0.22
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -373,9 +373,9 @@
           "type" : "SOLID"
         }
       ],
-      "fontFamily" : "SF Pro Text",
+      "fontFamily" : "Inter",
       "fontName" : {
-        "family" : "SF Pro Text",
+        "family" : "Inter",
         "style" : "Regular"
       },
       "fontSize" : 13,
@@ -383,7 +383,7 @@
       "height" : 18,
       "letterSpacing" : {
         "unit" : "PIXELS",
-        "value" : -0.080000000000000002
+        "value" : -0.040000000000000001
       },
       "lineHeight" : {
         "unit" : "PIXELS",
@@ -416,9 +416,9 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
+            "family" : "Inter",
             "style" : "Medium"
           },
           "fontSize" : 15,
@@ -426,7 +426,7 @@
           "height" : 20,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.23000000000000001
+            "value" : -0.13
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -477,9 +477,9 @@
           "type" : "SOLID"
         }
       ],
-      "fontFamily" : "SF Pro Text",
+      "fontFamily" : "Inter",
       "fontName" : {
-        "family" : "SF Pro Text",
+        "family" : "Inter",
         "style" : "Regular"
       },
       "fontSize" : 17,
@@ -487,7 +487,7 @@
       "height" : 66,
       "letterSpacing" : {
         "unit" : "PIXELS",
-        "value" : -0.42999999999999999
+        "value" : -0.22
       },
       "lineHeight" : {
         "unit" : "PIXELS",
@@ -516,9 +516,9 @@
           "type" : "SOLID"
         }
       ],
-      "fontFamily" : "SF Pro Display",
+      "fontFamily" : "Inter",
       "fontName" : {
-        "family" : "SF Pro Display",
+        "family" : "Inter",
         "style" : "Regular"
       },
       "fontSize" : 22,
@@ -526,7 +526,7 @@
       "height" : 28,
       "letterSpacing" : {
         "unit" : "PIXELS",
-        "value" : -0.26000000000000001
+        "value" : -0.40000000000000002
       },
       "lineHeight" : {
         "unit" : "PIXELS",
@@ -592,9 +592,9 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
+            "family" : "Inter",
             "style" : "Regular"
           },
           "fontSize" : 13,
@@ -602,7 +602,7 @@
           "height" : 18,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.080000000000000002
+            "value" : -0.040000000000000001
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -631,17 +631,17 @@
               "type" : "SOLID"
             }
           ],
-          "fontFamily" : "SF Pro Text",
+          "fontFamily" : "Inter",
           "fontName" : {
-            "family" : "SF Pro Text",
-            "style" : "Semibold"
+            "family" : "Inter",
+            "style" : "Semi Bold"
           },
           "fontSize" : 17,
           "fontWeight" : "590",
           "height" : 22,
           "letterSpacing" : {
             "unit" : "PIXELS",
-            "value" : -0.42999999999999999
+            "value" : -0.22
           },
           "lineHeight" : {
             "unit" : "PIXELS",
@@ -653,7 +653,7 @@
           "textAutoResize" : "WIDTH_AND_HEIGHT",
           "textDecoration" : "NONE",
           "type" : "TEXT",
-          "width" : 90,
+          "width" : 91,
           "x" : 56,
           "y" : 2
         },

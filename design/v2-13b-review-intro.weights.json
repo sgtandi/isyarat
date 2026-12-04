@@ -1,0 +1,102 @@
+[
+  {
+    "path" : "Daily review\/Ulangan harian · Jumat, 4 Des",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Bold",
+    "path" : "Daily review\/Isyarat dari Perkenalan, diacak.",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Daily review\/Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Section – Ulang per pelajaran\/Ulang per pelajaran",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Lessons row\/Lesson 1 – ready\/Perkenalan · Pelajaran 1",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Lessons row\/Lesson 1 – ready\/Halo, saya senang bertemu kamu."
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Lessons row\/Lesson 2 – locked\/Perkenalan · Pelajaran 2"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Lessons row\/Lesson 2 – locked\/Siapa nama kamu?"
+  },
+  {
+    "path" : "Section – Kemajuan ulangan\/Kemajuan ulangan",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Stat – Ulangan selesai\/2",
+    "style" : "Semi Bold"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Stat – Waktu mengulang\/6 menit",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Free practice\/Latihan bebas",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Free practice\/Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "path" : "Intro sheet\/Ulang",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Intro sheet\/Point – Ulangan harian\/Ulangan harian",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Intro sheet\/Point – Ulang per pelajaran\/Ulang per pelajaran"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Intro sheet\/Point – Latihan bebas\/Latihan bebas"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Intro sheet\/Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

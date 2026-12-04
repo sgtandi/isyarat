@@ -1,0 +1,67 @@
+[
+  {
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "family" : "SF Pro"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Perkenalan"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Lesson card 1 – next\/Perkenalan · Pelajaran 1",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu.",
+    "style" : "Bold"
+  },
+  {
+    "path" : "Section – Langkah pelajaran ini\/Langkah pelajaran ini",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Step 1 – Kenali\/Number\/1"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Step 1 – Kenali\/Kenali"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Step 2 – Ajari aplikasi\/Number\/2"
+  },
+  {
+    "path" : "Step 2 – Ajari aplikasi\/Ajari aplikasi",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Step 3 – Peragakan\/Number\/3",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Step 3 – Peragakan\/Peragakan",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "style" : "Medium",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

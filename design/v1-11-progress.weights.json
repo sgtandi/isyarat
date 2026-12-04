@@ -1,18 +1,18 @@
 [
   {
-    "path" : "Kemajuan",
-    "family" : "SF Pro Display",
-    "style" : "Bold"
-  },
-  {
-    "path" : "3 hari berturut-turut",
     "style" : "Bold",
-    "family" : "SF Pro Display"
+    "family" : "SF Pro Display",
+    "path" : "Kemajuan"
   },
   {
+    "family" : "SF Pro Display",
+    "style" : "Bold",
+    "path" : "3 hari berturut-turut"
+  },
+  {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
-    "path" : "Calendar\/Desember 2026",
-    "family" : "SF Pro Text"
+    "path" : "Calendar\/Desember 2026"
   },
   {
     "path" : "Calendar\/Sen",
@@ -20,78 +20,78 @@
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Calendar\/Sel",
     "style" : "Semibold",
-    "path" : "Calendar\/Sel"
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Calendar\/Rab",
+    "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
+    "path" : "Calendar\/Kam",
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Calendar\/Kam"
+    "style" : "Semibold"
   },
   {
     "path" : "Calendar\/Jum",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   },
   {
-    "path" : "Calendar\/Sab",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Calendar\/Sab"
   },
   {
+    "style" : "Semibold",
     "path" : "Calendar\/Min",
-    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semibold",
     "path" : "Calendar\/2 Des – practised\/2",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   },
   {
+    "style" : "Semibold",
     "path" : "Calendar\/3 Des – practised\/3",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   },
   {
+    "style" : "Semibold",
     "path" : "Calendar\/4 Des – practised\/4",
-    "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Totals\/Pelajaran selesai\/1 dari 12",
+    "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Totals\/Isyarat dipelajari\/5 dari 50",
     "style" : "Semibold",
-    "path" : "Totals\/Isyarat dipelajari\/5 dari 50"
+    "family" : "SF Pro Text"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Totals\/Waktu latihan minggu ini\/24 menit",
     "style" : "Semibold",
-    "path" : "Totals\/Waktu latihan minggu ini\/24 menit"
+    "family" : "SF Pro Text"
   },
   {
-    "style" : "Semibold",
     "path" : "Tab bar\/Belajar",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Tab bar\/Kemajuan",
     "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
+    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "path" : "Tab bar\/Kemajuan"
+  },
+  {
     "path" : "Status bar\/Time",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   }
 ]

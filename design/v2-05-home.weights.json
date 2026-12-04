@@ -1,58 +1,58 @@
 [
   {
+    "style" : "Semi Bold",
     "path" : "Lesson card 1 – done\/Perkenalan · Pelajaran 1",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter"
   },
   {
-    "style" : "Semibold",
     "path" : "Lesson card 1 – done\/Done\/Selesai",
-    "family" : "SF Pro Text"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "family" : "PT Serif",
     "path" : "Lesson card 1 – done\/Halo, saya senang bertemu kamu.",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
     "path" : "Lesson card 2 – current\/Perkenalan · Pelajaran 2",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "path" : "Lesson card 2 – current\/Siapa nama kamu?",
-    "family" : "PT Serif",
-    "style" : "Bold"
+    "family" : "Inter",
+    "style" : "Bold",
+    "path" : "Lesson card 2 – current\/Siapa nama kamu?"
   },
   {
     "style" : "Medium",
     "path" : "Lesson card 2 – current\/Button - Liquid Glass - Text\/Label",
-    "family" : "SF Pro"
+    "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3"
+    "path" : "Lesson card 3 – next\/Perkenalan · Pelajaran 3",
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "family" : "PT Serif",
+    "path" : "Lesson card 3 – next\/Sampai jumpa besok.",
     "style" : "Bold",
-    "path" : "Lesson card 3 – next\/Sampai jumpa besok."
+    "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semi Bold",
     "path" : "Lesson card 1 – next\/Keluarga · Pelajaran 1",
-    "style" : "Semibold"
+    "family" : "Inter"
   },
   {
-    "path" : "Lesson card 1 – next\/Ini ibu saya.",
     "style" : "Bold",
-    "family" : "PT Serif"
+    "path" : "Lesson card 1 – next\/Ini ibu saya.",
+    "family" : "Inter"
   },
   {
-    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol",
     "family" : "SF Pro",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings\/Symbol"
   },
   {
     "path" : "Status bar\/Time",

@@ -1,32 +1,32 @@
 [
   {
+    "style" : "Bold",
     "path" : "Isyarat perlu kamera depan",
-    "family" : "SF Pro Display",
-    "style" : "Bold"
+    "family" : "SF Pro Display"
   },
   {
+    "path" : "Fact – Tetap di iPhone ini\/Tetap di iPhone ini",
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Fact – Tetap di iPhone ini\/Tetap di iPhone ini"
+    "style" : "Semibold"
   },
   {
     "path" : "Fact – Hanya titik tangan dan wajah\/Hanya titik tangan dan wajah",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Fact – Cari tempat yang terang\/Cari tempat yang terang",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Button – Izinkan kamera\/Izinkan kamera",
     "style" : "Semibold",
     "family" : "SF Pro Text"
   },
   {
     "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Fact – Cari tempat yang terang\/Cari tempat yang terang"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Button – Izinkan kamera\/Izinkan kamera",
+    "family" : "SF Pro Text"
+  },
+  {
+    "style" : "Semibold",
     "path" : "Status bar\/Time",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   }
 ]

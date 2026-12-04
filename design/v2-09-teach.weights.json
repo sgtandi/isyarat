@@ -5,88 +5,88 @@
     "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
-    "family" : "SF Pro Text",
+    "style" : "Semi Bold",
     "path" : "Lesson bar\/Ajarkan isyarat",
-    "style" : "Semibold"
+    "family" : "Inter"
   },
   {
-    "path" : "Reference (self-check)\/Contoh: Senang",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Reference (self-check)\/Contoh: Senang"
   },
   {
+    "style" : "Semi Bold",
     "path" : "Teach sheet\/Perkenalan · Pelajaran 1",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter"
   },
   {
-    "family" : "PT Serif",
-    "style" : "Bold",
-    "path" : "Teach sheet\/Rekam contoh isyarat"
+    "family" : "Inter",
+    "path" : "Teach sheet\/Rekam contoh isyarat",
+    "style" : "Bold"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Halo",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Count\/8",
     "style" : "Bold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "path" : "Teach sheet\/Sign chips\/Chip – Halo\/Count\/8"
   },
   {
-    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Saya",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Saya"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Saya\/Count\/6",
-    "style" : "Bold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "style" : "Bold"
   },
   {
-    "style" : "Semibold",
     "path" : "Teach sheet\/Sign chips\/Chip – Senang\/Senang",
-    "family" : "SF Pro Text"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Senang\/Count\/2",
-    "family" : "SF Pro Text",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Bertemu"
+    "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Bertemu",
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Teach sheet\/Sign chips\/Chip – Bertemu\/Count\/0",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
+    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Kamu"
   },
   {
+    "style" : "Bold",
     "path" : "Teach sheet\/Sign chips\/Chip – Kamu\/Count\/0",
-    "family" : "SF Pro Text",
-    "style" : "Bold"
+    "family" : "Inter"
   },
   {
     "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Netral",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
-    "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Count\/5",
     "style" : "Bold",
-    "family" : "SF Pro Text"
+    "path" : "Teach sheet\/Sign chips\/Chip – Netral\/Count\/5",
+    "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Status bar\/Time",
     "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "family" : "SF Pro Text"
   }
 ]

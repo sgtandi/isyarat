@@ -1,0 +1,32 @@
+[
+  {
+    "family" : "SF Pro",
+    "style" : "Semibold",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Lesson bar\/Ulangan harian"
+  },
+  {
+    "style" : "Semi Bold",
+    "family" : "Inter",
+    "path" : "Review sheet\/Ulangan harian"
+  },
+  {
+    "path" : "Review sheet\/Prompt\/Saya",
+    "family" : "Inter",
+    "style" : "Bold"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Review sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
+    "style" : "Medium"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
+  }
+]

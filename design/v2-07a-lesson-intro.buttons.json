@@ -1,0 +1,22 @@
+[
+  {
+    "component" : "Symbol",
+    "height" : 44,
+    "label" : "􀆄",
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close",
+    "tint" : "clear",
+    "width" : 44,
+    "x" : 0,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Mulai",
+    "path" : "Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 362,
+    "x" : 20,
+    "y" : 782
+  }
+]

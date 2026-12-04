@@ -1,77 +1,77 @@
 [
   {
-    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol",
+    "family" : "SF Pro",
     "style" : "Semibold",
-    "family" : "SF Pro"
+    "path" : "Lesson bar\/Button - Liquid Glass - Symbol – Close\/Symbol"
   },
   {
     "path" : "Lesson bar\/Perkenalan",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "Inter",
+    "style" : "Semi Bold"
   },
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1"
+    "path" : "Lesson sheet\/Perkenalan · Pelajaran 1",
+    "style" : "Semi Bold",
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Sentence\/Halo,",
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
     "path" : "Lesson sheet\/Sentence\/saya",
     "style" : "Bold",
-    "family" : "PT Serif"
+    "family" : "Inter"
   },
   {
     "path" : "Lesson sheet\/Sentence\/senang",
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "path" : "Lesson sheet\/Sentence\/bertemu",
+    "family" : "Inter",
     "style" : "Bold",
-    "family" : "PT Serif"
+    "path" : "Lesson sheet\/Sentence\/bertemu"
   },
   {
     "style" : "Bold",
-    "path" : "Lesson sheet\/Sentence\/kamu.",
-    "family" : "PT Serif"
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Sentence\/kamu."
   },
   {
     "path" : "Lesson sheet\/Prompt\/Senang",
-    "family" : "PT Serif",
+    "family" : "Inter",
     "style" : "Bold"
   },
   {
-    "family" : "SF Pro",
-    "style" : "Medium",
-    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label"
+    "family" : "Inter",
+    "path" : "Lesson sheet\/Prompt\/Button - Liquid Glass - Text\/Label",
+    "style" : "Medium"
   },
   {
-    "family" : "SF Pro Rounded",
+    "style" : "Semi Bold",
     "path" : "Lesson sheet\/Step row\/Step 3 – Senang\/Badge\/3",
-    "style" : "Semibold"
+    "family" : "Inter"
   },
   {
-    "family" : "SF Pro Text",
-    "style" : "Semibold",
+    "family" : "Inter",
+    "style" : "Semi Bold",
     "path" : "Lesson sheet\/Step row\/Step 3 – Senang\/Senang"
   },
   {
+    "style" : "Semi Bold",
     "path" : "Lesson sheet\/Step row\/Step 4 – Bertemu\/Badge\/4",
-    "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "family" : "Inter"
   },
   {
-    "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5",
-    "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Lesson sheet\/Step row\/Step 5 – Kamu\/Badge\/5"
   },
   {
-    "path" : "Status bar\/Time",
     "style" : "Semibold",
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text"
   }
 ]

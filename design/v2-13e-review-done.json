@@ -1,0 +1,2062 @@
+{
+  "children" : [
+    {
+      "bottomLeftRadius" : 2.5,
+      "bottomRightRadius" : 2.5,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 5,
+      "name" : "Home indicator",
+      "topLeftRadius" : 2.5,
+      "topRightRadius" : 2.5,
+      "type" : "RECTANGLE",
+      "width" : 134,
+      "x" : 134,
+      "y" : 861
+    },
+    {
+      "children" : [
+        {
+          "height" : 15,
+          "name" : "Levels",
+          "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"116.0\" height=\"15.0\" viewBox=\"0 0 116.0 15.0\" fill=\"none\"><rect x=\"0\" y=\"8.67\" width=\"3.33\" height=\"6.33\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"5.67\" y=\"6.33\" width=\"3.33\" height=\"8.67\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"11.33\" y=\"4\" width=\"3.33\" height=\"11\" rx=\"1\" fill=\"#111111\"\/>\n<rect x=\"17\" y=\"1.33\" width=\"3.33\" height=\"13.67\" rx=\"1\" fill=\"#111111\"\/>\n<g transform=\"translate(28.33 0.33)\">\n  <path d=\"M4 7.94 A8 8 0 0 1 15.33 7.94\" stroke=\"#111111\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M0.99 4.9 A12.3 12.3 0 0 1 18.34 4.9\" stroke=\"#111111\" stroke-width=\"2.3\" stroke-linecap=\"round\"\/>\n  <path d=\"M9.67 13.6 L7.2 11.13 A3.5 3.5 0 0 1 12.14 11.13 Z\" fill=\"#111111\"\/>\n<\/g>\n<rect x=\"55.67\" y=\"0.67\" width=\"26.33\" height=\"13.67\" rx=\"4\" fill=\"#111111\"\/>\n<path d=\"M83 5 C84.1 5.3 85 6.2 85 7.5 C85 8.8 84.1 9.7 83 10 Z\" fill=\"#111111\" fill-opacity=\"0.4\"\/><\/svg>",
+          "type" : "SVG",
+          "width" : 116,
+          "x" : 278.75,
+          "y" : 25
+        },
+        {
+          "bottomLeftRadius" : 18.5,
+          "bottomRightRadius" : 18.5,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 37,
+          "name" : "Dynamic Island",
+          "topLeftRadius" : 18.5,
+          "topRightRadius" : 18.5,
+          "type" : "RECTANGLE",
+          "width" : 125,
+          "x" : 138.5,
+          "y" : 11
+        },
+        {
+          "characters" : "9:41",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "SF Pro Text",
+          "fontName" : {
+            "family" : "SF Pro Text",
+            "style" : "Semibold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.42999999999999999
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Time",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 36,
+          "x" : 62.75,
+          "y" : 21.5
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 62,
+      "name" : "Status bar",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    },
+    {
+      "children" : [
+        {
+          "bottomLeftRadius" : 28,
+          "bottomRightRadius" : 28,
+          "children" : [
+            {
+              "characters" : "􀣋",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "SF Pro",
+              "fontName" : {
+                "family" : "SF Pro",
+                "style" : "Semibold"
+              },
+              "fontSize" : 19,
+              "fontWeight" : "590",
+              "height" : 22,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 22
+              },
+              "name" : "Symbol",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 56,
+              "x" : 0,
+              "y" : 17
+            },
+            {
+              "children" : [
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.90000000000000002,
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 1
+                      },
+                      "radius" : 1.5,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.050000000000000003,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : -1.5
+                      },
+                      "radius" : 3,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 56,
+                  "name" : "Glass Effect",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 56,
+                  "x" : 0,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.93999999999999995,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 57,
+                  "name" : "White Backing",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 57,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 28,
+                  "bottomRightRadius" : 28,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.02,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 8
+                      },
+                      "radius" : 15,
+                      "spread" : 0,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : -1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : 1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 56,
+                  "name" : "Fill + Shadow",
+                  "topLeftRadius" : 28,
+                  "topRightRadius" : 28,
+                  "type" : "FRAME",
+                  "width" : 56,
+                  "x" : 0,
+                  "y" : 0
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+
+              ],
+              "height" : 56,
+              "name" : "BG",
+              "type" : "FRAME",
+              "width" : 56,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 56,
+          "name" : "Button - Liquid Glass - Symbol – Settings",
+          "topLeftRadius" : 28,
+          "topRightRadius" : 28,
+          "type" : "FRAME",
+          "width" : 56,
+          "x" : 326,
+          "y" : 0
+        },
+        {
+          "bottomLeftRadius" : 28,
+          "bottomRightRadius" : 28,
+          "children" : [
+            {
+              "height" : 24,
+              "name" : "bubbles",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24.0\" height=\"24.0\" viewBox=\"0 0 24.0 24.0\" fill=\"none\"><circle cx=\"5.0\" cy=\"5.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"12.0\" cy=\"5.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"19.0\" cy=\"5.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"5.0\" cy=\"12.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"12.0\" cy=\"12.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"19.0\" cy=\"12.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"5.0\" cy=\"19.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"12.0\" cy=\"19.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><circle cx=\"19.0\" cy=\"19.0\" r=\"2.4\" fill=\"#7C7C7C\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 24,
+              "x" : 153,
+              "y" : 13
+            },
+            {
+              "bottomLeftRadius" : 2,
+              "bottomRightRadius" : 2,
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 1,
+                    "g" : 1,
+                    "r" : 1
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "height" : 4,
+              "name" : "Current",
+              "topLeftRadius" : 2,
+              "topRightRadius" : 2,
+              "type" : "RECTANGLE",
+              "width" : 4,
+              "x" : 97,
+              "y" : 44
+            },
+            {
+              "height" : 20,
+              "name" : "arrow.counterclockwise",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"20.0\" height=\"20.0\" viewBox=\"0 0 20.0 20.0\" fill=\"none\"><path d=\"M5.2 6.2 A7.3 7.3 0 1 1 3.2 11.6\" stroke=\"#FFFFFF\" stroke-width=\"2.2\" stroke-linecap=\"round\"\/>\n<path d=\"M2.2 3.6 L7.4 3.2 L6.4 8.4 Z\" fill=\"#FFFFFF\" stroke=\"#FFFFFF\" stroke-width=\"1\" stroke-linejoin=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 20,
+              "x" : 89,
+              "y" : 15
+            },
+            {
+              "height" : 24,
+              "name" : "hand.raised.fill",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"20.0\" height=\"24.0\" viewBox=\"0 0 20.0 24.0\" fill=\"none\"><rect x=\"3.6\" y=\"3.2\" width=\"3.2\" height=\"12\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"7.4\" y=\"0.6\" width=\"3.2\" height=\"14\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"11.2\" y=\"1.6\" width=\"3.2\" height=\"13\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<rect x=\"15\" y=\"4.6\" width=\"3.2\" height=\"11\" rx=\"1.6\" fill=\"#7C7C7C\"\/>\n<path d=\"M3.6 12 H18.2 V16.5 C18.2 20.6 15.2 23.6 11.2 23.6 H9.6 C7.4 23.6 5.6 22.6 4.4 20.8 L0.7 15.2 C0.1 14.3 0.4 13.1 1.3 12.6 C2.1 12.1 3.1 12.3 3.6 13 Z\" fill=\"#7C7C7C\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 20,
+              "x" : 23,
+              "y" : 13
+            }
+          ],
+          "clipsContent" : false,
+          "effects" : [
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.17999999999999999,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 8
+              },
+              "radius" : 20,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            },
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.108,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 1
+              },
+              "radius" : 2,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            }
+          ],
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 56,
+          "name" : "Tabs – Ulang",
+          "topLeftRadius" : 28,
+          "topRightRadius" : 28,
+          "type" : "FRAME",
+          "width" : 198,
+          "x" : 20,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 56,
+      "name" : "Bottom bar",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 778
+    },
+    {
+      "height" : 190,
+      "name" : "Fade",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"190.0\" viewBox=\"0 0 402.0 190.0\" fill=\"none\"><defs><linearGradient id=\"f\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#F3F3F1\" stop-opacity=\"0\"\/><stop offset=\"0.55\" stop-color=\"#F3F3F1\" stop-opacity=\"0.95\"\/><\/linearGradient><\/defs><rect width=\"402.0\" height=\"190\" fill=\"url(#f)\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 684
+    },
+    {
+      "bottomLeftRadius" : 10,
+      "bottomRightRadius" : 10,
+      "children" : [
+        {
+          "bottomLeftRadius" : 22,
+          "bottomRightRadius" : 22,
+          "children" : [
+            {
+              "characters" : "Buka kamera",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Medium"
+              },
+              "fontSize" : 17,
+              "fontWeight" : "510",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.22
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Label",
+              "textAlignHorizontal" : "CENTER",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 140,
+              "x" : 0,
+              "y" : 13
+            },
+            {
+              "children" : [
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.90000000000000002,
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 1
+                      },
+                      "radius" : 1.5,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.050000000000000003,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : -1.5
+                      },
+                      "radius" : 3,
+                      "spread" : 0,
+                      "type" : "INNER_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 44,
+                  "name" : "Glass Effect",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 140,
+                  "x" : 0,
+                  "y" : 0
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 0.91764705882352937,
+                        "g" : 0.90196078431372551,
+                        "r" : 0.90196078431372551
+                      },
+                      "opacity" : 1,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 45,
+                  "name" : "Tint",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 141,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "fills" : [
+                    {
+                      "color" : {
+                        "b" : 1,
+                        "g" : 1,
+                        "r" : 1
+                      },
+                      "opacity" : 0.93999999999999995,
+                      "type" : "SOLID"
+                    }
+                  ],
+                  "height" : 45,
+                  "name" : "White Backing",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 141,
+                  "x" : -0.5,
+                  "y" : -0.5
+                },
+                {
+                  "bottomLeftRadius" : 22,
+                  "bottomRightRadius" : 22,
+                  "children" : [
+
+                  ],
+                  "clipsContent" : true,
+                  "effects" : [
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 0.02,
+                        "b" : 0,
+                        "g" : 0,
+                        "r" : 0
+                      },
+                      "offset" : {
+                        "x" : 0,
+                        "y" : 8
+                      },
+                      "radius" : 15,
+                      "spread" : 0,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : -1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    },
+                    {
+                      "blendMode" : "NORMAL",
+                      "color" : {
+                        "a" : 1,
+                        "b" : 0.90000000000000002,
+                        "g" : 0.90000000000000002,
+                        "r" : 0.90000000000000002
+                      },
+                      "offset" : {
+                        "x" : 1.25,
+                        "y" : 0
+                      },
+                      "radius" : 0,
+                      "spread" : -0.75,
+                      "type" : "DROP_SHADOW",
+                      "visible" : true
+                    }
+                  ],
+                  "fills" : [
+
+                  ],
+                  "height" : 44,
+                  "name" : "Fill + Shadow",
+                  "topLeftRadius" : 22,
+                  "topRightRadius" : 22,
+                  "type" : "FRAME",
+                  "width" : 140,
+                  "x" : 0,
+                  "y" : 0
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+
+              ],
+              "height" : 44,
+              "name" : "BG",
+              "type" : "FRAME",
+              "width" : 140,
+              "x" : 0,
+              "y" : 0
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+
+          ],
+          "height" : 44,
+          "name" : "Button - Liquid Glass - Text",
+          "topLeftRadius" : 22,
+          "topRightRadius" : 22,
+          "type" : "FRAME",
+          "width" : 140,
+          "x" : 18,
+          "y" : 120
+        },
+        {
+          "height" : 63.000000000000007,
+          "name" : "Hand",
+          "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"43.400000000000006\" height=\"63.00000000000001\" viewBox=\"0 0 43.400000000000006 63.00000000000001\" fill=\"none\"><path d=\"M22.400000000000002 61.040000000000006 L13.440000000000001 52.64000000000001 L7.280000000000001 44.24 L3.9200000000000004 36.96 L1.6800000000000002 29.680000000000003\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M22.400000000000002 61.040000000000006 L16.240000000000002 35.28 L14.560000000000002 21.840000000000003 L13.72 13.440000000000001 L13.160000000000002 5.6000000000000005\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M22.400000000000002 61.040000000000006 L22.680000000000003 33.6 L22.680000000000003 19.040000000000003 L22.96 10.080000000000002 L23.240000000000002 1.6800000000000002\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M22.400000000000002 61.040000000000006 L28.840000000000003 35.0 L30.800000000000004 21.840000000000003 L31.92 14.000000000000002 L32.760000000000005 6.720000000000001\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M22.400000000000002 61.040000000000006 L34.160000000000004 38.64 L37.52 28.000000000000004 L39.480000000000004 21.840000000000003 L41.160000000000004 15.96\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><path d=\"M16.240000000000002 35.28 L22.680000000000003 33.6 L28.840000000000003 35.0 L34.160000000000004 38.64\" stroke=\"#111111\" stroke-opacity=\"0.9\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><circle cx=\"16.240000000000002\" cy=\"35.28\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"14.560000000000002\" cy=\"21.840000000000003\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"13.72\" cy=\"13.440000000000001\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"13.160000000000002\" cy=\"5.6000000000000005\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"34.160000000000004\" cy=\"38.64\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"37.52\" cy=\"28.000000000000004\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"39.480000000000004\" cy=\"21.840000000000003\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"41.160000000000004\" cy=\"15.96\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"22.680000000000003\" cy=\"33.6\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"22.680000000000003\" cy=\"19.040000000000003\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"22.96\" cy=\"10.080000000000002\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"23.240000000000002\" cy=\"1.6800000000000002\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"28.840000000000003\" cy=\"35.0\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"30.800000000000004\" cy=\"21.840000000000003\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"31.92\" cy=\"14.000000000000002\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"32.760000000000005\" cy=\"6.720000000000001\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"13.440000000000001\" cy=\"52.64000000000001\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"7.280000000000001\" cy=\"44.24\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"3.9200000000000004\" cy=\"36.96\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"1.6800000000000002\" cy=\"29.680000000000003\" r=\"2.0\" fill=\"#33D99E\"\/><circle cx=\"22.400000000000002\" cy=\"61.040000000000006\" r=\"2.0\" fill=\"#33D99E\"\/><\/svg>",
+          "type" : "SVG",
+          "width" : 43.400000000000006,
+          "x" : 300.60000000000002,
+          "y" : 18
+        },
+        {
+          "characters" : "Peragakan isyarat apa saja yang sudah diajarkan. Aplikasi menebak yang mana.",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.59999999999999998,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "400",
+          "height" : 60,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.13
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "Peragakan isyarat apa saja yang sudah di",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 256,
+          "x" : 18,
+          "y" : 44
+        },
+        {
+          "characters" : "Latihan bebas",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.22
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Latihan bebas",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 114,
+          "x" : 18,
+          "y" : 16
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 182,
+      "name" : "Free practice",
+      "strokeAlign" : "INSIDE",
+      "strokes" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.059999999999999998,
+          "type" : "SOLID"
+        }
+      ],
+      "strokeWeight" : 1,
+      "topLeftRadius" : 10,
+      "topRightRadius" : 10,
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 730
+    },
+    {
+      "bottomLeftRadius" : 10,
+      "bottomRightRadius" : 10,
+      "children" : [
+        {
+          "characters" : "Waktu mengulang",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 13,
+          "fontWeight" : "400",
+          "height" : 18,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.040000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 18
+          },
+          "name" : "Waktu mengulang",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 111,
+          "x" : 14,
+          "y" : 46
+        },
+        {
+          "characters" : "9 menit",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 22,
+          "fontWeight" : "590",
+          "height" : 28,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.40000000000000002
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 28
+          },
+          "name" : "9 menit",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 78,
+          "x" : 14,
+          "y" : 12
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 76,
+      "name" : "Stat – Waktu mengulang",
+      "strokeAlign" : "INSIDE",
+      "strokes" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.059999999999999998,
+          "type" : "SOLID"
+        }
+      ],
+      "strokeWeight" : 1,
+      "topLeftRadius" : 10,
+      "topRightRadius" : 10,
+      "type" : "FRAME",
+      "width" : 175,
+      "x" : 207,
+      "y" : 626
+    },
+    {
+      "bottomLeftRadius" : 10,
+      "bottomRightRadius" : 10,
+      "children" : [
+        {
+          "characters" : "Ulangan selesai",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 13,
+          "fontWeight" : "400",
+          "height" : 18,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.040000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 18
+          },
+          "name" : "Ulangan selesai",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 98,
+          "x" : 14,
+          "y" : 46
+        },
+        {
+          "characters" : "3",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 22,
+          "fontWeight" : "590",
+          "height" : 28,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.40000000000000002
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 28
+          },
+          "name" : "3",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 15,
+          "x" : 14,
+          "y" : 12
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 76,
+      "name" : "Stat – Ulangan selesai",
+      "strokeAlign" : "INSIDE",
+      "strokes" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.059999999999999998,
+          "type" : "SOLID"
+        }
+      ],
+      "strokeWeight" : 1,
+      "topLeftRadius" : 10,
+      "topRightRadius" : 10,
+      "type" : "FRAME",
+      "width" : 175,
+      "x" : 20,
+      "y" : 626
+    },
+    {
+      "children" : [
+        {
+          "characters" : "Kemajuan ulangan",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.22
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Kemajuan ulangan",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 150,
+          "x" : 0,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 22,
+      "name" : "Section – Kemajuan ulangan",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 592
+    },
+    {
+      "children" : [
+        {
+          "bottomLeftRadius" : 10,
+          "bottomRightRadius" : 10,
+          "children" : [
+            {
+              "characters" : "Selesaikan dulu",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.45000000000000001,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.040000000000000001
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Selesaikan dulu",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 97,
+              "x" : 14,
+              "y" : 96
+            },
+            {
+              "characters" : "Siapa nama kamu?",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Semi Bold"
+              },
+              "fontSize" : 17,
+              "fontWeight" : "590",
+              "height" : 22,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.22
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 22
+              },
+              "name" : "Siapa nama kamu?",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 178,
+              "x" : 14,
+              "y" : 38
+            },
+            {
+              "characters" : "Perkenalan · Pelajaran 2",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.55000000000000004,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Semi Bold"
+              },
+              "fontSize" : 12,
+              "fontWeight" : "590",
+              "height" : 16,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0.01
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 16
+              },
+              "name" : "Perkenalan · Pelajaran 2",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 141,
+              "x" : 14,
+              "y" : 14
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 1,
+                "g" : 1,
+                "r" : 1
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 128,
+          "name" : "Lesson 2 – locked",
+          "opacity" : 0.55000000000000004,
+          "strokeAlign" : "INSIDE",
+          "strokes" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.10000000000000001,
+              "type" : "SOLID"
+            }
+          ],
+          "strokeWeight" : 1,
+          "topLeftRadius" : 10,
+          "topRightRadius" : 10,
+          "type" : "FRAME",
+          "width" : 206,
+          "x" : 238,
+          "y" : 0
+        },
+        {
+          "bottomLeftRadius" : 10,
+          "bottomRightRadius" : 10,
+          "children" : [
+            {
+              "bottomLeftRadius" : 12,
+              "bottomRightRadius" : 12,
+              "children" : [
+                {
+                  "height" : 16,
+                  "name" : "checkmark",
+                  "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"16.0\" height=\"16.0\" viewBox=\"0 0 16.0 16.0\" fill=\"none\"><path d=\"M2.56 8.64 L6.4 12.32 L13.44 3.68\" stroke=\"#FFFFFF\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><\/svg>",
+                  "type" : "SVG",
+                  "width" : 16,
+                  "x" : 4,
+                  "y" : 4
+                }
+              ],
+              "clipsContent" : false,
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "height" : 24,
+              "name" : "Mark – chosen",
+              "topLeftRadius" : 12,
+              "topRightRadius" : 12,
+              "type" : "FRAME",
+              "width" : 24,
+              "x" : 168,
+              "y" : 93
+            },
+            {
+              "characters" : "Diulang hari ini",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.59999999999999998,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Regular"
+              },
+              "fontSize" : 13,
+              "fontWeight" : "400",
+              "height" : 18,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.040000000000000001
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 18
+              },
+              "name" : "Diulang hari ini",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 92,
+              "x" : 14,
+              "y" : 96
+            },
+            {
+              "characters" : "Halo, saya senang bertemu kamu.",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Semi Bold"
+              },
+              "fontSize" : 17,
+              "fontWeight" : "590",
+              "height" : 44,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : -0.22
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 22
+              },
+              "name" : "Halo, saya senang bertemu kamu.",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 178,
+              "x" : 14,
+              "y" : 38
+            },
+            {
+              "characters" : "Perkenalan · Pelajaran 1",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 0.55000000000000004,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Semi Bold"
+              },
+              "fontSize" : 12,
+              "fontWeight" : "590",
+              "height" : 16,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0.01
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 16
+              },
+              "name" : "Perkenalan · Pelajaran 1",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 138,
+              "x" : 14,
+              "y" : 14
+            }
+          ],
+          "clipsContent" : false,
+          "effects" : [
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.050000000000000003,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 4
+              },
+              "radius" : 12,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            },
+            {
+              "blendMode" : "NORMAL",
+              "color" : {
+                "a" : 0.029999999999999999,
+                "b" : 0,
+                "g" : 0,
+                "r" : 0
+              },
+              "offset" : {
+                "x" : 0,
+                "y" : 1
+              },
+              "radius" : 2,
+              "spread" : 0,
+              "type" : "DROP_SHADOW",
+              "visible" : true
+            }
+          ],
+          "fills" : [
+            {
+              "color" : {
+                "b" : 1,
+                "g" : 1,
+                "r" : 1
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 128,
+          "name" : "Lesson 1 – reviewed",
+          "strokeAlign" : "INSIDE",
+          "strokes" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.059999999999999998,
+              "type" : "SOLID"
+            }
+          ],
+          "strokeWeight" : 1,
+          "topLeftRadius" : 10,
+          "topRightRadius" : 10,
+          "type" : "FRAME",
+          "width" : 206,
+          "x" : 20,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : true,
+      "fills" : [
+
+      ],
+      "height" : 128,
+      "name" : "Lessons row",
+      "type" : "FRAME",
+      "width" : 402,
+      "x" : 0,
+      "y" : 436
+    },
+    {
+      "children" : [
+        {
+          "characters" : "Lihat semua",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 15,
+          "fontWeight" : "400",
+          "height" : 20,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.13
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 20
+          },
+          "name" : "Lihat semua",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 86,
+          "x" : 276,
+          "y" : 1
+        },
+        {
+          "characters" : "Ulang per pelajaran",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 17,
+          "fontWeight" : "590",
+          "height" : 22,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.22
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 22
+          },
+          "name" : "Ulang per pelajaran",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 157,
+          "x" : 0,
+          "y" : 0
+        }
+      ],
+      "clipsContent" : false,
+      "fills" : [
+
+      ],
+      "height" : 22,
+      "name" : "Section – Ulang per pelajaran",
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 402
+    },
+    {
+      "bottomLeftRadius" : 6,
+      "bottomRightRadius" : 6,
+      "children" : [
+        {
+          "characters" : "Ulangan berikutnya besok, dengan isyarat dari Pelajaran 2 bila sudah selesai.",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 13,
+          "fontWeight" : "400",
+          "height" : 36,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.040000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 18
+          },
+          "name" : "Ulangan berikutnya besok, dengan isyarat",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 326,
+          "x" : 18,
+          "y" : 164
+        },
+        {
+          "characters" : "Yang paling lama tertahan: Bertemu (1,4 detik)",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.59999999999999998,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Regular"
+          },
+          "fontSize" : 13,
+          "fontWeight" : "400",
+          "height" : 18,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.040000000000000001
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 18
+          },
+          "name" : "Yang paling lama tertahan: Bertemu (1,4 ",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 283,
+          "x" : 18,
+          "y" : 128
+        },
+        {
+          "characters" : "Semua 5 isyarat masih terbaca.",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Bold"
+          },
+          "fontSize" : 27,
+          "fontWeight" : "700",
+          "height" : 62,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : -0.56000000000000005
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 31
+          },
+          "name" : "Semua 5 isyarat masih terbaca.",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 326,
+          "x" : 18,
+          "y" : 56
+        },
+        {
+          "bottomLeftRadius" : 12,
+          "bottomRightRadius" : 12,
+          "children" : [
+            {
+              "characters" : "Selesai",
+              "fills" : [
+                {
+                  "color" : {
+                    "b" : 0.067000000000000004,
+                    "g" : 0.067000000000000004,
+                    "r" : 0.067000000000000004
+                  },
+                  "opacity" : 1,
+                  "type" : "SOLID"
+                }
+              ],
+              "fontFamily" : "Inter",
+              "fontName" : {
+                "family" : "Inter",
+                "style" : "Semi Bold"
+              },
+              "fontSize" : 12,
+              "fontWeight" : "590",
+              "height" : 16,
+              "letterSpacing" : {
+                "unit" : "PIXELS",
+                "value" : 0.01
+              },
+              "lineHeight" : {
+                "unit" : "PIXELS",
+                "value" : 16
+              },
+              "name" : "Selesai",
+              "textAlignHorizontal" : "LEFT",
+              "textAlignVertical" : "TOP",
+              "textAutoResize" : "WIDTH_AND_HEIGHT",
+              "textDecoration" : "NONE",
+              "type" : "TEXT",
+              "width" : 43,
+              "x" : 26,
+              "y" : 4
+            },
+            {
+              "height" : 14,
+              "name" : "checkmark",
+              "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"14.0\" height=\"14.0\" viewBox=\"0 0 14.0 14.0\" fill=\"none\"><path d=\"M2.24 7.5600000000000005 L5.6000000000000005 10.780000000000001 L11.76 3.22\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"\/><\/svg>",
+              "type" : "SVG",
+              "width" : 14,
+              "x" : 9,
+              "y" : 5
+            }
+          ],
+          "clipsContent" : false,
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.62,
+                "g" : 0.84999999999999998,
+                "r" : 0.20000000000000001
+              },
+              "opacity" : 1,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 24,
+          "name" : "Done",
+          "topLeftRadius" : 12,
+          "topRightRadius" : 12,
+          "type" : "FRAME",
+          "width" : 74,
+          "x" : 270,
+          "y" : 12
+        },
+        {
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.5,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 0.5,
+          "name" : "Rule thin",
+          "type" : "RECTANGLE",
+          "width" : 326,
+          "x" : 18,
+          "y" : 43
+        },
+        {
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.84999999999999998,
+              "type" : "SOLID"
+            }
+          ],
+          "height" : 1,
+          "name" : "Rule",
+          "type" : "RECTANGLE",
+          "width" : 326,
+          "x" : 18,
+          "y" : 40
+        },
+        {
+          "characters" : "Ulangan harian · Jumat, 4 Des",
+          "fills" : [
+            {
+              "color" : {
+                "b" : 0.067000000000000004,
+                "g" : 0.067000000000000004,
+                "r" : 0.067000000000000004
+              },
+              "opacity" : 0.55000000000000004,
+              "type" : "SOLID"
+            }
+          ],
+          "fontFamily" : "Inter",
+          "fontName" : {
+            "family" : "Inter",
+            "style" : "Semi Bold"
+          },
+          "fontSize" : 12,
+          "fontWeight" : "590",
+          "height" : 16,
+          "letterSpacing" : {
+            "unit" : "PIXELS",
+            "value" : 0.01
+          },
+          "lineHeight" : {
+            "unit" : "PIXELS",
+            "value" : 16
+          },
+          "name" : "Ulangan harian · Jumat, 4 Des",
+          "textAlignHorizontal" : "LEFT",
+          "textAlignVertical" : "TOP",
+          "textAutoResize" : "WIDTH_AND_HEIGHT",
+          "textDecoration" : "NONE",
+          "type" : "TEXT",
+          "width" : 175,
+          "x" : 18,
+          "y" : 16
+        }
+      ],
+      "clipsContent" : false,
+      "effects" : [
+        {
+          "blendMode" : "NORMAL",
+          "color" : {
+            "a" : 0.089999999999999997,
+            "b" : 0,
+            "g" : 0,
+            "r" : 0
+          },
+          "offset" : {
+            "x" : 0,
+            "y" : 10
+          },
+          "radius" : 26,
+          "spread" : 0,
+          "type" : "DROP_SHADOW",
+          "visible" : true
+        },
+        {
+          "blendMode" : "NORMAL",
+          "color" : {
+            "a" : 0.053999999999999999,
+            "b" : 0,
+            "g" : 0,
+            "r" : 0
+          },
+          "offset" : {
+            "x" : 0,
+            "y" : 1
+          },
+          "radius" : 2,
+          "spread" : 0,
+          "type" : "DROP_SHADOW",
+          "visible" : true
+        }
+      ],
+      "fills" : [
+        {
+          "color" : {
+            "b" : 1,
+            "g" : 1,
+            "r" : 1
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "height" : 218,
+      "name" : "Daily review – done",
+      "topLeftRadius" : 6,
+      "topRightRadius" : 6,
+      "type" : "FRAME",
+      "width" : 362,
+      "x" : 20,
+      "y" : 156
+    },
+    {
+      "characters" : "Supaya isyarat yang sudah dipelajari tetap teringat.",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 0.55000000000000004,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "Inter",
+      "fontName" : {
+        "family" : "Inter",
+        "style" : "Regular"
+      },
+      "fontSize" : 15,
+      "fontWeight" : "400",
+      "height" : 20,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : -0.13
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 20
+      },
+      "name" : "Supaya isyarat yang sudah dipelajari tet",
+      "textAlignHorizontal" : "LEFT",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "WIDTH_AND_HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 357,
+      "x" : 20,
+      "y" : 116
+    },
+    {
+      "characters" : "Ulang",
+      "fills" : [
+        {
+          "color" : {
+            "b" : 0.067000000000000004,
+            "g" : 0.067000000000000004,
+            "r" : 0.067000000000000004
+          },
+          "opacity" : 1,
+          "type" : "SOLID"
+        }
+      ],
+      "fontFamily" : "Inter",
+      "fontName" : {
+        "family" : "Inter",
+        "style" : "Regular"
+      },
+      "fontSize" : 34,
+      "fontWeight" : "400",
+      "height" : 40,
+      "letterSpacing" : {
+        "unit" : "PIXELS",
+        "value" : -0.73999999999999999
+      },
+      "lineHeight" : {
+        "unit" : "PIXELS",
+        "value" : 40
+      },
+      "name" : "Ulang",
+      "textAlignHorizontal" : "LEFT",
+      "textAlignVertical" : "TOP",
+      "textAutoResize" : "WIDTH_AND_HEIGHT",
+      "textDecoration" : "NONE",
+      "type" : "TEXT",
+      "width" : 91,
+      "x" : 20,
+      "y" : 72
+    },
+    {
+      "height" : 874,
+      "name" : "Dot grid",
+      "svg" : "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"402.0\" height=\"874.0\" viewBox=\"0 0 402.0 874.0\" fill=\"none\"><path d=\"M8.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 9.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 27.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 45.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 63.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 81.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 99.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 117.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 135.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 153.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 171.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 189.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 207.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 225.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 243.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 261.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 279.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 297.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 315.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 333.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 351.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 369.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 387.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 405.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 423.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 441.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 459.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 477.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 495.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 513.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 531.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 549.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 567.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 585.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 603.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 621.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 639.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 657.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 675.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 693.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 711.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 729.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 747.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 765.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 783.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 801.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 819.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 837.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 855.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M8.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M26.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M44.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M62.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M80.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M98.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M116.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M134.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M152.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M170.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M188.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M206.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M224.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M242.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M260.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M278.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M296.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M314.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M332.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M350.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M368.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 M386.2 873.0 a0.8 0.8 0 1 0 1.6 0 a0.8 0.8 0 1 0 -1.6 0 \" fill=\"#000000\" fill-opacity=\"0.07\"\/><\/svg>",
+      "type" : "SVG",
+      "width" : 402,
+      "x" : 0,
+      "y" : 0
+    }
+  ],
+  "clipsContent" : true,
+  "fills" : [
+    {
+      "color" : {
+        "b" : 0.94499999999999995,
+        "g" : 0.95299999999999996,
+        "r" : 0.95299999999999996
+      },
+      "opacity" : 1,
+      "type" : "SOLID"
+    }
+  ],
+  "height" : 874,
+  "name" : "13e Review – done today",
+  "type" : "FRAME",
+  "width" : 402,
+  "x" : 0,
+  "y" : 0
+}

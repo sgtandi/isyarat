@@ -1,0 +1,42 @@
+[
+  {
+    "component" : "Text",
+    "height" : 44,
+    "label" : "Mulai",
+    "path" : "Daily review\/Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 112,
+    "x" : 18,
+    "y" : 193
+  },
+  {
+    "component" : "Text",
+    "height" : 44,
+    "label" : "Buka kamera",
+    "path" : "Free practice\/Button - Liquid Glass - Text",
+    "tint" : "#E6E6EA",
+    "width" : 140,
+    "x" : 18,
+    "y" : 120
+  },
+  {
+    "component" : "Symbol",
+    "height" : 56,
+    "label" : "􀣋",
+    "path" : "Bottom bar\/Button - Liquid Glass - Symbol – Settings",
+    "tint" : "clear",
+    "width" : 56,
+    "x" : 326,
+    "y" : 0
+  },
+  {
+    "component" : "Text",
+    "height" : 52,
+    "label" : "Mengerti",
+    "path" : "Intro sheet\/Button - Liquid Glass - Text",
+    "tint" : "#111111",
+    "width" : 338,
+    "x" : 24,
+    "y" : 533.5
+  }
+]

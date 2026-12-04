@@ -1,0 +1,62 @@
+[
+  {
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
+    "family" : "SF Pro",
+    "style" : "Semibold"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Notification preview\/Isyarat",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Reminder settings\/Day 1 (on)\/S",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Reminder settings\/Day 2 (on)\/S",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Reminder settings\/Day 3 (on)\/R",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Reminder settings\/Day 4 (on)\/K",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Reminder settings\/Day 5 (on)\/J"
+  },
+  {
+    "path" : "Reminder settings\/Day 6\/S",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Reminder settings\/Day 7\/M",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

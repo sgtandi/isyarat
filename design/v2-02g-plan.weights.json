@@ -1,0 +1,57 @@
+[
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Plan slip\/Rencana belajar"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Plan slip\/Keluarga dan teman Tuli",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Plan slip\/Baru mulai",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Plan slip\/Unit 1 · Perkenalan",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Plan slip\/5 menit sehari",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Plan slip\/19.00, Senin–Jumat"
+  },
+  {
+    "path" : "Pelajaran pertama",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lesson card 1 – next\/Perkenalan · Pelajaran 1",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Lesson card 1 – next\/Halo, saya senang bertemu kamu.",
+    "style" : "Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text"
+  }
+]

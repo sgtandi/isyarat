@@ -1,93 +1,93 @@
 [
   {
-    "path" : "Practice (behind)\/Status bar\/Time",
+    "family" : "SF Pro Text",
     "style" : "Semibold",
+    "path" : "Practice (behind)\/Status bar\/Time"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Lesson bar\/Perkenalan",
     "family" : "SF Pro Text"
   },
   {
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Practice (behind)\/Lesson bar\/Perkenalan"
-  },
-  {
     "path" : "Practice (behind)\/Practice panel\/Content\/Header\/PERKENALAN",
-    "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Header\/2 dari 5",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
   },
   {
-    "style" : "Semibold",
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/Halo,",
-    "family" : "SF Pro Display"
-  },
-  {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya",
-    "style" : "Semibold",
-    "family" : "SF Pro Display"
+    "family" : "SF Pro Display",
+    "style" : "Semibold"
   },
   {
     "family" : "SF Pro Display",
     "style" : "Semibold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/senang"
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/saya"
   },
   {
-    "family" : "SF Pro Display",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/senang",
     "style" : "Semibold",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/bertemu"
+    "family" : "SF Pro Display"
   },
   {
+    "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/bertemu",
     "style" : "Semibold",
+    "family" : "SF Pro Display"
+  },
+  {
     "path" : "Practice (behind)\/Practice panel\/Content\/Sentence\/kamu.",
+    "style" : "Semibold",
     "family" : "SF Pro Display"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang",
     "style" : "Bold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Senang",
     "family" : "SF Pro Rounded"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Button – Contoh\/Contoh",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
-  },
-  {
-    "family" : "SF Pro Rounded",
-    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
-    "style" : "Semibold"
-  },
-  {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang",
     "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Prompt\/Button – Contoh\/Contoh",
     "family" : "SF Pro Text"
   },
   {
-    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4",
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Badge\/3",
+    "family" : "SF Pro Rounded"
+  },
+  {
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 3 – Senang\/Senang",
+    "family" : "SF Pro Text"
+  },
+  {
     "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 4 – Bertemu\/Badge\/4"
   },
   {
     "path" : "Practice (behind)\/Practice panel\/Content\/Step row\/Step 5 – Kamu\/Badge\/5",
-    "family" : "SF Pro Rounded",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Rounded"
   },
   {
+    "path" : "Sheet\/Senang",
     "family" : "SF Pro Display",
-    "style" : "Bold",
-    "path" : "Sheet\/Senang"
+    "style" : "Bold"
   },
   {
-    "family" : "SF Pro Text",
     "path" : "Sheet\/Speed\/Normal",
+    "family" : "SF Pro Text",
     "style" : "Semibold"
   },
   {
-    "family" : "SF Pro Text",
+    "path" : "Sheet\/Speed\/Lambat 0,5×",
     "style" : "Medium",
-    "path" : "Sheet\/Speed\/Lambat 0,5×"
+    "family" : "SF Pro Text"
   },
   {
     "path" : "Sheet\/Bentuk tangan",
@@ -95,23 +95,23 @@
     "style" : "Semibold"
   },
   {
-    "style" : "Semibold",
-    "path" : "Sheet\/Letak",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Sheet\/Gerakan",
-    "style" : "Semibold",
-    "family" : "SF Pro Text"
-  },
-  {
-    "path" : "Sheet\/Button – Rekam ulang isyarat ini\/Rekam ulang isyarat ini",
     "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "path" : "Sheet\/Letak"
   },
   {
     "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Sheet\/Gerakan"
+  },
+  {
+    "style" : "Semibold",
+    "family" : "SF Pro Text",
+    "path" : "Sheet\/Button – Rekam ulang isyarat ini\/Rekam ulang isyarat ini"
+  },
+  {
     "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
     "style" : "Semibold"
   }
 ]

@@ -1,0 +1,22 @@
+[
+  {
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
+    "style" : "Semibold",
+    "family" : "SF Pro"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Top bar\/Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter",
+    "style" : "Medium"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

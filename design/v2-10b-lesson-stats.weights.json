@@ -1,0 +1,32 @@
+[
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Stat – isyarat diajarkan\/5"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Stat – terbaca sekali coba\/4 dari 5",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "path" : "Stat – waktu latihan\/3 menit",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Daily target\/3 dari 5 menit",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "style" : "Medium",
+    "family" : "Inter",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "family" : "SF Pro Text",
+    "style" : "Semibold",
+    "path" : "Status bar\/Time"
+  }
+]

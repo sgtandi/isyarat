@@ -1,0 +1,62 @@
+[
+  {
+    "style" : "Semibold",
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
+    "family" : "SF Pro"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Unit 1 – Perkenalan (chosen)\/Unit 1",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Unit 1 – Perkenalan (chosen)\/Perkenalan",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Unit 1 – Perkenalan (chosen)\/Tag – Disarankan\/Disarankan",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Unit 2 – Keluarga\/Unit 2",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Unit 2 – Keluarga\/Keluarga"
+  },
+  {
+    "path" : "Unit 3 – Angka 1–10\/Unit 3",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Unit 3 – Angka 1–10\/Angka 1–10",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Unit 4 – Sehari-hari\/Unit 4",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Unit 4 – Sehari-hari\/Sehari-hari",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
+  }
+]

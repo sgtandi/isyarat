@@ -1,0 +1,67 @@
+[
+  {
+    "path" : "Top bar\/Button - Liquid Glass - Symbol – Back\/Symbol",
+    "style" : "Semibold",
+    "family" : "SF Pro"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Bubble wrap – minggu ini\/Sen"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Bubble wrap – minggu ini\/Sel",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Bubble wrap – minggu ini\/Rab",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Bubble wrap – minggu ini\/Kam",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Bubble wrap – minggu ini\/Jum",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "family" : "Inter",
+    "style" : "Semi Bold",
+    "path" : "Bubble wrap – minggu ini\/Sab"
+  },
+  {
+    "path" : "Bubble wrap – minggu ini\/Min",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Option – 3 menit sehari\/3 menit sehari",
+    "family" : "Inter",
+    "style" : "Semi Bold"
+  },
+  {
+    "path" : "Option – 5 menit sehari (chosen)\/5 menit sehari",
+    "style" : "Semi Bold",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Semi Bold",
+    "path" : "Option – 10 menit sehari\/10 menit sehari",
+    "family" : "Inter"
+  },
+  {
+    "style" : "Medium",
+    "path" : "Button - Liquid Glass - Text\/Label",
+    "family" : "Inter"
+  },
+  {
+    "path" : "Status bar\/Time",
+    "family" : "SF Pro Text",
+    "style" : "Semibold"
+  }
+]

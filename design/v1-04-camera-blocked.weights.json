@@ -1,27 +1,27 @@
 [
   {
-    "family" : "SF Pro Text",
+    "style" : "Semibold",
     "path" : "Lesson bar\/Perkenalan",
-    "style" : "Semibold"
+    "family" : "SF Pro Text"
   },
   {
-    "path" : "Kamera belum diizinkan",
     "style" : "Bold",
+    "path" : "Kamera belum diizinkan",
     "family" : "SF Pro Display"
   },
   {
-    "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera",
     "family" : "SF Pro Text",
-    "style" : "Medium"
+    "style" : "Medium",
+    "path" : "Settings path\/Pengaturan  ›  Isyarat  ›  Kamera"
   },
   {
     "path" : "Button – Buka Pengaturan\/Buka Pengaturan",
-    "family" : "SF Pro Text",
-    "style" : "Semibold"
+    "style" : "Semibold",
+    "family" : "SF Pro Text"
   },
   {
+    "path" : "Status bar\/Time",
     "family" : "SF Pro Text",
-    "style" : "Semibold",
-    "path" : "Status bar\/Time"
+    "style" : "Semibold"
   }
 ]
